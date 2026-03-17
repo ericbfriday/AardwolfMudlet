@@ -4230,6 +4230,31 @@ pcall(function() aard.snd:updateGUI() end)</script>
 					</regexCodePropertyList>
 				</Trigger>
 				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_quest_kill</name>
+					<script>-- SnD Quest Integration: Quest completion detection
+if aard.snd.quest then
+    cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Quest complete! Target killed: &lt;white&gt;"..(aard.snd.lastMob or "?").."&lt;reset&gt;\n")
+    aard.snd.quest.status = "completed"
+    if aard.audioAlert then aard.audioAlert() end
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^Valcor has awarded you \d+ quest points for completing this quest\.$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
 					<name>snd_cp_start</name>
 					<script>aard.snd:parseCampaignStart()
 cecho("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Parsing campaign mobs...\n")</script>
