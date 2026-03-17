@@ -219,8 +219,28 @@ All mob hunting commands share state through `aard.snd`:
 
 ### Quest Integration
 
-SnD integrates with Aardwolf's quest system. When a quest target is assigned by a questmaster:
+SnD integrates with Aardwolf's quest system via GMCP. The `gmcp.comm.quest` handler populates `aard.snd.quest`:
 
+**Quest State Structure:**
+```lua
+aard.snd.quest = {
+    status = "waiting" | "ready" | "active" | "completed",
+    target = "mob keyword",     -- from qTarget trigger
+    room = "room name",         -- from where response
+    area = "area name",          -- from where response  
+    timer = minutes remaining   -- from GMCP
+}
+```
+
+**State Transitions:**
+| GMCP Event | aard.snd.quest.status |
+|------------|----------------------|
+| `gmcp.comm.quest.wait` | "waiting" |
+| `gmcp.comm.quest.status == "ready"` | "ready" |
+| `gmcp.comm.quest.action == "start"` | "active" |
+| Quest mob killed | "completed" |
+
+When a quest target is assigned by a questmaster:
 - `aard.snd.lastMob` is automatically set to the quest target name
 - `aard.snd.huntCount` resets to 0 for fresh hunting
 - The `ht`, `qw`, `ak`, and `qs` commands work seamlessly with quest targets
@@ -250,7 +270,7 @@ This prevents `ah` from trying to move you while you're fighting.
 All SnD triggers are prefixed with `snd_` and grouped under a `TriggerGroup` named "snd":
 
 | Trigger | Pattern | Action |
-|---------|---------|--------|
+|---|---|---|---------|
 | `snd_hunt_direction` | `You are confident .+ is (\w+) from here.` | Store direction, notify |
 | `snd_hunt_direction_uncertain` | `You are almost certain .+ is (\w+) from here.` | Store direction (uncertain) |
 | `snd_hunt_found` | `Right here!` | Mark mob found |
@@ -262,6 +282,7 @@ All SnD triggers are prefixed with `snd_` and grouped under a `TriggerGroup` nam
 | `snd_cp_start` | `You still have to kill` | Begin parsing campaign mobs |
 | `snd_cp_mob_line` | `^   (.+)$` (indented line) | Parse individual campaign mob |
 | `snd_cp_end` | Blank line | End campaign parsing |
+| `snd_quest_kill` | `Valcor has awarded you \d+ quest points for completing this quest.` | Mark quest completed |
 | `snd_scan_highlight` | `^(.*)$` (disabled by default) | Highlight mob name in scan output |
 
 ---

@@ -4784,11 +4784,40 @@ function round(n)
   return math.floor(n + 0.5)
 end</script>
 			<eventHandlerList />
-			<Script isActive="yes" isFolder="no">
-				<name>onSysDataSendRequest</name>
-				<packageName></packageName>
-				<script>function onSysDataSendRequest(event, args)
-  aard.command = args
+				<Script isActive="yes" isFolder="no">
+					<name>onQuest</name>
+                    <packageName></packageName>
+                    <script>function onQuest()
+    if (gmcp.comm.quest.wait) then
+        aard.qtime = gmcp.comm.quest.wait
+        aard.timerQuest=math.floor(getEpoch() + 0.5)+gmcp.comm.quest.wait*60
+        -- SnD Quest Integration: Update quest state
+        if aard.snd then
+            aard.snd.quest = aard.snd.quest or {}
+            aard.snd.quest.status = "waiting"
+            aard.snd.quest.timer = gmcp.comm.quest.wait
+        end
+    elseif (gmcp.comm.quest.status == "ready") then
+        aard.timerQuest=math.floor(getEpoch())
+        -- SnD Quest Integration: Quest ready
+        if aard.snd then
+            aard.snd.quest = aard.snd.quest or {}
+            aard.snd.quest.status = "ready"
+        end
+    elseif (gmcp.comm.quest.action == "start" or gmcp.comm.quest.action == "status") then
+        if (gmcp.comm.quest.timer) then
+            --questing
+            -- SnD Quest Integration: Quest started/active
+            if aard.snd then
+                aard.snd.quest = aard.snd.quest or {}
+                aard.snd.quest.status = "active"
+                aard.snd.quest.timer = gmcp.comm.quest.timer
+            end
+        elseif (gmcp.comm.quest.time) then
+            --qtime
+        end
+    end
+    aard.qTimeNOexp()
 end</script>
 				<eventHandlerList>
 					<string>sysDataSendRequest</string>
@@ -8083,6 +8112,10 @@ aard.snd.campaign = nil
 aard.snd.cpParsing = false
 aard.snd.cpLines = {}
 
+-- State: Quest (GMCP-driven)
+aard.snd.quest = nil  -- nil or {status, target, room, area, timer}
+-- Quest status values: nil, "waiting", "ready", "active", "completed"
+
 -- -------------------------------------------------------
 -- Hunt Trick Logic
 -- -------------------------------------------------------
@@ -8891,11 +8924,30 @@ end</script>
 	if (gmcp.comm.quest.wait) then
 		aard.qtime = gmcp.comm.quest.wait
 		aard.timerQuest=math.floor(getEpoch() + 0.5)+gmcp.comm.quest.wait*60
+		-- SnD Quest Integration: Update quest state
+		if aard.snd then
+			aard.snd.quest = {
+				status = "waiting",
+				timer = gmcp.comm.quest.wait
+			}
+		end
 	elseif (gmcp.comm.quest.status == "ready") then
 		aard.timerQuest=math.floor(getEpoch())
+		-- SnD Quest Integration: Quest ready
+		if aard.snd then
+			aard.snd.quest = {
+				status = "ready"
+			}
+		end
 	elseif (gmcp.comm.quest.action == "start" or gmcp.comm.quest.action == "status") then
 		if (gmcp.comm.quest.timer) then
 			--questing
+			-- SnD Quest Integration: Quest started/active
+			if aard.snd then
+				aard.snd.quest = aard.snd.quest or {}
+				aard.snd.quest.status = "active"
+				aard.snd.quest.timer = gmcp.comm.quest.timer
+			end
 		elseif (gmcp.comm.quest.time) then
 			--qtime
 		end
