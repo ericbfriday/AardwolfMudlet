@@ -4211,6 +4211,16 @@ end</script>
 					<name>snd_cp_complete</name>
 					<script>aard.snd.campaign = nil
 cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Campaign complete!\n")
+-- P6: Campaign→Quest handoff notification
+local q = aard.snd.quest
+if q and q.status == "ready" then
+    cecho("&lt;yellow&gt;[SnD]&lt;reset&gt; Quest is ready! Visit a questmaster to start.\n")
+elseif q and q.status == "active" then
+    cecho(string.format("&lt;cyan&gt;[SnD]&lt;reset&gt; Active quest: %s (%d min)\n",
+        aard.snd.lastMob or "?", aard.timerQuest or 0))
+elseif not q or q.status == "waiting" then
+    cecho("&lt;dim_grey&gt;[SnD]&lt;reset&gt; No quest ready yet.\n")
+end
 pcall(function() aard.snd:updateGUI() end)</script>
 					<triggerType>0</triggerType>
 					<conditonLineDelta>0</conditonLineDelta>
@@ -8557,25 +8567,46 @@ function aard.snd:updateGUI()
     local win = self.gui.cpWindow
     win:clear()
 
+    -- Campaign section
     if not self.campaign or #self.campaign.mobs == 0 then
         win:cecho("&lt;cyan&gt;[SnD]&lt;reset&gt; No active campaign.\n")
         win:cecho("&lt;dim_grey&gt;Type 'cp check' to load.\n")
-        return
+    else
+        win:cecho(string.format("&lt;cyan&gt;Campaign&lt;reset&gt; (%s) %d/%d remaining\n",
+            self.campaign.type or "?", self.campaign.remaining, self.campaign.total))
+        win:cecho("&lt;dim_grey&gt;----------------------------&lt;reset&gt;\n")
+
+        for i, mob in ipairs(self.campaign.mobs) do
+            if mob.status == "killed" then
+                win:cecho(string.format("&lt;dim_grey&gt; [%d] %s [KILLED]&lt;reset&gt;\n", i, mob.keyword))
+            else
+                win:cecho(string.format("&lt;white&gt; [%d] %s&lt;reset&gt;\n", i, mob.keyword))
+            end
+        end
+        win:cecho(string.format("\n&lt;dim_grey&gt;go &lt;n&gt; | nx | ht &lt;mob&gt;&lt;reset&gt;\n"))
     end
 
-    win:cecho(string.format("&lt;cyan&gt;Campaign&lt;reset&gt; (%s) %d/%d remaining\n",
-        self.campaign.type or "?", self.campaign.remaining, self.campaign.total))
-    win:cecho("&lt;dim_grey&gt;----------------------------&lt;reset&gt;\n")
-
-    for i, mob in ipairs(self.campaign.mobs) do
-        if mob.status == "killed" then
-            win:cecho(string.format("&lt;dim_grey&gt; [%d] %s [KILLED]&lt;reset&gt;\n", i, mob.keyword))
-        else
-            win:cecho(string.format("&lt;white&gt; [%d] %s&lt;reset&gt;\n", i, mob.keyword))
+    -- Quest section (P5: added for quest integration)
+    local q = self.quest
+    if q and q.status then
+        win:cecho("\n&lt;cyan&gt;--- Quest ---&lt;reset&gt;\n")
+        if q.status == "active" then
+            win:cecho("&lt;green&gt;ACTIVE&lt;reset&gt;\n")
+            if self.lastMob then
+                win:cecho(string.format("Target: &lt;white&gt;%s&lt;reset&gt;\n", self.lastMob))
+            end
+            if aard.timerQuest and aard.timerQuest > 0 then
+                win:cecho(string.format("Time: &lt;white&gt;%d&lt;reset&gt; min\n", aard.timerQuest))
+            end
+        elseif q.status == "completed" then
+            win:cecho("&lt;green&gt;COMPLETED&lt;reset&gt;\n")
+            win:cecho("&lt;dim_grey&gt;Turn in at questmaster!&lt;reset&gt;\n")
+        elseif q.status == "ready" then
+            win:cecho("&lt;green&gt;READY&lt;reset&gt; - visit questmaster\n")
+        elseif q.status == "waiting" then
+            win:cecho(string.format("&lt;yellow&gt;WAITING&lt;reset&gt; %d min\n", aard.timerQuest or 0))
         end
     end
-
-    win:cecho(string.format("\n&lt;dim_grey&gt;go &lt;n&gt; | nx | ht &lt;mob&gt;&lt;reset&gt;\n"))
 end</script>
 				<eventHandlerList />
 			</Script>
