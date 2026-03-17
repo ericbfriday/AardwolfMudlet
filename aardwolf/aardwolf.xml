@@ -3548,7 +3548,13 @@ end</script>
 				</Trigger>
 				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
 					<name>qTarget</name>
-					<script>aard.qTarget = matches[2]</script>
+					<script>aard.qTarget = matches[2]
+-- SnD Quest Integration: Bridge quest target to SnD hunt system
+if aard.snd then
+    aard.snd.lastMob = matches[2]
+    aard.snd.huntCount = 0
+    cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Quest target set: &lt;white&gt;"..matches[2].."&lt;reset&gt;\n")
+end</script>
 					<triggerType>0</triggerType>
 					<conditonLineDelta>0</conditonLineDelta>
 					<mStayOpen>0</mStayOpen>
