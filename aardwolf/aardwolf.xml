@@ -4720,6 +4720,45 @@ end</script>
 					<regex>^xset(?: (\w+)(?: (.+))?)?$</regex>
 				</Alias>
 				<Alias isActive="yes" isFolder="no">
+					<name>xq</name>
+					<script>-- SnD Quest Integration: Quest display command
+local q = aard.snd.quest
+if not q or not q.status then
+    cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No quest data. Type 'qinfo' or visit a questmaster.\n")
+    return
+end
+
+cecho("\n&lt;cyan&gt;[SnD] Quest Status:&lt;reset&gt; ")
+
+if q.status == "completed" then
+    cecho("&lt;green&gt;COMPLETED&lt;reset&gt;\n")
+    if aard.snd.lastMob then
+        cecho("  Target: &lt;white&gt;"..aard.snd.lastMob.."&lt;reset&gt; (killed)\n")
+    end
+    cecho("  Turn in at questmaster for reward!\n")
+elseif q.status == "waiting" then
+    cecho("&lt;yellow&gt;WAITING&lt;reset&gt;\n")
+    cecho("  Timer: &lt;white&gt;"..(aard.timerQuest or "?").."&lt;reset&gt; min until next quest\n")
+elseif q.status == "ready" then
+    cecho("&lt;green&gt;READY&lt;reset&gt;\n")
+    cecho("  Visit a questmaster to start a new quest\n")
+elseif q.status == "active" then
+    cecho("&lt;green&gt;ACTIVE&lt;reset&gt;\n")
+    if aard.snd.lastMob then
+        cecho("  Target: &lt;white&gt;"..aard.snd.lastMob.."&lt;reset&gt;\n")
+    end
+    if aard.timerQuest and aard.timerQuest > 0 then
+        cecho("  Time: &lt;white&gt;"..aard.timerQuest.."&lt;reset&gt; min remaining\n")
+    end
+    cecho("&lt;dim_grey&gt;  Commands: ht | qw "..(aard.snd.lastMob or "&lt;mob&gt;").." | go &lt;n&gt; | ak&lt;reset&gt;\n")
+else
+    cecho("&lt;white&gt;"..q.status.."&lt;reset&gt;\n")
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^xq$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
 					<name>xhelp</name>
 					<script>aard.snd:help(matches[2])</script>
 					<command></command>
