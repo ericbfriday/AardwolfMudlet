@@ -123,6 +123,28 @@ xcp
 
 Campaign mobs also populate the result index, so `go 1` navigates to the first alive mob.
 
+### `xq` — Quest Display
+
+Shows your current quest status and target. Works with the quest integration system.
+
+```
+xq
+  [SnD] Quest Status: ACTIVE
+  Target: a goblin scout
+  Time: 15 min remaining
+  Commands: ht | qw a goblin scout | go <n> | ak
+```
+
+**Status values:**
+| Status | Meaning |
+|--------|---------|
+| `ACTIVE` | Quest in progress, mob not yet killed |
+| `COMPLETED` | Quest mob killed, turn in at questmaster |
+| `READY` | New quest available at questmaster |
+| `WAITING` | Timer until next quest becomes available |
+
+When a quest is active, you can use all SnD mob hunting commands (`ht`, `qw`, `ak`, `go`, `nx`) with the quest target.
+
 ### Campaign Triggers
 
 SnD automatically parses `cp check` output and tracks campaign progress:
@@ -133,7 +155,18 @@ SnD automatically parses `cp check` output and tracks campaign progress:
 | `  a kobold guard` (indented mob lines) | Adds mob to campaign tracker |
 | Blank line after mob list | Finishes parsing, displays campaign |
 | `Congratulations, that was one of your campaign targets!` | Marks mob as killed, updates display |
-| `You have completed your campaign.` | Clears campaign data |
+| `You have completed your campaign.` | Clears campaign data, shows quest status (if ready) |
+
+### Campaign→Quest Handoff
+
+When a campaign completes, SnD automatically checks quest status and notifies you:
+
+```
+[SnD] Campaign complete!
+[SnD] Quest is ready! Visit a questmaster to start.
+```
+
+This helps you transition smoothly from campaign grinding to questing.
 
 ### Campaign Noexp
 
@@ -197,6 +230,7 @@ xhelp qw        → detailed help for quick where
 xhelp go        → detailed help for go to result
 xhelp nx        → detailed help for next result
 xhelp xcp       → detailed help for campaign list
+xhelp xq        → detailed help for quest display
 xhelp xset      → detailed help for settings
 ```
 
