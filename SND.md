@@ -215,6 +215,24 @@ All mob hunting commands share state through `aard.snd`:
 | `aard.snd.results` | table | Indexed search results for go/nx |
 | `aard.snd.currentIndex` | number | Current position in results |
 | `aard.snd.campaign` | table | Active campaign data (or nil) |
+| `aard.snd.quest` | table | Active quest data (or nil) — see Quest Integration |
+
+### Quest Integration
+
+SnD integrates with Aardwolf's quest system. When a quest target is assigned by a questmaster:
+
+- `aard.snd.lastMob` is automatically set to the quest target name
+- `aard.snd.huntCount` resets to 0 for fresh hunting
+- The `ht`, `qw`, `ak`, and `qs` commands work seamlessly with quest targets
+
+**Workflow:**
+```
+quest request → qTarget trigger fires → aard.snd.lastMob = "target mob"
+ht              → hunt 1.target mob
+qw              → where target mob (populates results for navigation)
+go 1            → navigate to quest target location
+ak              → attack quest target
+```
 
 ### Combat Abort
 
