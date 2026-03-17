@@ -45,7 +45,9 @@ AardMush makes use of many tags that my script does not currently use, AardMush 
 Features
 =====
 
-clickable links for quests/gquests (similar functionality to Search and Destroy, but interface needs its own window and a bit of streamlining.)
+**Search and Destroy (SnD)** — a full port of the MUSHclient SnD plugin. Hunt trick (`ht`), auto-hunt (`ah`), auto-kill (`ak`), quick-scan (`qs`), quick-where (`qw`), campaign tracking with GUI panel, room search navigation (`snd_go`, `nx`), room notes, and configurable hunt modes. See [SND.md](SND.md) for the complete command reference and [SND-QUICKSTART.md](SND-QUICKSTART.md) for a 2-minute getting-started guide.
+
+clickable links for quests/gquests
 
 ![AardwolfMudlet](https://raw.githubusercontent.com/xekon/AardwolfMudlet/master/ss/quest.png)
 
@@ -124,7 +126,7 @@ Vidblain speedwalks work when performed from recall using runto (there is an ali
 
 Also the triggers used for clickable links for quests/campaigns need to be adjusted to work with gquests as well (easy)
 
-S&D has basically a shortcut/portal aware runto with "xrt <area>" some of the code I used for campaigns basically does this, it just needs to be incorporated into an alias and debugged for any gotchas.
+~~S&D has basically a shortcut/portal aware runto with "xrt <area>"~~ — **Done.** Search and Destroy is now integrated. See [SND.md](SND.md) for all commands.
 
 The mapper code does not work as flawlessly as it does in Mush. If you have ever used zmud/cmud, you will remember how sometimes things need re-positioned or even deleted and recreated, these are the type of issues you will have until the Mudlet mapper code for aardwolf is improved further.
 
@@ -159,6 +161,16 @@ a Partroxis helper for Mudlet: https://github.com/galaban/partroxis (Mush)
 Use the same sound package for events that AardMush uses (its what's familiar for most users.) The sounds that my package uses are the ones I have used for years, so its what I myself am comfortable/familiar with, I used them since way back when i used zMud.
 
 I had planned to contribute to Mudlet making it easier to tell how directions are linked instead of a straight line from one room to another, tracked here: https://github.com/Mudlet/Mudlet/issues/2427
+
+
+Documentation
+=====
+
+- [SND.md](SND.md) — Search and Destroy command reference (all aliases, triggers, config keys, state variables)
+- [SND-QUICKSTART.md](SND-QUICKSTART.md) — 2-minute quickstart guide for SnD
+- [docs/snd-prd.md](docs/snd-prd.md) — Product requirements document
+- [docs/snd-implementation-guide.md](docs/snd-implementation-guide.md) — Technical implementation guide
+- [docs/snd-overlap-matrix.md](docs/snd-overlap-matrix.md) — Feature overlap matrix (original SnD vs AardwolfMudlet)
 
 
 Credits

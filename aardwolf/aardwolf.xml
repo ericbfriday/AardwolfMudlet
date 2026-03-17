@@ -3236,6 +3236,31 @@ if getRoomArea(aard.map.seen_room) then
   --echoRoomListArea(aard.qArea)
   echoRoomListArea(getRoomArea(gmcp.room.info.num))
 end
+
+-- SnD: Populate results from where response
+if aard.snd and aard.qRoom then
+  if not aard.snd._whereCollecting then
+    aard.snd.results = {}
+    aard.snd._whereCollecting = true
+    tempTimer(1, function()
+      aard.snd._whereCollecting = false
+      aard.snd.currentIndex = 0
+    end)
+  end
+  local rooms = searchRoom(aard.qRoom)
+  if rooms then
+    for vnum, name in pairs(rooms) do
+      vnum = tonumber(vnum)
+      if vnum then
+        local areaId = getRoomArea(vnum)
+        local areaName = getRoomAreaName(areaId) or "?"
+        table.insert(aard.snd.results, {vnum=vnum, roomName=tostring(name), areaName=areaName, areaId=areaId})
+        break -- Take first match per where line
+      end
+    end
+  end
+end
+
 disableTrigger("wheretarget")</script>
 					<triggerType>0</triggerType>
 					<conditonLineDelta>0</conditonLineDelta>
@@ -4005,6 +4030,290 @@ end</script>
 					</Trigger>
 				</Trigger>
 			</TriggerGroup>
+			<TriggerGroup isActive="yes" isFolder="yes" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+				<name>snd</name>
+				<script></script>
+				<triggerType>0</triggerType>
+				<conditonLineDelta>0</conditonLineDelta>
+				<mStayOpen>0</mStayOpen>
+				<mCommand></mCommand>
+				<packageName></packageName>
+				<mFgColor>#ff0000</mFgColor>
+				<mBgColor>#ffff00</mBgColor>
+				<mSoundFile></mSoundFile>
+				<colorTriggerFgColor>#000000</colorTriggerFgColor>
+				<colorTriggerBgColor>#000000</colorTriggerBgColor>
+				<regexCodeList />
+				<regexCodePropertyList />
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_hunt_direction</name>
+					<script>local dir = matches[2]:lower()
+aard.snd.huntDir = dir
+aard.snd.huntStatus = "hunting"
+cecho(string.format("\n&lt;green&gt;[SnD]&lt;reset&gt; Hunt direction: &lt;white&gt;%s&lt;reset&gt;. Type 'ah' to follow.\n", dir))</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^You are confident .+ is (\w+) from here\.$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_hunt_direction_uncertain</name>
+					<script>local dir = matches[2]:lower()
+aard.snd.huntDir = dir
+aard.snd.huntStatus = "hunting"
+cecho(string.format("\n&lt;yellow&gt;[SnD]&lt;reset&gt; Hunt direction (uncertain): &lt;white&gt;%s&lt;reset&gt;. Type 'ah' to follow.\n", dir))</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^You are almost certain .+ is (\w+) from here\.$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_hunt_found</name>
+					<script>aard.snd.huntDir = nil
+aard.snd.huntStatus = "found"
+cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Mob is &lt;white&gt;RIGHT HERE&lt;reset&gt;! Type 'ak' to attack.\n")</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>Right here!</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>0</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_hunt_notfound</name>
+					<script>aard.snd.huntDir = nil
+aard.snd.huntStatus = "lost"
+cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; Mob not found in this area.\n")</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>No one in this area by that name.</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>0</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_hunt_nowhere</name>
+					<script>aard.snd.huntDir = nil
+aard.snd.huntStatus = "lost"
+cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; Mob cannot be found anywhere.\n")</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^You couldn't find .+ anywhere\.$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_hunt_unable</name>
+					<script>aard.snd.huntDir = nil
+aard.snd.huntStatus = "idle"
+cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; Hunt skill unavailable.\n")</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>You seem unable to hunt anyone.</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>0</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_cp_kill</name>
+					<script>if aard.snd.lastMob and aard.snd.campaign then
+  aard.snd:markMobKilled(aard.snd.lastMob)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>Congratulations, that was one of your campaign targets!</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>0</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_cp_complete</name>
+					<script>aard.snd.campaign = nil
+cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Campaign complete!\n")
+pcall(function() aard.snd:updateGUI() end)</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>You have completed your campaign.</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>0</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_cp_start</name>
+					<script>aard.snd:parseCampaignStart()
+cecho("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Parsing campaign mobs...\n")</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^You still have to kill</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_cp_mob_line</name>
+					<script>if aard.snd.cpParsing then
+  aard.snd:parseCampaignMob(matches[2])
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^   (.+)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_cp_end</name>
+					<script>if aard.snd.cpParsing then
+  aard.snd:parseCampaignEnd()
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^\s*$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="no" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_scan_highlight</name>
+					<script>if aard.snd.lastMob and line:lower():find(aard.snd.lastMob:lower()) then
+  selectString(line, 1)
+  fg("yellow")
+  bg("black")
+  resetFormat()
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^(.*)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+			</TriggerGroup>
 		</TriggerGroup>
 	</TriggerPackage>
 	<TimerPackage />
@@ -4273,6 +4582,127 @@ end</script>
 				<packageName></packageName>
 				<regex>^vidblain (.*)$</regex>
 			</Alias>
+			<AliasGroup isActive="yes" isFolder="yes">
+				<name>snd</name>
+				<script></script>
+				<command></command>
+				<packageName></packageName>
+				<regex></regex>
+				<Alias isActive="yes" isFolder="no">
+					<name>ht</name>
+					<script>aard.snd:hunt(matches[2])</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^ht(?: (.+))?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>ah</name>
+					<script>aard.snd:autoHunt()</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^ah$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>ak</name>
+					<script>aard.snd:kill()</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^ak$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>qs</name>
+					<script>aard.snd:quickScan()</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^qs$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>qw</name>
+					<script>aard.snd:quickWhere(matches[2])</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^qw(?: (.+))?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>snd_go</name>
+					<script>aard.snd:goToResult(matches[2])</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^go (\d+)$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>nx</name>
+					<script>aard.snd:nextResult()</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^nx$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>xcp</name>
+					<script>if aard.snd.campaign then
+  aard.snd:displayCampaign()
+else
+  cecho("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Fetching campaign data...\n")
+  send("cp check")
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^xcp$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>xset</name>
+					<script>local setting = matches[2]
+local value = matches[3]
+
+if not setting then
+  cecho("\n&lt;cyan&gt;[SnD] Settings:&lt;reset&gt;\n")
+  cecho("  xset mark   - Set area start room (current room)\n")
+  cecho("  xset speed  - Toggle walk/run mode\n")
+  return
+end
+
+if setting == "mark" then
+  local room = aard.map.current_room
+  local area = aard.map.current_zone or "unknown"
+  if room then
+    aard.config = aard.config or {}
+    aard.config.snd_marks = aard.config.snd_marks or {}
+    aard.config.snd_marks[area] = room
+    cecho(string.format("\n&lt;green&gt;[SnD]&lt;reset&gt; Marked room %s as start for %s\n",
+      tostring(room), area))
+  else
+    cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No current room detected.\n")
+  end
+elseif setting == "speed" then
+  aard.config = aard.config or {}
+  if aard.config.snd_speed == "run" then
+    aard.config.snd_speed = "walk"
+  else
+    aard.config.snd_speed = "run"
+  end
+  cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Speed mode: %s\n", aard.config.snd_speed))
+else
+  cecho(string.format("\n&lt;yellow&gt;[SnD]&lt;reset&gt; Unknown setting: %s\n", setting))
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^xset(?: (\w+)(?: (.+))?)?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>xhelp</name>
+					<script>aard.snd:help(matches[2])</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^xhelp(?: (.+))?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>roomnote</name>
+					<script>aard.snd:roomNote(matches[2])</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^roomnote(?: (.+))?$</regex>
+				</Alias>
+			</AliasGroup>
 		</AliasGroup>
 	</AliasPackage>
 	<ActionPackage />
@@ -4465,6 +4895,9 @@ aard.configDefault = {
 ["group"]=1,
 ["tdiff"]=-3,
 ["speak"]="false", -- Stringly typed because of user input in vconfig
+["snd_cpnoexp"]="on", -- Auto-noexp on last campaign mob
+["snd_speed"]="run", -- walk|run movement mode
+["snd_huntmode"]="single", -- single|auto hunt step mode
 }
 
 --Automatically toggle noexp once your TNL is less than this amount on CP level +1
@@ -6020,6 +6453,30 @@ function aard.roomFind(query)
   end
 
   cecho(string.format("  &lt;DarkSlateGrey&gt;%d rooms found.\n", table.size(result)))
+
+  -- SnD: Populate indexed results for go/nx navigation
+  if aard.snd then
+    aard.snd.results = {}
+    if not tonumber(select(2, next(result))) then
+      for roomid, roomname in pairs(result) do
+        roomid = tonumber(roomid)
+        local areaId = getRoomArea(roomid)
+        local areaName = getRoomAreaName(areaId) or "?"
+        table.insert(aard.snd.results, {vnum=roomid, roomName=tostring(roomname), areaName=areaName, areaId=areaId})
+      end
+    else
+      for roomname, roomid in pairs(result) do
+        roomid = tonumber(roomid)
+        local areaId = getRoomArea(roomid)
+        local areaName = getRoomAreaName(areaId) or "?"
+        table.insert(aard.snd.results, {vnum=roomid, roomName=tostring(roomname), areaName=areaName, areaId=areaId})
+      end
+    end
+    aard.snd.currentIndex = 0
+    if #aard.snd.results &gt; 0 then
+      cecho(string.format("  &lt;DarkSlateGrey&gt;[SnD] Use 'go &lt;n&gt;' or 'nx' to navigate results.\n"))
+    end
+  end
 end
 
 function aard.roomFindArea(query)
@@ -6061,6 +6518,30 @@ function aard.roomFindArea(query)
   end
 
   cecho(string.format("  &lt;DarkSlateGrey&gt;%d rooms found.\n", table.size(result)))
+
+  -- SnD: Populate indexed results for go/nx navigation
+  if aard.snd then
+    aard.snd.results = {}
+    if not tonumber(select(2, next(result))) then
+      for roomid, roomname in pairs(result) do
+        roomid = tonumber(roomid)
+        local areaId = getRoomArea(roomid)
+        local areaName = getRoomAreaName(areaId) or "?"
+        table.insert(aard.snd.results, {vnum=roomid, roomName=tostring(roomname), areaName=areaName, areaId=areaId})
+      end
+    else
+      for roomname, roomid in pairs(result) do
+        roomid = tonumber(roomid)
+        local areaId = getRoomArea(roomid)
+        local areaName = getRoomAreaName(areaId) or "?"
+        table.insert(aard.snd.results, {vnum=roomid, roomName=tostring(roomname), areaName=areaName, areaId=areaId})
+      end
+    end
+    aard.snd.currentIndex = 0
+    if #aard.snd.results &gt; 0 then
+      cecho(string.format("  &lt;DarkSlateGrey&gt;[SnD] Use 'go &lt;n&gt;' or 'nx' to navigate results.\n"))
+    end
+  end
 end
 
 -- searchRoom with a cache!
@@ -7565,9 +8046,439 @@ end
 </script>
 					<eventHandlerList />
 				</Script>
-			</ScriptGroup>
-			<ScriptGroup isActive="yes" isFolder="yes">
-				<name>gmcp</name>
+		</ScriptGroup>
+		<ScriptGroup isActive="yes" isFolder="yes">
+			<name>snd</name>
+			<packageName></packageName>
+			<script></script>
+			<eventHandlerList />
+			<Script isActive="yes" isFolder="no">
+				<name>snd_core</name>
+				<packageName></packageName>
+				<script>-- =============================================================
+-- Search and Destroy Extension
+-- Mob hunting, campaign management, and result navigation
+-- =============================================================
+
+aard.snd = aard.snd or {}
+
+-- State: Mob Hunting
+aard.snd.lastMob = nil
+aard.snd.huntCount = 0
+aard.snd.huntDir = nil
+aard.snd.huntStatus = "idle"
+
+-- State: Result Navigation
+aard.snd.results = {}
+aard.snd.currentIndex = 0
+
+-- State: Campaign
+aard.snd.campaign = nil
+aard.snd.cpParsing = false
+aard.snd.cpLines = {}
+
+-- -------------------------------------------------------
+-- Hunt Trick Logic
+-- -------------------------------------------------------
+
+function aard.snd:hunt(keyword)
+    if keyword and keyword ~= "" then
+        self.lastMob = keyword
+        self.huntCount = 1
+    else
+        if not self.lastMob then
+            cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No mob keyword set. Usage: ht &lt;mob&gt;\n")
+            return
+        end
+        self.huntCount = self.huntCount + 1
+    end
+
+    local cmd = string.format("hunt %d.%s", self.huntCount, self.lastMob)
+    send(cmd)
+    self.huntStatus = "hunting"
+    cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; %s\n", cmd))
+end
+
+function aard.snd:autoHunt()
+    if not self.lastMob then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No mob keyword set. Use ht &lt;mob&gt; first.\n")
+        return
+    end
+
+    if aard.state == 8 then
+        cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; In combat - auto-hunt aborted.\n")
+        return
+    end
+
+    if self.huntDir then
+        send(self.huntDir)
+        local cmd = string.format("hunt %d.%s", self.huntCount, self.lastMob)
+        tempTimer(0.5, function() send(cmd) end)
+        cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Moving %s, then %s\n", self.huntDir, cmd))
+        self.huntDir = nil
+    elseif self.huntStatus == "found" then
+        cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Mob is right here!\n")
+    else
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No hunt direction available. Use ht first.\n")
+    end
+end
+
+function aard.snd:kill()
+    if not self.lastMob then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No mob keyword set.\n")
+        return
+    end
+    local attack = aard.config and aard.config.attack1 or "kill"
+    local cmd = string.format("%s %s", attack, self.lastMob)
+    send(cmd)
+    cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; %s\n", cmd))
+end
+
+function aard.snd:quickScan()
+    if not self.lastMob then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No mob keyword set.\n")
+        return
+    end
+    send("scan")
+    if exists("snd_scan_highlight", "trigger") &gt; 0 then
+        enableTrigger("snd_scan_highlight")
+        tempTimer(3, function() disableTrigger("snd_scan_highlight") end)
+    end
+end
+
+function aard.snd:quickWhere(keyword)
+    if keyword and keyword ~= "" then
+        self.lastMob = keyword
+        self.huntCount = 1
+    end
+    if not self.lastMob then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No mob keyword set. Usage: qw &lt;mob&gt;\n")
+        return
+    end
+    self.results = {}
+    self.currentIndex = 0
+    send("where " .. self.lastMob)
+end
+
+-- -------------------------------------------------------
+-- Result Navigation
+-- -------------------------------------------------------
+
+function aard.snd:setResults(results)
+    self.results = results or {}
+    self.currentIndex = 0
+end
+
+function aard.snd:displayResults()
+    if #self.results == 0 then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No results to display.\n")
+        return
+    end
+    cecho("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Search Results:\n")
+    for i, r in ipairs(self.results) do
+        local marker = (i == self.currentIndex) and " &gt;&gt; " or "    "
+        cecho(string.format("&lt;white&gt;%s[%d]&lt;reset&gt; %s &lt;dim_grey&gt;(%s)&lt;reset&gt;\n",
+            marker, i, r.roomName or "?", r.areaName or "?"))
+    end
+    cecho(string.format("&lt;dim_grey&gt;    Use: go &lt;n&gt; | nx&lt;reset&gt;\n"))
+end
+
+function aard.snd:goToResult(index)
+    index = tonumber(index)
+    if not index or index &lt; 1 or index &gt; #self.results then
+        cecho(string.format("\n&lt;yellow&gt;[SnD]&lt;reset&gt; Invalid index. Range: 1-%d\n", #self.results))
+        return
+    end
+    self.currentIndex = index
+    local target = self.results[index]
+    if target and target.vnum then
+        cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Navigating to [%d] %s (%s)\n",
+            index, target.roomName or "?", target.areaName or "?"))
+        gotoRoom(target.vnum)
+    else
+        cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; No vnum for this result.\n")
+    end
+end
+
+function aard.snd:nextResult()
+    if #self.results == 0 then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No results. Run a search first.\n")
+        return
+    end
+    self.currentIndex = self.currentIndex + 1
+    if self.currentIndex &gt; #self.results then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; End of results.\n")
+        self.currentIndex = #self.results
+        return
+    end
+    self:goToResult(self.currentIndex)
+end
+
+-- -------------------------------------------------------
+-- Campaign Management
+-- -------------------------------------------------------
+
+function aard.snd:parseCampaignStart(headerLine)
+    self.cpParsing = true
+    self.cpLines = {}
+    local area = headerLine:match("in (.+)%.$")
+    self.campaign = {
+        type = area and "area" or "room",
+        mobs = {},
+        killed = {},
+        area = area,
+        total = 0,
+        remaining = 0
+    }
+end
+
+function aard.snd:parseCampaignMob(line)
+    if not self.cpParsing or not self.campaign then return end
+    local mob, room = line:match("^%s*(.-)%s+%((.+)%)%s*$")
+    if mob and room then
+        self.campaign.type = "room"
+        table.insert(self.campaign.mobs, {
+            keyword = mob:match("^%s*(.-)%s*$"),
+            roomName = room,
+            status = "alive"
+        })
+    else
+        mob = line:match("^%s*(.-)%s*$")
+        if mob and mob ~= "" then
+            self.campaign.type = self.campaign.type or "area"
+            table.insert(self.campaign.mobs, {
+                keyword = mob,
+                status = "alive"
+            })
+        end
+    end
+end
+
+function aard.snd:parseCampaignEnd()
+    self.cpParsing = false
+    if self.campaign then
+        self.campaign.total = #self.campaign.mobs
+        self.campaign.remaining = self.campaign.total
+        self:displayCampaign()
+    end
+end
+
+function aard.snd:markMobKilled(keyword)
+    if not self.campaign then return end
+    for _, mob in ipairs(self.campaign.mobs) do
+        if mob.keyword == keyword and mob.status ~= "killed" then
+            mob.status = "killed"
+            self.campaign.remaining = self.campaign.remaining - 1
+            cecho(string.format("\n&lt;green&gt;[SnD]&lt;reset&gt; Campaign mob killed: %s (%d/%d remaining)\n",
+                keyword, self.campaign.remaining, self.campaign.total))
+            if self.campaign.remaining == 1 and aard.config and aard.config.snd_cpnoexp == "on" then
+                send("noexp")
+                cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; Last campaign mob - noexp toggled.\n")
+            end
+            -- Update GUI panel on kill
+            pcall(function() self:updateGUI() end)
+            return
+        end
+    end
+end
+
+function aard.snd:displayCampaign()
+    if not self.campaign or #self.campaign.mobs == 0 then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No active campaign. Type 'cp check' first.\n")
+        return
+    end
+
+    cecho(string.format("\n&lt;cyan&gt;[SnD] Campaign&lt;reset&gt; (%s) - %d/%d remaining\n",
+        self.campaign.type or "?", self.campaign.remaining, self.campaign.total))
+
+    self.results = {}
+    local idx = 0
+    for i, mob in ipairs(self.campaign.mobs) do
+        local status_color = mob.status == "killed" and "&lt;dim_grey&gt;" or "&lt;white&gt;"
+        local status_icon = mob.status == "killed" and " [KILLED]" or ""
+        idx = idx + 1
+        cecho(string.format("%s  [%d] %s%s&lt;reset&gt;\n",
+            status_color, idx, mob.keyword, status_icon))
+
+        if mob.status ~= "killed" then
+            table.insert(self.results, {
+                roomName = mob.roomName or mob.keyword,
+                areaName = mob.areaName or self.campaign.area or "?",
+                vnum = mob.vnum,
+                mobKeyword = mob.keyword
+            })
+        end
+    end
+    self.currentIndex = 0
+    cecho(string.format("&lt;dim_grey&gt;    Use: go &lt;n&gt; | nx | ht &lt;mob&gt;&lt;reset&gt;\n"))
+
+    -- Update GUI panel
+    pcall(function() self:updateGUI() end)
+end
+
+-- -------------------------------------------------------
+-- Room Note System
+-- -------------------------------------------------------
+
+function aard.snd:roomNote(text)
+    local room = aard.map.current_room
+    if not room then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No current room detected.\n")
+        return
+    end
+    if text and text ~= "" then
+        setRoomUserData(room, "snd_note", text)
+        cecho(string.format("\n&lt;green&gt;[SnD]&lt;reset&gt; Room note set: %s\n", text))
+    else
+        local note = getRoomUserData(room, "snd_note")
+        if note and note ~= "" then
+            cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Room note: %s\n", note))
+        else
+            cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; No note for this room.\n")
+        end
+    end
+end
+
+-- -------------------------------------------------------
+-- Help System
+-- -------------------------------------------------------
+
+function aard.snd:help(topic)
+    local topics = {
+        overview = function()
+            cecho("\n&lt;cyan&gt;=== Search and Destroy Help ===&lt;reset&gt;\n")
+            cecho("&lt;white&gt;  Mob Hunting:&lt;reset&gt;\n")
+            cecho("    ht [mob]  - Hunt trick (sequential mob hunting)\n")
+            cecho("    ah        - Auto hunt (follow hunt trail)\n")
+            cecho("    ak        - Awesome kill (attack last mob)\n")
+            cecho("    qs        - Quick scan (scan for last mob)\n")
+            cecho("    qw &lt;mob&gt;  - Quick where (enhanced where)\n")
+            cecho("&lt;white&gt;  Navigation:&lt;reset&gt;\n")
+            cecho("    go &lt;n&gt;    - Navigate to numbered result\n")
+            cecho("    nx        - Navigate to next result\n")
+            cecho("&lt;white&gt;  Campaign:&lt;reset&gt;\n")
+            cecho("    xcp       - Show campaign mob list\n")
+            cecho("&lt;white&gt;  Config:&lt;reset&gt;\n")
+            cecho("    xset mark   - Set area start room\n")
+            cecho("    xset speed  - Toggle walk/run\n")
+            cecho("    roomnote    - Set/view room note\n")
+            cecho("    xhelp [cmd] - This help system\n")
+            cecho("&lt;cyan&gt;===============================&lt;reset&gt;\n")
+            cecho("&lt;yellow&gt;  NOTE: SnD is navigation-only.&lt;reset&gt;\n")
+            cecho("&lt;yellow&gt;  All kill commands require manual player input.&lt;reset&gt;\n")
+        end,
+        ht = function()
+            cecho("\n&lt;cyan&gt;[SnD] ht - Hunt Trick&lt;reset&gt;\n")
+            cecho("  Usage: ht [mob_keyword]\n")
+            cecho("  First call: stores mob keyword, sends 'hunt 1.&lt;mob&gt;'\n")
+            cecho("  Subsequent calls: increments counter, sends 'hunt 2.&lt;mob&gt;', etc.\n")
+            cecho("  New keyword resets counter.\n")
+        end,
+        ah = function()
+            cecho("\n&lt;cyan&gt;[SnD] ah - Auto Hunt&lt;reset&gt;\n")
+            cecho("  Usage: ah\n")
+            cecho("  Follows the last hunt direction, then hunts again.\n")
+            cecho("  Aborts if in combat. Use ht first to set mob.\n")
+        end,
+        ak = function()
+            cecho("\n&lt;cyan&gt;[SnD] ak - Awesome Kill&lt;reset&gt;\n")
+            cecho("  Usage: ak\n")
+            cecho("  Sends configured attack command on last mob.\n")
+            cecho("  Uses vconfig attack1 setting.\n")
+        end,
+        qs = function()
+            cecho("\n&lt;cyan&gt;[SnD] qs - Quick Scan&lt;reset&gt;\n")
+            cecho("  Usage: qs\n")
+            cecho("  Sends 'scan' and highlights last mob in results.\n")
+        end,
+        qw = function()
+            cecho("\n&lt;cyan&gt;[SnD] qw - Quick Where&lt;reset&gt;\n")
+            cecho("  Usage: qw &lt;mob_keyword&gt;\n")
+            cecho("  Enhanced 'where' with numbered results.\n")
+            cecho("  Use go &lt;n&gt; to navigate to a result.\n")
+        end,
+        go = function()
+            cecho("\n&lt;cyan&gt;[SnD] go - Go To Result&lt;reset&gt;\n")
+            cecho("  Usage: go &lt;number&gt;\n")
+            cecho("  Navigate to a numbered search result.\n")
+        end,
+        nx = function()
+            cecho("\n&lt;cyan&gt;[SnD] nx - Next Result&lt;reset&gt;\n")
+            cecho("  Usage: nx\n")
+            cecho("  Navigate to the next search result.\n")
+        end,
+        xcp = function()
+            cecho("\n&lt;cyan&gt;[SnD] xcp - Campaign List&lt;reset&gt;\n")
+            cecho("  Usage: xcp\n")
+            cecho("  Display campaign mobs with kill status.\n")
+            cecho("  Use go &lt;n&gt; to navigate to a mob.\n")
+        end,
+        xset = function()
+            cecho("\n&lt;cyan&gt;[SnD] xset - Settings&lt;reset&gt;\n")
+            cecho("  xset mark  - Mark current room as area start\n")
+            cecho("  xset speed - Toggle walk/run mode\n")
+        end,
+    }
+
+    topic = topic and topic:lower() or "overview"
+    if topics[topic] then
+        topics[topic]()
+    else
+        cecho(string.format("\n&lt;yellow&gt;[SnD]&lt;reset&gt; Unknown topic: %s. Try: xhelp\n", topic))
+    end
+end
+
+-- -------------------------------------------------------
+-- Campaign GUI Panel
+-- -------------------------------------------------------
+
+function aard.snd:createGUI()
+    if self.gui then return end
+    self.gui = {}
+    self.gui.cpWindow = Geyser.MiniConsole:new({
+        name = "sndCampaign",
+        autoWrap = true,
+        color = "black",
+        fontSize = 9,
+    })
+    GUIframe.addWindow(self.gui.cpWindow, "Campaign", "bottomleft")
+end
+
+function aard.snd:updateGUI()
+    if not self.gui then
+        -- Lazy init: only create GUI when first needed
+        pcall(function() self:createGUI() end)
+    end
+    if not self.gui or not self.gui.cpWindow then return end
+
+    local win = self.gui.cpWindow
+    win:clear()
+
+    if not self.campaign or #self.campaign.mobs == 0 then
+        win:cecho("&lt;cyan&gt;[SnD]&lt;reset&gt; No active campaign.\n")
+        win:cecho("&lt;dim_grey&gt;Type 'cp check' to load.\n")
+        return
+    end
+
+    win:cecho(string.format("&lt;cyan&gt;Campaign&lt;reset&gt; (%s) %d/%d remaining\n",
+        self.campaign.type or "?", self.campaign.remaining, self.campaign.total))
+    win:cecho("&lt;dim_grey&gt;----------------------------&lt;reset&gt;\n")
+
+    for i, mob in ipairs(self.campaign.mobs) do
+        if mob.status == "killed" then
+            win:cecho(string.format("&lt;dim_grey&gt; [%d] %s [KILLED]&lt;reset&gt;\n", i, mob.keyword))
+        else
+            win:cecho(string.format("&lt;white&gt; [%d] %s&lt;reset&gt;\n", i, mob.keyword))
+        end
+    end
+
+    win:cecho(string.format("\n&lt;dim_grey&gt;go &lt;n&gt; | nx | ht &lt;mob&gt;&lt;reset&gt;\n"))
+end</script>
+				<eventHandlerList />
+			</Script>
+		</ScriptGroup>
+		<ScriptGroup isActive="yes" isFolder="yes">
+			<name>gmcp</name>
 				<packageName></packageName>
 				<script></script>
 				<eventHandlerList />
@@ -7700,6 +8611,15 @@ end
 		Align:setValue(-1*align, 2500, "&lt;b&gt; &amp;nbsp; Align: "..align.."&lt;/b&gt;")
 	end
 	Align.front:setStyleSheet(GaugeFrontCSS:getCSS())
+
+	-- SnD: Abort hunt on combat entry
+	if aard.state == 8 then
+		if aard.snd and aard.snd.huntStatus == "hunting" then
+			aard.snd.huntDir = nil
+			aard.snd.huntStatus = "idle"
+			cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; Entered combat - hunt aborted.\n")
+		end
+	end
 end</script>
 					<eventHandlerList>
 						<string>gmcp.char.status</string>
