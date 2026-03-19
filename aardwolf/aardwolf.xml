@@ -5211,6 +5211,30 @@ end
 
 function round(n)
   return math.floor(n + 0.5)
+end
+
+-- T4: Stat Panel Widget
+function aard.updateStatPanel()
+    if not aard.gui.statPanel then
+        -- Lazy init: create stat panel on first call
+        aard.gui.statPanel = Geyser.Label:new({
+            name = "statPanel",
+            message = "",
+            fontSize = 9,
+            color = "#31363b",
+            fgColor = "white",
+        })
+        if GUIframe and GUIframe.addWindow then
+            GUIframe.addWindow(aard.gui.statPanel, "Stats", "topright")
+        end
+    end
+    if not gmcp.char.stats then return end
+    local s = gmcp.char.stats
+    aard.gui.statPanel:echo(string.format(
+        "&lt;b&gt;STR:%s INT:%s WIS:%s DEX:%s CON:%s LCK:%s | HR:%s DR:%s&lt;/b&gt;",
+        s.str or "?", s.int or "?", s.wis or "?", s.dex or "?",
+        s.con or "?", s.luck or "?", s.hr or "?", s.dr or "?"
+    ), "nocolor")
 end</script>
 			<eventHandlerList />
 				<Script isActive="yes" isFolder="no">
