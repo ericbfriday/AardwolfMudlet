@@ -5020,8 +5020,7 @@ end</script>
 				</Trigger>
 				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
 					<name>itemDB_id_line</name>
-					<script>-- Capture identify lines
-if aard.itemDB and aard.itemDB.parsing then
+					<script>if aard.itemDB and aard.itemDB.parsing then
     aard.itemDB:addParseLine(line)
 end</script>
 					<triggerType>0</triggerType>
@@ -5035,7 +5034,7 @@ end</script>
 					<colorTriggerFgColor>#000000</colorTriggerFgColor>
 					<colorTriggerBgColor>#000000</colorTriggerBgColor>
 					<regexCodeList>
-						<string>^\| .+$</string>
+						<string>^(?:\| .+|\w[\w ]*:.+)$</string>
 					</regexCodeList>
 					<regexCodePropertyList>
 						<integer>1</integer>
@@ -5043,8 +5042,7 @@ end</script>
 				</Trigger>
 				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
 					<name>itemDB_id_end</name>
-					<script>-- End identify capture on blank/divider line
-if aard.itemDB and aard.itemDB.parsing then
+					<script>if aard.itemDB and aard.itemDB.parsing then
     aard.itemDB:endParse()
 end</script>
 					<triggerType>0</triggerType>
@@ -5058,7 +5056,7 @@ end</script>
 					<colorTriggerFgColor>#000000</colorTriggerFgColor>
 					<colorTriggerBgColor>#000000</colorTriggerBgColor>
 					<regexCodeList>
-						<string>^\+-+\+$</string>
+						<string>^ A full appraisal</string>
 					</regexCodeList>
 					<regexCodePropertyList>
 						<integer>1</integer>
@@ -10980,24 +10978,46 @@ end
 
 function aard.itemDB:parseIdentifyBlock(lines)
     local item = {}
+    item.stat_mods = {}
     for _, line in ipairs(lines) do
-        local key, val = line:match("^| (%S+)%s*:%s*(.+)$")
-        if key and val then
-            key = key:lower():match("^%s*(.-)%s*$")
-            val = val:match("^%s*(.-)%s*$")
-            if key == "keywords" then item.keywords = val
-            elseif key == "name" then item.name = val
-            elseif key == "type" then item.type = val
-            elseif key == "wearable" then item.wearslot = val
-            elseif key == "level" then item.level = tonumber(val) or 0
-            elseif key == "weight" then item.weight = tonumber(val) or 0
-            elseif key == "score" then item.stats = val
-            elseif key == "flags" then item.flags = val
+        -- Parse tag-format lines (Key:value) — verified from game output
+        local tkey, tval = line:match("^(%w[%w ]-)%s*:%s*(.+)$")
+        if tkey and tval and not line:match("^|") then
+            tval = tval:match("^%s*(.-)%s*$")
+            local tk = tkey:lower()
+            if tk == "name" then item.name = tval
+            elseif tk == "id" then item.vnum = tonumber(tval) or 0
+            elseif tk == "type" then item.type = tval
+            elseif tk == "worn" then item.wearslot = tval
+            elseif tk == "wearable" then item.wearslot = item.wearslot or tval
+            elseif tk == "level" then item.level = tonumber(tval) or 0
+            elseif tk == "weight" then item.weight = tonumber(tval) or 0
+            elseif tk == "worth" then item.worth = tonumber(tval) or 0
+            elseif tk == "material" then item.material = tval
+            elseif tk == "flags" then item.flags = tval
+            elseif tk == "weapon type" then item.weapon_type = tval
+            elseif tk == "average dam" then item.avg_dam = tonumber(tval) or 0
+            else
+                local statval = tonumber(tval)
+                if statval then
+                    item.stat_mods[tk] = statval
+                end
             end
         end
-        -- Parse vnum from Id line -- UNVERIFIED pattern
-        local vnum = line:match("^| Id%s*:%s*(%d+)")
-        if vnum then item.vnum = tonumber(vnum) end
+        -- Fallback: parse boxed Keywords line (no tag equivalent)
+        local kw = line:match("^| Keywords%s+:%s*(.-)%s*|?$")
+        if kw then item.keywords = kw:match("^%s*(.-)%s*$") end
+        -- Fallback: parse boxed Score line (no tag equivalent)
+        local sc = line:match("^| Score%s+:%s*(.-)%s*|?$")
+        if sc then item.score = tonumber(sc:match("^%s*(.-)%s*$")) or 0 end
+    end
+    -- Serialize stat_mods to stats string
+    if next(item.stat_mods) then
+        local parts = {}
+        for k, v in pairs(item.stat_mods) do
+            table.insert(parts, k .. ":" .. tostring(v))
+        end
+        item.stats = table.concat(parts, ", ")
     end
     return item
 end
