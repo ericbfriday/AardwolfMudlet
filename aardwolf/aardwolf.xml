@@ -4056,7 +4056,11 @@ end</script>
 					<script>local dir = matches[2]:lower()
 aard.snd.huntDir = dir
 aard.snd.huntStatus = "hunting"
-cecho(string.format("\n&lt;green&gt;[SnD]&lt;reset&gt; Hunt direction: &lt;white&gt;%s&lt;reset&gt;. Type 'ah' to follow.\n", dir))</script>
+cecho(string.format("\n&lt;green&gt;[SnD]&lt;reset&gt; Hunt direction: &lt;white&gt;%s&lt;reset&gt;. Type 'ah' to follow.\n", dir))
+-- T9: Auto-hunt loop continuation
+if aard.snd.autoHuntActive then
+    tempTimer(0.3, function() aard.snd:autoHuntLoop() end)
+end</script>
 					<triggerType>0</triggerType>
 					<conditonLineDelta>0</conditonLineDelta>
 					<mStayOpen>0</mStayOpen>
@@ -4265,6 +4269,28 @@ end</script>
 					</regexCodePropertyList>
 				</Trigger>
 				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_gquest_kill</name>
+					<script>-- T7: GQuest mob kill notification
+cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Global Quest mob killed!\n")
+if aard.audioAlert then aard.audioAlert("Gquest") end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^Congratulations, that was one of the GLOBAL QUEST mobs!$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
 					<name>snd_cp_start</name>
 					<script>aard.snd:parseCampaignStart()
 cecho("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Parsing campaign mobs...\n")</script>
@@ -4349,6 +4375,208 @@ end</script>
 					<colorTriggerBgColor>#000000</colorTriggerBgColor>
 					<regexCodeList>
 						<string>^(.*)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_dxp_on</name>
+					<script>-- T25: Double XP detector
+aard.dxp = true
+cecho("\n&lt;green&gt;*** DOUBLE XP ACTIVE ***&lt;reset&gt;\n")
+if aard.audioAlert then aard.audioAlert("Alert") end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^.*DOUBLE EXPERIENCE.*$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_dxp_off</name>
+					<script>-- T25: Double XP ended -- UNVERIFIED pattern
+aard.dxp = false
+cecho("\n&lt;yellow&gt;*** Double XP ended ***&lt;reset&gt;\n")</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^.*double experience has ended.*$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_tick</name>
+					<script>-- T5: Tick timer sync
+aard.gui = aard.gui or {}
+aard.gui.tickTimer = aard.gui.tickTimer or {}
+aard.gui.tickTimer.lastTick = os.time()
+aard.gui.tickTimer.interval = 45  -- Aardwolf tick interval ~45s -- UNVERIFIED
+if aard.config and aard.config.debug == "on" then
+    cecho("\n&lt;dim_grey&gt;[Tick]&lt;reset&gt; Tick detected, timer reset.\n")
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^--&gt; TICK &lt;--$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+			</TriggerGroup>
+			<TriggerGroup isActive="yes" isFolder="yes" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+				<name>spellup</name>
+				<script></script>
+				<triggerType>0</triggerType>
+				<conditonLineDelta>0</conditonLineDelta>
+				<mStayOpen>0</mStayOpen>
+				<mCommand></mCommand>
+				<packageName></packageName>
+				<mFgColor>#ff0000</mFgColor>
+				<mBgColor>#ffff00</mBgColor>
+				<mSoundFile></mSoundFile>
+				<colorTriggerFgColor>#000000</colorTriggerFgColor>
+				<colorTriggerBgColor>#000000</colorTriggerBgColor>
+				<regexCodeList />
+				<regexCodePropertyList />
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_affon</name>
+					<script>local sn = tonumber(matches[2])
+local duration = tonumber(matches[3])
+if sn and duration and aard.spellup then
+    aard.spellup:onAffectOn(sn, duration)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^\{affon\}(\d+),(\d+)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_affoff</name>
+					<script>local sn = tonumber(matches[2])
+if sn and aard.spellup then
+    aard.spellup:onAffectOff(sn)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^\{affoff\}(\d+)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_recoff</name>
+					<script>local sn = tonumber(matches[2])
+if sn and aard.spellup then
+    aard.spellup:onRecoveryEnd(sn)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^\{recoff\}(\d+)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_feel_less</name>
+					<script>if aard.spellup then
+    aard.spellup:onBuffWearOff(matches[2])
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^You feel less (.+)\.$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_spell_worn_off</name>
+					<script>if aard.spellup then
+    aard.spellup:onBuffWearOff(matches[2])
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^The (.+) spell has worn off\.$</string>
 					</regexCodeList>
 					<regexCodePropertyList>
 						<integer>1</integer>
@@ -4782,6 +5010,133 @@ end</script>
 					<packageName></packageName>
 					<regex>^roomnote(?: (.+))?$</regex>
 				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>xrt</name>
+					<script>-- T8: Portal-aware runto
+aard.snd:portalRunto(matches[2])</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^xrt(?: (.+))?$</regex>
+				</Alias>
+			</AliasGroup>
+			<AliasGroup isActive="yes" isFolder="yes">
+				<name>spellup</name>
+				<script></script>
+				<command></command>
+				<packageName></packageName>
+				<regex></regex>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_add</name>
+					<script>local spell = matches[2]
+local minMana = matches[3]
+if spell and aard.spellup then
+    aard.spellup:add(spell, minMana)
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su add (.+?)(?:\s+(\d+))?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_remove</name>
+					<script>local spell = matches[2]
+if spell and aard.spellup then
+    aard.spellup:remove(spell)
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su remove (.+)$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_list</name>
+					<script>if aard.spellup then
+    aard.spellup:show()
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su list$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_clear</name>
+					<script>if aard.spellup then
+    aard.spellup:clear()
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su clear$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_now</name>
+					<script>if aard.spellup then
+    aard.spellup:run(true)
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su now$</regex>
+				</Alias>
+			</AliasGroup>
+			<AliasGroup isActive="yes" isFolder="yes">
+				<name>leveling</name>
+				<packageName></packageName>
+				<script></script>
+				<Alias isActive="yes" isFolder="no">
+					<name>areaindex_add</name>
+					<script>-- T24: Area index maintenance
+local fullname = matches[2]
+local shortname = matches[3]
+local minlvl = tonumber(matches[4]) or 1
+local maxlvl = tonumber(matches[5]) or 201
+aard.areaInfo = aard.areaInfo or {}
+aard.areaInfo[fullname] = {zone = shortname, min = minlvl, max = maxlvl}
+-- Rebuild areaIndex
+if aard.buildAreaIndex then pcall(aard.buildAreaIndex) end
+cecho(string.format("\n&lt;green&gt;[AreaIndex]&lt;reset&gt; Added: %s (%s) lvl %d-%d\n", fullname, shortname, minlvl, maxlvl))
+-- Save custom entries
+local path = getMudletHomeDir().."/aardwolf/areaindex-custom.lua"
+aard.customAreaInfo = aard.customAreaInfo or {}
+aard.customAreaInfo[fullname] = {zone = shortname, min = minlvl, max = maxlvl}
+table.save(path, aard.customAreaInfo)</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^areaindex add (.+) (\w+) (\d+) (\d+)$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>areaindex_list</name>
+					<script>-- T24: List area index entries
+local filter = matches[2] and matches[2]:lower() or nil
+cecho("\n&lt;cyan&gt;[AreaIndex]&lt;reset&gt; Area List:\n")
+local count = 0
+if aard.areaInfo then
+    for name, info in pairs(aard.areaInfo) do
+        if not filter or name:lower():find(filter) or info.zone:lower():find(filter) then
+            cecho(string.format("  &lt;white&gt;%s&lt;reset&gt; (%s) lvl %d-%d\n", name, info.zone, info.min or 0, info.max or 0))
+            count = count + 1
+        end
+    end
+end
+cecho(string.format("&lt;dim_grey&gt;  %d entries%s&lt;reset&gt;\n", count, filter and " (filtered)" or ""))</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^areaindex list(?: (.+))?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>areaindex_lookup</name>
+					<script>-- T24: Lookup area by name or shortname
+local query = matches[2]:lower()
+cecho("\n&lt;cyan&gt;[AreaIndex]&lt;reset&gt; Lookup: "..matches[2].."\n")
+local found = false
+if aard.areaInfo then
+    for name, info in pairs(aard.areaInfo) do
+        if name:lower():find(query) or info.zone:lower():find(query) then
+            cecho(string.format("  &lt;white&gt;%s&lt;reset&gt; (zone: %s, lvl: %d-%d)\n", name, info.zone, info.min or 0, info.max or 0))
+            found = true
+        end
+    end
+end
+if not found then cecho("  &lt;yellow&gt;No matches found.&lt;reset&gt;\n") end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^areaindex lookup (.+)$</regex>
+				</Alias>
 			</AliasGroup>
 		</AliasGroup>
 	</AliasPackage>
@@ -5007,6 +5362,13 @@ aard.configDefault = {
 ["snd_cpnoexp"]="on", -- Auto-noexp on last campaign mob
 ["snd_speed"]="run", -- walk|run movement mode
 ["snd_huntmode"]="single", -- single|auto hunt step mode
+["debug"]="off", -- on|off — gates verbose debug output
+["pup_report"]="on", -- on|off — master toggle for pup stat reporter
+["pup_maxgroup"]=5, -- max group size for pup reporter to fire
+["su_delay"]="0.4", -- seconds between spellup casts
+["su_enabled"]="on", -- master spellup toggle
+["inv_autoid"]="off", -- auto-send "id" on picked up items
+["inv_auction_notify"]="on", -- notify on auction_watch matches
 }
 
 --Automatically toggle noexp once your TNL is less than this amount on CP level +1
@@ -8557,6 +8919,102 @@ function aard.snd:createGUI()
     GUIframe.addWindow(self.gui.cpWindow, "Campaign", "bottomleft")
 end
 
+-- -------------------------------------------------------
+-- T8: Portal-Aware Runto
+-- -------------------------------------------------------
+
+aard.snd.portals = aard.snd.portals or {}
+
+function aard.snd:portalRunto(area)
+    if not area then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; Usage: xrt &lt;area&gt;\n")
+        return
+    end
+    area = area:lower():match("^%s*(.-)%s*$")
+    -- Check snd_marks for a start room
+    if aard.config and aard.config.snd_marks then
+        local mark = aard.config.snd_marks[area]
+        if mark then
+            cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Using marked start room for %s\n", area))
+            gotoRoom(mark)
+            return
+        end
+    end
+    -- Check portal table
+    if self.portals[area] then
+        cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Using portal shortcut for %s\n", area))
+        send(self.portals[area])
+        return
+    end
+    -- Fallback to normal runto
+    send("runto " .. area)
+end
+
+-- -------------------------------------------------------
+-- T9: Auto-Hunt Loop (snd_huntmode = "auto")
+-- -------------------------------------------------------
+
+function aard.snd:autoHuntLoop()
+    if not aard.config or aard.config.snd_huntmode ~= "auto" then return end
+    if aard.state == 8 then
+        cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; Combat detected — auto-hunt stopped.\n")
+        self.autoHuntActive = false
+        return
+    end
+    if self.huntStatus == "found" then
+        cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Mob found! Auto-hunt complete.\n")
+        self.autoHuntActive = false
+        if aard.audioAlert then aard.audioAlert("Alert") end
+        return
+    end
+    if self.huntStatus == "lost" then
+        cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; Mob lost — auto-hunt stopped.\n")
+        self.autoHuntActive = false
+        return
+    end
+    -- Safety ceiling: max 50 steps
+    self.autoHuntSteps = (self.autoHuntSteps or 0) + 1
+    if self.autoHuntSteps &gt; 50 then
+        cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; Auto-hunt safety limit (50 steps) reached. Stopping.\n")
+        self.autoHuntActive = false
+        self.autoHuntSteps = 0
+        return
+    end
+    if self.huntDir then
+        send(self.huntDir)
+        self.huntDir = nil
+        local cmd = string.format("hunt %d.%s", self.huntCount, self.lastMob)
+        tempTimer(0.5, function()
+            send(cmd)
+            tempTimer(1.0, function() aard.snd:autoHuntLoop() end)
+        end)
+    end
+end
+
+-- -------------------------------------------------------
+-- T10: Enhanced Where Response Processing
+-- -------------------------------------------------------
+
+function aard.snd:processWhereResult(line)
+    if not self.lastMob then return end
+    -- Parse: "mob_name is in Room Name (Area Name)."
+    local roomName, areaName = line:match("is in (.+) %((.+)%)%.")
+    if roomName and areaName then
+        local rooms = aard.searchRoomExact and aard.searchRoomExact(roomName) or {}
+        if rooms then
+            for vnum, _ in pairs(rooms) do
+                table.insert(self.results, {
+                    vnum = vnum,
+                    roomName = roomName,
+                    areaName = areaName,
+                    areaId = getRoomArea(vnum)
+                })
+                break
+            end
+        end
+    end
+end
+
 function aard.snd:updateGUI()
     if not self.gui then
         -- Lazy init: only create GUI when first needed
@@ -8609,6 +9067,251 @@ function aard.snd:updateGUI()
     end
 end</script>
 				<eventHandlerList />
+			</Script>
+		</ScriptGroup>
+		<ScriptGroup isActive="yes" isFolder="yes">
+			<name>spellup</name>
+			<packageName></packageName>
+			<script></script>
+			<eventHandlerList />
+			<Script isActive="yes" isFolder="no">
+				<name>spellup_core</name>
+				<packageName></packageName>
+				<script>-- =============================================================
+-- Spellup Manager (Module 5)
+-- Self-buff list management, iteration engine, buff tracking
+-- =============================================================
+
+aard.spellup = aard.spellup or {}
+aard.spellup.list = {}
+aard.spellup.active = {}
+aard.spellup.activeByNumber = {}
+aard.spellup.running = false
+aard.spellup.paused = false
+
+-- SN-to-name mapping (common spellup buffs)
+aard.spellup.snToName = {
+    [201] = "sanctuary",        -- UNVERIFIED SN
+    [72]  = "shield",           -- UNVERIFIED SN
+    [1]   = "armor",            -- UNVERIFIED SN
+    [3]   = "bless",            -- UNVERIFIED SN
+    [39]  = "fly",              -- UNVERIFIED SN
+    [24]  = "detect invis",     -- UNVERIFIED SN
+    [53]  = "haste",            -- UNVERIFIED SN
+    [158] = "frenzy",           -- UNVERIFIED SN
+    [173] = "barkskin",         -- UNVERIFIED SN
+    [105] = "combat mind",
+    [518] = "gaias revenge",
+    [432] = "rally",
+    [433] = "pure faith",
+    [414] = "party sanctuary",
+    [160] = "divine faith",
+    [116] = "flesh armor",      -- UNVERIFIED SN
+    [117] = "inertial barrier", -- UNVERIFIED SN
+    [118] = "energy shield",    -- UNVERIFIED SN
+    [119] = "thought shield",   -- UNVERIFIED SN
+    [120] = "intellect fortress", -- UNVERIFIED SN
+    [121] = "displacement",     -- UNVERIFIED SN
+    [106] = "accelerate",       -- UNVERIFIED SN
+    [107] = "heighten senses",  -- UNVERIFIED SN
+}
+
+aard.spellup.nameToSn = {}
+for sn, name in pairs(aard.spellup.snToName) do
+    aard.spellup.nameToSn[name] = sn
+end
+
+function aard.spellup:add(spell, minMana)
+    spell = spell:lower():match("^%s*(.-)%s*$")
+    minMana = tonumber(minMana) or 100
+    for _, entry in ipairs(self.list) do
+        if entry.spell == spell then
+            cecho(string.format("\n&lt;yellow&gt;[SU]&lt;reset&gt; %s already in spellup list.\n", spell))
+            return
+        end
+    end
+    table.insert(self.list, {spell = spell, selfOnly = true, minMana = minMana})
+    self:save()
+    cecho(string.format("\n&lt;green&gt;[SU]&lt;reset&gt; Added: %s (min mana: %d)\n", spell, minMana))
+end
+
+function aard.spellup:remove(spell)
+    spell = spell:lower():match("^%s*(.-)%s*$")
+    for i, entry in ipairs(self.list) do
+        if entry.spell == spell then
+            table.remove(self.list, i)
+            self:save()
+            cecho(string.format("\n&lt;green&gt;[SU]&lt;reset&gt; Removed: %s\n", spell))
+            return
+        end
+    end
+    cecho(string.format("\n&lt;yellow&gt;[SU]&lt;reset&gt; %s not found in spellup list.\n", spell))
+end
+
+function aard.spellup:show()
+    if #self.list == 0 then
+        cecho("\n&lt;yellow&gt;[SU]&lt;reset&gt; Spellup list empty. Use: su add &lt;spell&gt;\n")
+        return
+    end
+    cecho("\n&lt;cyan&gt;[SU] Spellup List:&lt;reset&gt;\n")
+    for i, entry in ipairs(self.list) do
+        local status = self.active[entry.spell] and "&lt;green&gt;ON " or "&lt;red&gt;OFF "
+        cecho(string.format("  [%d] %s%s&lt;reset&gt; (min mana: %d)\n", i, status, entry.spell, entry.minMana))
+    end
+end
+
+function aard.spellup:clear()
+    self.list = {}
+    self:save()
+    cecho("\n&lt;green&gt;[SU]&lt;reset&gt; Spellup list cleared.\n")
+end
+
+function aard.spellup:onAffectOn(sn, duration)
+    local name = self.snToName[sn]
+    if name then
+        self.active[name] = true
+        self.activeByNumber[sn] = {expires = os.clock() + (duration * 2), name = name}
+    end
+end
+
+function aard.spellup:onAffectOff(sn)
+    local name = self.snToName[sn]
+    if name then
+        self.active[name] = false
+        self.activeByNumber[sn] = nil
+        if aard.config and aard.config["su_enabled"] == "on" and aard.state ~= 8 and not self.running then
+            tempTimer(1.0, function() aard.spellup:run(false) end)
+        end
+    end
+end
+
+function aard.spellup:onRecoveryEnd(sn)
+    local name = self.snToName[sn]
+    if name then
+        cecho(string.format("\n&lt;cyan&gt;[SU]&lt;reset&gt; %s recovery ended — ready to recast.\n", name))
+    end
+end
+
+function aard.spellup:onBuffWearOff(buffName)
+    buffName = buffName:lower():match("^%s*(.-)%s*$")
+    if self.active[buffName] then
+        self.active[buffName] = false
+    end
+end
+
+function aard.spellup:run(force)
+    if aard.config and aard.config["su_enabled"] ~= "on" then
+        cecho("\n&lt;yellow&gt;[SU]&lt;reset&gt; Spellup disabled. Use: vconfig su_enabled on\n")
+        return
+    end
+    if self.running then return end
+    if aard.state == 8 then
+        cecho("\n&lt;red&gt;[SU]&lt;reset&gt; In combat — spellup deferred.\n")
+        self.paused = true
+        return
+    end
+    self.running = true
+    self:iterate(1, force)
+end
+
+function aard.spellup:iterate(index, force)
+    if index &gt; #self.list then
+        self.running = false
+        cecho("\n&lt;green&gt;[SU]&lt;reset&gt; Spellup complete.\n")
+        return
+    end
+    if aard.state == 8 then
+        self.running = false
+        self.paused = true
+        cecho("\n&lt;red&gt;[SU]&lt;reset&gt; Combat detected — spellup paused.\n")
+        return
+    end
+    local entry = self.list[index]
+    if not force and self.active[entry.spell] then
+        self:iterate(index + 1, force)
+        return
+    end
+    if aard.mp &lt; entry.minMana then
+        cecho(string.format("\n&lt;yellow&gt;[SU]&lt;reset&gt; Low mana for %s (need %d, have %d). Stopping.\n",
+            entry.spell, entry.minMana, aard.mp))
+        self.running = false
+        return
+    end
+    send("cast " .. entry.spell)
+    self.active[entry.spell] = true
+    local delay = tonumber(aard.config and aard.config["su_delay"] or "0.4") or 0.4
+    tempTimer(delay, function()
+        aard.spellup:iterate(index + 1, force)
+    end)
+end
+
+function aard.spellup:save()
+    if not aard.name or aard.name == "" then return end
+    local path = getMudletHomeDir() .. "/aardwolf/spellup-" .. aard.name .. ".lua"
+    table.save(path, self.list)
+end
+
+function aard.spellup:load()
+    if not aard.name or aard.name == "" then return end
+    local path = getMudletHomeDir() .. "/aardwolf/spellup-" .. aard.name .. ".lua"
+    if io.exists(path) then
+        table.load(path, self.list)
+        cecho(string.format("\n&lt;cyan&gt;[SU]&lt;reset&gt; Loaded %d spellup entries for %s.\n", #self.list, aard.name))
+    else
+        self:loadDefaults()
+    end
+end
+
+aard.spellup.classDefaults = {
+    [0] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy"},
+    [1] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy", "bless"},
+    [2] = {"armor", "shield", "fly", "sanctuary", "haste"},
+    [3] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy"},
+    [4] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy", "barkskin"},
+    [5] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy", "bless"},
+    [6] = {"flesh armor", "inertial barrier", "energy shield", "thought shield",
+           "intellect fortress", "displacement", "combat mind", "accelerate",
+           "heighten senses"},
+}
+
+function aard.spellup:loadDefaults(classId)
+    classId = classId or (aard.char and aard.char.class) or nil
+    if classId == nil then
+        cecho("\n&lt;yellow&gt;[SU]&lt;reset&gt; No class detected. Add spells manually: su add &lt;spell&gt;\n")
+        return
+    end
+    classId = tonumber(classId)
+    local defaults = self.classDefaults[classId]
+    if not defaults then return end
+    self.list = {}
+    for _, spell in ipairs(defaults) do
+        table.insert(self.list, {spell = spell, selfOnly = true, minMana = 100})
+    end
+    self:save()
+    cecho(string.format("\n&lt;green&gt;[SU]&lt;reset&gt; Loaded %d default spells for class %s.\n", #defaults, tostring(classId)))
+end</script>
+				<eventHandlerList />
+			</Script>
+			<Script isActive="yes" isFolder="no">
+				<name>spellup_events</name>
+				<packageName></packageName>
+				<script>function aard_spellup_onConnect()
+    send("tags spellups on", false)
+    tempTimer(3.0, function()
+        if aard.spellup then aard.spellup:load() end
+    end)
+end
+
+function aard_spellup_onStatus()
+    if aard.state == 3 and aard.spellup and aard.spellup.paused then
+        aard.spellup.paused = false
+        tempTimer(1.0, function() aard.spellup:run(false) end)
+    end
+end</script>
+				<eventHandlerList>
+					<string>inGame</string>
+					<string>gmcp.char.status</string>
+				</eventHandlerList>
 			</Script>
 		</ScriptGroup>
 		<ScriptGroup isActive="yes" isFolder="yes">
@@ -9074,6 +9777,20 @@ end</script>
 	if aard.hp &gt; aard.maxhp then
 		aard.hp = aard.maxhp
 	end
+	-- T3: HP gauge color thresholds
+	local hp_pct_num = tonumber(hp_pct) or 100
+	if HealthFrontCSS then
+		if hp_pct_num &lt; 25 then
+			HealthFrontCSS:set("background-color", "QLinearGradient(x1:0,y1:0,x2:0,y2:1,stop:0 #cc0000,stop:1 #660000)")
+		elseif hp_pct_num &lt; 50 then
+			HealthFrontCSS:set("background-color", "QLinearGradient(x1:0,y1:0,x2:0,y2:1,stop:0 #cc6600,stop:1 #663300)")
+		elseif hp_pct_num &lt; 75 then
+			HealthFrontCSS:set("background-color", "QLinearGradient(x1:0,y1:0,x2:0,y2:1,stop:0 #b0b000,stop:1 #555500)")
+		else
+			HealthFrontCSS:set("background-color", "QLinearGradient(x1:0,y1:0,x2:0,y2:1,stop:0 "..aard.hpc1..",stop:1 "..aard.hpc2..")")
+		end
+		Health.front:setStyleSheet(HealthFrontCSS:getCSS())
+	end
 	Health:setValue(aard.hp, aard.maxhp,"&lt;b&gt; &amp;nbsp; "..aard.hp.."hp | "..string.format("%i", hp_pct).."% &amp;nbsp; ("..aard.hpot..")&lt;/b&gt;")
 	Mana:setValue(aard.mp, aard.maxmp,"&lt;b&gt; &amp;nbsp; "..aard.mp.."mp | "..string.format("%i", mp_pct).."% &amp;nbsp; ("..aard.spot..")&lt;/b&gt;")
 	Moves:setValue(aard.mv, aard.maxmv,"&lt;b&gt; &amp;nbsp; "..aard.mv.."mv | "..string.format("%i", mv_pct).."% &amp;nbsp; ("..aard.mpot..")&lt;/b&gt;")
@@ -9129,6 +9846,14 @@ end</script>
   	end
 	end
   aard.map:parseGmcpRoom()
+
+  -- T6: Display room notes on entry
+  if aard.map.current_room then
+    local note = getRoomUserData(aard.map.current_room, "snd_note")
+    if note and note ~= "" then
+      cecho(string.format("\n&lt;yellow&gt;[Note]&lt;reset&gt; %s\n", note))
+    end
+  end
 	
 end
 -- Parse gmcp.room data from the mud
@@ -9261,6 +9986,19 @@ end
 					<script>function onName()
 	aard.name = gmcp.char.base.name
 	aard.tnlmax = gmcp.char.base.perlevel
+	-- Populate aard.char for class dispatch and display (T1)
+	aard.char = aard.char or {}
+	aard.char.name = gmcp.char.base.name
+	aard.char.class = tonumber(gmcp.char.base.class) or 0
+	aard.char.subclass = gmcp.char.base.subclass or ""
+	aard.char.tier = tonumber(gmcp.char.base.tier) or 0
+	aard.char.remorts = tonumber(gmcp.char.base.remorts) or 0
+	aard.char.level = tonumber(gmcp.char.base.level) or 1
+	aard.char.pups = tonumber(gmcp.char.base.pups) or 0
+	-- Trigger class module load
+	if aard.combat and aard.combat.load then
+		pcall(aard.combat.load)
+	end
 	aard.config = aard.config or aard.configDefault or {}
   if io.exists(getMudletHomeDir().."/aardwolf/config-"..gmcp.char.base.name..".lua") then
     table.load(getMudletHomeDir().."/aardwolf/config-"..gmcp.char.base.name..".lua", aard.config)
@@ -9277,6 +10015,29 @@ end
 end</script>
 					<eventHandlerList>
 						<string>gmcp.char.base</string>
+					</eventHandlerList>
+				</Script>
+				<Script isActive="yes" isFolder="no">
+					<name>onStats</name>
+					<packageName></packageName>
+					<script>function onStats()
+	if not gmcp.char.stats then return end
+	aard.stats = aard.stats or {}
+	aard.stats.str = tonumber(gmcp.char.stats.str) or 0
+	aard.stats.int = tonumber(gmcp.char.stats.int) or 0
+	aard.stats.wis = tonumber(gmcp.char.stats.wis) or 0
+	aard.stats.dex = tonumber(gmcp.char.stats.dex) or 0
+	aard.stats.con = tonumber(gmcp.char.stats.con) or 0
+	aard.stats.luck = tonumber(gmcp.char.stats.luck) or 0
+	aard.stats.hr = tonumber(gmcp.char.stats.hr) or 0
+	aard.stats.dr = tonumber(gmcp.char.stats.dr) or 0
+	-- Update stat panel if it exists
+	if aard.updateStatPanel then
+		pcall(aard.updateStatPanel)
+	end
+end</script>
+					<eventHandlerList>
+						<string>gmcp.char.stats</string>
 					</eventHandlerList>
 				</Script>
 			</ScriptGroup>
