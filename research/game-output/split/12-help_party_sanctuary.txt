@@ -1,0 +1,26 @@
+help party sanctuary
+----------------------------------------------------------------------------
+Help Keywords : 'Party Sanctuary'.
+Help Category : Enhancement.
+Related Helps : Sanctuary.
+Last Updated  : 2024-11-17 09:17:51.
+----------------------------------------------------------------------------
+Syntax: cast 'party sanctuary'
+Spell Number: 414
+
+With experience and power, a cleric can cast a divine shield
+over their party, protecting them from the dangers and travails
+of the dungeon.
+
+Spell available only to the Primary Class Cleric.
+
+Primary stat: Wisdom.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------
+
+
+----------------------------------------------------------------------------
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >

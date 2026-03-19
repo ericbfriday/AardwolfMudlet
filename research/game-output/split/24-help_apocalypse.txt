@@ -1,0 +1,25 @@
+help apocalypse
+----------------------------------------------------------------------------
+Help Keywords : Apocalypse.
+Help Category : Attack Spell.
+Related Helps : Holy Fury, Repentance.
+Last Updated  : 2017-08-18 20:51:15.
+----------------------------------------------------------------------------
+
+Syntax: cast apocalypse <target>
+Damage: shadow
+Spell Number: 406
+
+Among the most powerful of all the spells a Paladin can call upon, this
+spell unleashes the sheer, unbridled, malevolent wrath of their deity upon
+the enemy in a blistering storm of divine retribution. Caught up in the
+blaze of this Light, the soul of the condemned must stand alone against the
+Apocalypse.  This spell targets a single victim.
+
+Spell available only to the Primary Class Paladin.
+
+Primary stat: Intelligence.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------

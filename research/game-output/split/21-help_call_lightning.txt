@@ -1,0 +1,22 @@
+help call lightning
+----------------------------------------------------------------------------
+Help Keywords : 'Call Lightning'.
+Help Category : Attack Spell.
+Related Helps : Weather.
+Last Updated  : 2020-09-24 00:36:42.
+----------------------------------------------------------------------------
+Syntax: cast 'call lightning'
+Damage: electric
+Spell Number: 8
+
+This spell calls lightning bolts out of the sky to strike your foes.
+Call Lightning is a powerful area attack spell that does more damage
+when used outside.
+
+Spell available only to the Primary Class Ranger.
+
+Primary stat: Wisdom.
+Affected by : Constitution, Luck.
+
+
+----------------------------------------------------------------------------

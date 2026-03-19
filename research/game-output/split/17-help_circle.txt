@@ -1,0 +1,25 @@
+help circle
+----------------------------------------------------------------------------
+Help Keywords : Circle.
+Help Category : Attack Skill.
+Related Helps : Spiral.
+Last Updated  : 2017-08-18 21:20:34.
+----------------------------------------------------------------------------
+
+Syntax: circle
+Damage: pierce
+
+Whilst not a 'true' backstab, the circle discipline allows a thief to
+deftly step behind an opponent in combat and deliver a nasty blow to
+their vital organs. Whilst this sort of behaviour is generally frowned
+upon by more 'civilized' classes, that's never stopped the thieves from
+enjoying it...
+
+For those with high dexterity, there is a small chance of more than one
+blow being inflicted when you circle around your opponent.
+
+Primary stat: Dexterity.
+Affected by : Strength.
+
+
+----------------------------------------------------------------------------

@@ -1,0 +1,24 @@
+help death blow
+----------------------------------------------------------------------------
+Help Keywords : 'Death Blow'.
+Help Category : Attack Skill.
+Related Helps : Vorpal Flag.
+Last Updated  : 2017-08-04 23:21:34.
+----------------------------------------------------------------------------
+
+This is an automatic skill.
+
+Every true warrior lives for this moment- a critical hit upon their foe that
+strikes them down. The death blow skill gives a warrior a small chance to
+mortally wound their monster each round. Because of the intense practice
+and concentration necessary to break an opponent's defense and score a
+killing blow, only those who have studied primarily as a warrior may learn
+this skill.
+
+Skill available only to the Primary Class Warrior.
+
+Primary stat: Strength
+Affected by : Luck
+
+
+----------------------------------------------------------------------------

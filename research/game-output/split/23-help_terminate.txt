@@ -1,0 +1,27 @@
+help terminate
+----------------------------------------------------------------------------
+Help Keywords : Terminate.
+Help Category : Attack spell.
+Related Helps : None.
+Last Updated  : 2017-08-26 20:09:42.
+----------------------------------------------------------------------------
+
+Syntax: cast terminate
+Damage: holy
+Spell Number: 460
+
+A paladin can attempt to call upon their deity for assistance with finishing
+off a gravely injured opponent.  This can be used at any time to damage an
+opponent, but is of most use in the last 15% to 1% of an enemy's health
+(depending on the paladin's intelligence vs that of the victim)- a successful
+cast will do as many hits as necessary to finish off the victim, regardless
+of how many actual hit points they have.  If the spell is not successful, it
+will do a moderate amount of damage, based on INT and LUCK.
+
+Spell available only to the Primary Class Paladin.
+
+Primary Stat: Intelligence
+Affected by : Luck
+
+
+----------------------------------------------------------------------------

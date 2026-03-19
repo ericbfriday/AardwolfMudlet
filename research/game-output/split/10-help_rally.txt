@@ -1,0 +1,23 @@
+help rally
+----------------------------------------------------------------------------
+Help Keywords : Rally.
+Help Category : Enhancement.
+Related Helps : Enlightenment, Prayer of Fortune, Revelation.
+Last Updated  : 2017-08-29 17:20:53.
+----------------------------------------------------------------------------
+
+Syntax: cast 'rally' <target>
+Spell Number: 432
+
+A cleric can rally themselves or a friend to a cause. With their spirits
+thusly buoyed, the beneficiary is more likely to hit an opponent, and less
+likely to be hurt by an opponent. They will also find their constitution has
+been improved for the duration of the spell.
+
+Spell available only to the Primary Class Cleric.
+
+Primary stat: Wisdom
+Affected by : Intelligence, Luck
+
+
+----------------------------------------------------------------------------

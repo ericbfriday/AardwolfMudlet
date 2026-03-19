@@ -1,0 +1,4 @@
+help meteor swarm
+There is no help with that keyword.
+Try looking at 'help search <text>' to find helpfiles. For example if you were
+looking for help on scan, 'help search scan' would show the keywords.
