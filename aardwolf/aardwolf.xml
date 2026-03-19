@@ -4431,7 +4431,7 @@ cecho("\n&lt;yellow&gt;*** Double XP ended ***&lt;reset&gt;\n")</script>
 aard.gui = aard.gui or {}
 aard.gui.tickTimer = aard.gui.tickTimer or {}
 aard.gui.tickTimer.lastTick = os.time()
-aard.gui.tickTimer.interval = 45  -- Aardwolf tick interval ~45s -- UNVERIFIED
+aard.gui.tickTimer.interval = 30  -- Aardwolf tick interval ~30s (verified)
 if aard.config and aard.config.debug == "on" then
     cecho("\n&lt;dim_grey&gt;[Tick]&lt;reset&gt; Tick detected, timer reset.\n")
 end</script>
@@ -10041,31 +10041,31 @@ aard.spellup.activeByNumber = {}
 aard.spellup.running = false
 aard.spellup.paused = false
 
--- SN-to-name mapping (common spellup buffs)
+-- SN-to-name mapping (verified from in-game slist output)
 aard.spellup.snToName = {
-    [201] = "sanctuary",        -- UNVERIFIED SN
-    [72]  = "shield",           -- UNVERIFIED SN
-    [1]   = "armor",            -- UNVERIFIED SN
-    [3]   = "bless",            -- UNVERIFIED SN
-    [39]  = "fly",              -- UNVERIFIED SN
-    [24]  = "detect invis",     -- UNVERIFIED SN
-    [53]  = "haste",            -- UNVERIFIED SN
-    [158] = "frenzy",           -- UNVERIFIED SN
-    [173] = "barkskin",         -- UNVERIFIED SN
+    [71]  = "sanctuary",
+    [72]  = "shield",
+    [4]   = "armor",
+    [5]   = "bless",
+    [48]  = "fly",
+    [34]  = "detect invis",
+    [53]  = "haste",
+    [49]  = "frenzy",
+    [139] = "barkskin",
     [105] = "combat mind",
     [518] = "gaias revenge",
     [432] = "rally",
     [433] = "pure faith",
     [414] = "party sanctuary",
     [160] = "divine faith",
-    [116] = "flesh armor",      -- UNVERIFIED SN
-    [117] = "inertial barrier", -- UNVERIFIED SN
-    [118] = "energy shield",    -- UNVERIFIED SN
-    [119] = "thought shield",   -- UNVERIFIED SN
-    [120] = "intellect fortress", -- UNVERIFIED SN
-    [121] = "displacement",     -- UNVERIFIED SN
-    [106] = "accelerate",       -- UNVERIFIED SN
-    [107] = "heighten senses",  -- UNVERIFIED SN
+    [119] = "flesh armor",
+    [121] = "inertial barrier",
+    [252] = "energy shield",
+    [135] = "thought shield",
+    [123] = "intellect fortress",
+    [112] = "displacement",
+    [258] = "accelerate",
+    [120] = "heighten senses",
 }
 
 aard.spellup.nameToSn = {}
@@ -10635,11 +10635,12 @@ end</script>
 
 		local war = aard.combat.warrior
 
-		-- Key Abilities (verified from AardWiki)
+		-- Key Abilities (verified from in-game help output)
 		war.abilities = {
-		    hammer  = { level = 178, cmd = "hammer",    type = "skill" },
-		    death   = { level = 180, cmd = "death",     type = "skill" }, -- instakill chance
-		    bash    = { level = 1,   cmd = "bash",      type = "skill" }, -- UNVERIFIED level
+		    hammerswing = { level = 0, cmd = "hammerswing", type = "skill", note = "Blacksmith subclass only, area attack" },
+		    deathblow   = { level = 0, cmd = nil,           type = "passive", note = "Primary warrior only, auto-triggers" },
+		    berserk     = { level = 0, cmd = "berserk",     type = "enhancement" },
+		    bash        = { level = 0, cmd = "bash",        type = "skill" },
 		}
 
 		function war.rotation(target)
@@ -10649,14 +10650,15 @@ end</script>
 		    end
 		    local t = target or aard.combat.requireTarget("cr")
 		    if not t then return end
-		    send("hammer " .. t)
+		    send(aard.config["attack1"] .. " " .. t)
 		    tempTimer(0.3, function() send("bash " .. t) end)
 		end
 
 		function war.finisher(target)
 		    local t = target or aard.combat.requireTarget("fin")
 		    if not t then return end
-		    send("death " .. t)
+		    send("berserk")
+		    tempTimer(0.3, function() send(aard.config["attack1"] .. " " .. t) end)
 		end</script>
 							<eventHandlerList />
 						</Script>
@@ -10821,7 +10823,7 @@ end</script>
 		    holyfury    = { level = 9,   cmd = "cast 'holy fury'",    type = "spell" },
 		    divinefaith = { level = 34,  cmd = "cast 'divine faith'", type = "spell" }, -- spellup
 		    sanctuary   = { level = 55,  cmd = "cast 'sanctuary'",    type = "spell" },
-		    terminate   = { level = 68,  cmd = "cast 'terminate'",    type = "spell" }, -- instakill at &lt;=15% HP -- UNVERIFIED threshold
+		    terminate   = { level = 0,   cmd = "cast terminate",       type = "spell" }, -- instakill at 15%-1% HP (verified), no target needed
 		    holyword    = { level = 151, cmd = "cast 'holy word'",     type = "spell" },
 		    apocalypse  = { level = 182, cmd = "cast 'apocalypse'",    type = "spell" }, -- massive AoE
 		}
@@ -10843,7 +10845,7 @@ end</script>
 		    if aard.epct &gt; 0 and aard.epct &gt; 15 then
 		        aard.combat.echo(string.format("Enemy at %d%% — terminate works best at &lt;=15%%", aard.epct), "yellow")
 		    end
-		    send("cast 'terminate' " .. t)
+		    send("cast terminate")
 		end</script>
 							<eventHandlerList />
 						</Script>
@@ -11036,8 +11038,8 @@ function aard.itemDB:endEqParse()
     if not self.db then self:init() end
     if not self.db or not aard.name then return end
     for _, line in ipairs(self.eqLines) do
-        local slot, itemName = line:match("^&amp;lt;(.-)&amp;gt;%s+(.+)$")
-        if slot and itemName then
+        local slot, itemName = line:match("^%[ (.+?)%s+%]: (.+)$")
+        if slot and itemName and not itemName:match("^&amp;lt; empty &amp;gt;") then
             slot = slot:match("^%s*(.-)%s*$")
             itemName = itemName:match("^%s*(.-)%s*$")
             db:add(self.db.equipment, {
