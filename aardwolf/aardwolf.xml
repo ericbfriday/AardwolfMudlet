@@ -4382,9 +4382,10 @@ end</script>
 				</Trigger>
 				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
 					<name>snd_dxp_on</name>
-					<script>-- T25: Double XP detector
-aard.dxp = true
-cecho("\n&lt;green&gt;*** DOUBLE XP ACTIVE ***&lt;reset&gt;\n")
+					<script>aard.dxp = true
+local mins = matches[2] or "?"
+local donor = matches[3] or "someone"
+cecho(string.format("\n&lt;green&gt;*** DOUBLE XP for %s min (courtesy %s) ***&lt;reset&gt;\n", mins, donor))
 if aard.audioAlert then aard.audioAlert("Alert") end</script>
 					<triggerType>0</triggerType>
 					<conditonLineDelta>0</conditonLineDelta>
@@ -4397,7 +4398,7 @@ if aard.audioAlert then aard.audioAlert("Alert") end</script>
 					<colorTriggerFgColor>#000000</colorTriggerFgColor>
 					<colorTriggerBgColor>#000000</colorTriggerBgColor>
 					<regexCodeList>
-						<string>^.*DOUBLE EXPERIENCE.*$</string>
+						<string>^Double experience for (\d+) minutes? courtesy of (.+?)(?:'s .+)?\.$</string>
 					</regexCodeList>
 					<regexCodePropertyList>
 						<integer>1</integer>
