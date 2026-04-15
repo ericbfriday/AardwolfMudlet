@@ -5068,9 +5068,7 @@ end</script>
 					<script>-- Loot detection
 if aard.itemDB and aard.config and aard.config["inv_autoid"] == "on" then
     local item = matches[2]
-    cecho(string.format("
-&lt;dim_grey&gt;[itemDB]&lt;reset&gt; Looted: %s — auto-identifying...
-", item))
+    cecho(string.format("&lt;dim_grey&gt;[itemDB]&lt;reset&gt; Looted: %s — auto-identifying...", item))
     tempTimer(0.5, function() send("id " .. item) end)
 end</script>
 					<triggerType>0</triggerType>
@@ -6034,9 +6032,7 @@ if keyword and aard.itemDB then
             notes = "",
             item_vnum = 0,
         })
-        cecho(string.format("
-&lt;green&gt;[itemDB]&lt;reset&gt; Added to wishlist: %s (P%d)
-", keyword, priority))
+        cecho(string.format("&lt;green&gt;[itemDB]&lt;reset&gt; Added to wishlist: %s (P%d)", keyword, priority))
     end
 end</script>
 					<command></command>
@@ -6055,9 +6051,7 @@ if keyword and aard.itemDB then
             max_bid = 0,
             notify_only = 1,
         })
-        cecho(string.format("
-&lt;green&gt;[itemDB]&lt;reset&gt; Auction watch added: %s
-", keyword))
+        cecho(string.format("&lt;green&gt;[itemDB]&lt;reset&gt; Auction watch added: %s", keyword))
     end
 end</script>
 					<command></command>
@@ -10970,9 +10964,7 @@ function aard.itemDB:endParse()
     local item = self:parseIdentifyBlock(self.parseLines)
     if item and item.name and item.name ~= "" then
         self:saveItem(item)
-        cecho(string.format("
-&amp;lt;green&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Saved: %s (vnum: %s)
-", item.name, tostring(item.vnum or "?")))
+        cecho(string.format("&amp;lt;green&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Saved: %s (vnum: %s)", item.name, tostring(item.vnum or "?")))
     end
     self.parseLines = {}
 end
@@ -11078,9 +11070,7 @@ end
 function aard.itemDB:listBySlot(slot)
     if not self.db then self:init() end
     if not self.db then
-        cecho("
-&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Database not available.
-")
+        cecho("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Database not available.")
         return
     end
     local results
@@ -11090,17 +11080,12 @@ function aard.itemDB:listBySlot(slot)
         results = db:fetch(self.db.items)
     end
     if not results or #results == 0 then
-        cecho(string.format("
-&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; No items%s.
-", slot and (" for slot: " .. slot) or ""))
+        cecho(string.format("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; No items%s.", slot and (" for slot: " .. slot) or ""))
         return
     end
-    cecho(string.format("
-&amp;lt;cyan&amp;gt;[itemDB] Items%s:&amp;lt;reset&amp;gt;
-", slot and (" [" .. slot .. "]") or ""))
+    cecho(string.format("&amp;lt;cyan&amp;gt;[itemDB] Items%s:&amp;lt;reset&amp;gt;", slot and (" [" .. slot .. "]") or ""))
     for _, item in ipairs(results) do
-        cecho(string.format("  &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; (L%d) [%s] %s
-",
+        cecho(string.format("  &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; (L%d) [%s] %s",
             item.name, item.level, item.wearslot, item.stats or ""))
     end
 end
@@ -11110,17 +11095,12 @@ function aard.itemDB:compare(keyword)
     if not self.db then return end
     local results = db:fetch(self.db.items, db:like(self.db.items.name, "%" .. keyword .. "%"))
     if not results or #results == 0 then
-        cecho(string.format("
-&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; No items matching: %s
-", keyword))
+        cecho(string.format("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; No items matching: %s", keyword))
         return
     end
-    cecho(string.format("
-&amp;lt;cyan&amp;gt;[itemDB] Compare: %s&amp;lt;reset&amp;gt;
-", keyword))
+    cecho(string.format("&amp;lt;cyan&amp;gt;[itemDB] Compare: %s&amp;lt;reset&amp;gt;", keyword))
     for _, item in ipairs(results) do
-        cecho(string.format("  &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; L%d [%s] Stats: %s
-",
+        cecho(string.format("  &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; L%d [%s] Stats: %s",
             item.name, item.level, item.wearslot, item.stats or "none"))
     end
 end
@@ -11129,27 +11109,20 @@ function aard.itemDB:best(slot)
     if not self.db then self:init() end
     if not self.db then return end
     if not slot or slot == "" then
-        cecho("
-&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Usage: inv best &amp;lt;slot&amp;gt;
-")
+        cecho("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Usage: inv best &amp;lt;slot&amp;gt;")
         return
     end
     local results = db:fetch(self.db.items, db:eq(self.db.items.wearslot, slot))
     if not results or #results == 0 then
-        cecho(string.format("
-&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; No items for slot: %s
-", slot))
+        cecho(string.format("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; No items for slot: %s", slot))
         return
     end
     -- Sort by level descending as a proxy for quality
     table.sort(results, function(a, b) return a.level &amp;gt; b.level end)
-    cecho(string.format("
-&amp;lt;cyan&amp;gt;[itemDB] Best for %s:&amp;lt;reset&amp;gt;
-", slot))
+    cecho(string.format("&amp;lt;cyan&amp;gt;[itemDB] Best for %s:&amp;lt;reset&amp;gt;", slot))
     for i = 1, math.min(5, #results) do
         local item = results[i]
-        cecho(string.format("  %d. &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; L%d Stats: %s
-",
+        cecho(string.format("  %d. &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; L%d Stats: %s",
             i, item.name, item.level, item.stats or "none"))
     end
 end
@@ -11159,17 +11132,12 @@ function aard.itemDB:showWishlist()
     if not self.db or not aard.name then return end
     local results = db:fetch(self.db.wishlist, db:eq(self.db.wishlist.char_name, aard.name))
     if not results or #results == 0 then
-        cecho("
-&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Wishlist empty.
-")
+        cecho("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Wishlist empty.")
         return
     end
-    cecho("
-&amp;lt;cyan&amp;gt;[itemDB] Wishlist:&amp;lt;reset&amp;gt;
-")
+    cecho("&amp;lt;cyan&amp;gt;[itemDB] Wishlist:&amp;lt;reset&amp;gt;")
     for _, entry in ipairs(results) do
-        cecho(string.format("  &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; (P%d) %s
-",
+        cecho(string.format("  &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; (P%d) %s",
             entry.keyword, entry.priority, entry.notes or ""))
     end
 end
@@ -11182,9 +11150,7 @@ function aard.itemDB:checkAuction(keyword, price)
     keyword = keyword:lower()
     for _, watch in ipairs(watches) do
         if keyword:find(watch.keyword:lower()) then
-            cecho(string.format("
-&amp;lt;green&amp;gt;[itemDB]&amp;lt;reset&amp;gt; AUCTION MATCH: %s (watching: %s)
-", keyword, watch.keyword))
+            cecho(string.format("&amp;lt;green&amp;gt;[itemDB]&amp;lt;reset&amp;gt; AUCTION MATCH: %s (watching: %s), keyword, watch.keyword))
             if aard.audioAlert then aard.audioAlert("Alert") end
         end
     end
@@ -11248,12 +11214,12 @@ end
 
 function chanpEcho(chan,msg)
 	decho(chan,msg.."\n")
-	decho("Private",msg .. "\n")--send a copy to "Private" tab
-	decho("All",msg .. "\n")--send a copy to "All" tab
+	decho("Private",msg .. "\n") --send a copy to "Private" tab
+	decho("All",msg .. "\n") --send a copy to "All" tab
 	local atab = GUIframe.configs.activeLast
 	if atab ~= chan and atab ~= "Private" and atab ~= "All" then
-		GUIframe.configs.tabsToBlink[chan] = true--set the tab to be blinked
-		GUIframe.configs.tabsToBlink["Private"] = true--set the tab to be blinked
+		GUIframe.configs.tabsToBlink[chan] = true --set the tab to be blinked
+		GUIframe.configs.tabsToBlink["Private"] = true --set the tab to be blinked
 	end
 	if not string.find(msg,gmcp.char.base.name..": ") then
     aard.audioAlert(chan)
@@ -11280,7 +11246,7 @@ function onChannel()
 	elseif chan == "spouse" then
 		chanpEcho("Spouse",replaced)
 	else
-		decho("All",replaced .. "\n")--send a copy to "All" tab
+		decho("All",replaced .. "\n") --send a copy to "All" tab
 	end
 end</script>
 					<eventHandlerList>
