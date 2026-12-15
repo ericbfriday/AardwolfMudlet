@@ -35,7 +35,8 @@ ah              → moves north, then sends "hunt 2.goblin" after a short delay
 ```
 
 - Aborts automatically if you enter combat (`aard.state == 8`)
-- Each step requires you to type `ah` — it is **not** a continuous loop
+- In `single` mode (default), each step requires you to type `ah`
+- In `auto` mode (`vconfig snd_huntmode auto`), `ah` continues stepping automatically up to a 50-step safety limit, stopping on combat, `found`, or `lost`
 - If the mob is right here, displays a notification instead of moving
 
 ### `ak` — Awesome Kill
@@ -91,6 +92,14 @@ Advance to the next result in the list.
 nx              → moves to result 4 (if you were at 3)
 nx              → moves to result 5
 nx              → "End of results." (at the last entry)
+```
+
+### `xrt <area>` — Portal-Aware Runto
+
+Navigates to an area using marked start rooms (`xset mark`) or `aard.snd.portals` shortcuts if configured, falling back to `runto <area>`.
+
+```
+xrt aylor       → uses marked room or portal if set, otherwise sends "runto aylor"
 ```
 
 ### Enhanced `rf` and `rfa`
@@ -317,6 +326,10 @@ All SnD triggers are prefixed with `snd_` and grouped under a `TriggerGroup` nam
 | `snd_cp_mob_line` | `^   (.+)$` (indented line) | Parse individual campaign mob |
 | `snd_cp_end` | Blank line | End campaign parsing |
 | `snd_quest_kill` | `Valcor has awarded you \d+ quest points for completing this quest.` | Mark quest completed |
+| `snd_gquest_kill` | `^Congratulations, that was one of the GLOBAL QUEST mobs!$` | Notify and play Gquest alert |
+| `snd_dxp_on` | `^Double experience for (\d+) minutes? courtesy of (.+?)(?:'s .+)?\.$` | Set `aard.dxp = true`, notify and alert |
+| `snd_dxp_off` | `^.*double experience has ended.*$` | Set `aard.dxp = false`, notify |
+| `snd_tick` | `^--> TICK <--$` | Sync `aard.gui.tickTimer.lastTick` |
 | `snd_scan_highlight` | `^(.*)$` (disabled by default) | Highlight mob name in scan output |
 
 ---
@@ -324,6 +337,6 @@ All SnD triggers are prefixed with `snd_` and grouped under a `TriggerGroup` nam
 ## Related Documentation
 
 - [SnD Quickstart Guide](SND-QUICKSTART.md) — Get up and running in 2 minutes
-- [SnD PRD](docs/snd-prd.md) — Full product requirements document
-- [SnD Implementation Guide](docs/snd-implementation-guide.md) — Technical details and code insertion points
-- [SnD Overlap Matrix](docs/snd-overlap-matrix.md) — Feature coverage vs original MUSHclient SnD
+- [SnD PRD](snd-prd.md) — Full product requirements document
+- [SnD Implementation Guide](snd-implementation-guide.md) — Technical details and code insertion points
+- [SnD Overlap Matrix](snd-overlap-matrix.md) — Feature coverage vs original MUSHclient SnD

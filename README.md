@@ -45,7 +45,13 @@ AardMush makes use of many tags that my script does not currently use, AardMush 
 Features
 =====
 
-**Search and Destroy (SnD)** — a full port of the MUSHclient SnD plugin. Hunt trick (`ht`), auto-hunt (`ah`), auto-kill (`ak`), quick-scan (`qs`), quick-where (`qw`), campaign tracking with GUI panel, room search navigation (`snd_go`, `nx`), room notes, and configurable hunt modes. See [SND.md](SND.md) for the complete command reference and [SND-QUICKSTART.md](SND-QUICKSTART.md) for a 2-minute getting-started guide.
+**Search and Destroy (SnD)** — a full port of the MUSHclient SnD plugin. Hunt trick (`ht`), auto-hunt (`ah`), auto-kill (`ak`), quick-scan (`qs`), quick-where (`qw`), portal-aware runto (`xrt`), campaign tracking with GUI panel, room search navigation (`go`, `nx`), room notes, and configurable hunt modes. See [docs/SND.md](docs/SND.md) for the complete command reference and [docs/SND-QUICKSTART.md](docs/SND-QUICKSTART.md) for a 2-minute getting-started guide.
+
+**Spellup Manager (`aard.spellup`)** — automatic buff tracking via Aardwolf `{affon}`/`{affoff}`/`{recoff}` tags and wear-off triggers, with per-character persistence (`su add`, `su remove`, `su list`, `su clear`, `su now`).
+
+**Class Combat System (`aard.combat`)** — unified combat dispatch across all 7 Aardwolf classes (Warrior, Mage, Cleric, Thief, Ranger, Paladin, Psionicist) with `chelp`, `pt`, `cr`, `fin`, `burst`, `nuke`, `aoe`, and `gheal`, plus a standalone Psionicist installer in [psionist/README_AardPsi_Mudlet.md](psionist/README_AardPsi_Mudlet.md).
+
+**Inventory Database (`aard.itemDB`)** — SQLite-backed item tracking, identify parsing, comparison, and covet/watch lists (`inv list`, `inv compare`, `inv best`, `inv covet`, `inv watch`).
 
 clickable links for quests/gquests
 
@@ -126,13 +132,13 @@ Vidblain speedwalks work when performed from recall using runto (there is an ali
 
 Also the triggers used for clickable links for quests/campaigns need to be adjusted to work with gquests as well (easy)
 
-~~S&D has basically a shortcut/portal aware runto with "xrt <area>"~~ — **Done.** Search and Destroy is now integrated. See [SND.md](SND.md) for all commands.
+~~S&D has basically a shortcut/portal aware runto with "xrt <area>"~~ — **Done.** Search and Destroy (including `xrt`) is now integrated. See [docs/SND.md](docs/SND.md) for all commands.
 
 The mapper code does not work as flawlessly as it does in Mush. If you have ever used zmud/cmud, you will remember how sometimes things need re-positioned or even deleted and recreated, these are the type of issues you will have until the Mudlet mapper code for aardwolf is improved further.
 
 The flip-side of the mapper in Mudlet vs AardMush, is that you can position rooms, etc in a way that is comfortable for you! I myself move all rooms to the 0 axis, so that all rooms are visually on the same level, giving the mapper a similar view to the image maps available on many clan websites. Also for the most part you only have to map an area once, and then its Done, and you can use it!
 
-currently there is a lookup index for areas in the scripts labeled "areaIndex" this serves the purpose of converting from the areas full name to the gmcp data area shortname. This allows the areaname to be looked up for the clickable links for quests/campaigns. Something to be aware of is that if a new Area is added to Aardwolf it will need to be added to this script as well.
+currently there is a lookup index for areas in the scripts labeled "areaIndex" this serves the purpose of converting from the areas full name to the gmcp data area shortname. This allows the areaname to be looked up for the clickable links for quests/campaigns. New areas can also be registered in-game with `areaindex add <name> <short> <min> <max>` (and inspected via `areaindex list` / `areaindex lookup`).
 
 Nomaps rooms are not currently mappable, these are rooms that return a vnum of -1, as can be seen by going to a nomap room and doing this: lua display(gmcp.room.info) It is actually possible with Mudlet to map these rooms based on roomname and last used direction, which is how zmud did it. Obviously the issue with this is that true mazes will not map correctly because the rooms/exits move/change. However for rooms like the entrance to Living Mines of Dak'Tai, these type of rooms should be fully mappable once some additional code is written. I had planned to also write a toggle for mapping for the mode mapping/follow similar to how zmud had. When in follow mode it would NOT map nomap rooms, this is to prevent creating a mess of new rooms in your mapper when navigating a maze.
 
@@ -166,11 +172,16 @@ I had planned to contribute to Mudlet making it easier to tell how directions ar
 Documentation
 =====
 
-- [SND.md](SND.md) — Search and Destroy command reference (all aliases, triggers, config keys, state variables)
-- [SND-QUICKSTART.md](SND-QUICKSTART.md) — 2-minute quickstart guide for SnD
+- [docs/SND.md](docs/SND.md) — Search and Destroy command reference (all aliases, triggers, config keys, state variables)
+- [docs/SND-QUICKSTART.md](docs/SND-QUICKSTART.md) — 2-minute quickstart guide for SnD
+- [docs/aardwolf-mudlet-reference.md](docs/aardwolf-mudlet-reference.md) — Comprehensive technical reference for Aardwolf + Mudlet
+- [docs/PACKAGE_SPEC.md](docs/PACKAGE_SPEC.md) — Package architecture and module specification
 - [docs/snd-prd.md](docs/snd-prd.md) — Product requirements document
 - [docs/snd-implementation-guide.md](docs/snd-implementation-guide.md) — Technical implementation guide
 - [docs/snd-overlap-matrix.md](docs/snd-overlap-matrix.md) — Feature overlap matrix (original SnD vs AardwolfMudlet)
+- [psionist/README_AardPsi_Mudlet.md](psionist/README_AardPsi_Mudlet.md) — Standalone Psionicist helper bundle documentation
+- [ts/README.md](ts/README.md) — TypeScript-to-Lua build setup for `AardPsi_Mudlet_Installer`
+- [types-ts-to-lua-mudlet/README.md](types-ts-to-lua-mudlet/README.md) — Mudlet TypeScript type definitions (`index.d.ts`)
 
 
 Credits

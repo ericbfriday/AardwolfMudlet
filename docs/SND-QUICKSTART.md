@@ -68,6 +68,8 @@ go 1            navigate to the first match
 | `go <n>` | Navigate to numbered result |
 | `nx` | Navigate to next result |
 | `xcp` | Show campaign mob list |
+| `xq` | Show quest status and target |
+| `xrt <area>` | Portal/mark-aware `runto` |
 | `xset mark` | Save current room as area start point |
 | `xset speed` | Toggle run/walk mode |
 | `xhelp [cmd]` | In-game help |

@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "moduleResolution": "node",
+    "strict": true,
+    "lib": ["esnext"],
+    "ignoreDeprecations": "6.0",
+    "types": ["@typescript-to-lua/language-extensions"],
+    "outDir": "./dist",
+    "rootDir": "./"
+  },
+  "tstl": {
+    "luaTarget": "5.1",
+    "noImplicitSelf": false,
+    "luaLibImport": "inline"
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

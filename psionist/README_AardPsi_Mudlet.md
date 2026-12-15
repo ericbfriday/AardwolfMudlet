@@ -7,9 +7,9 @@ This bundle contains a **single-script installer** for Mudlet that creates:
 - a repeating mana-management timer
 - GMCP event handlers for `Char.Vitals`, `Char.Maxstats`, and `Char.Status`
 
-It uses Aardwolf GMCP for vitals and status, which is supported in Mudlet 2.0+ and exposes `char.vitals`, `char.maxstats`, and `char.status` data for HP, mana, max stats, and combat state. It also includes in-game commands like `protocols gmcp sendchar`, `sendmax`, `sendstatus`, and `sendvitals` to force a refresh. citeturn507310view0turn509007search0
+It uses Aardwolf GMCP for vitals and status, which is supported in Mudlet 2.0+ and exposes `char.vitals`, `char.maxstats`, and `char.status` data for HP, mana, max stats, and combat state. It also includes in-game commands like `protocols gmcp sendchar`, `sendmax`, `sendstatus`, and `sendvitals` to force a refresh.
 
-Mudlet supports persistent aliases, triggers, scripts, and timers via functions like `permAlias`, `permRegexTrigger`, `permTimer`, and `permGroup`, and supports duplicate-safe named event handlers and named timers via `registerNamedEventHandler` and `registerNamedTimer`. citeturn509007search0turn729614view1turn117403view1
+Mudlet supports persistent aliases, triggers, scripts, and timers via functions like `permAlias`, `permRegexTrigger`, `permTimer`, and `permGroup`, and supports duplicate-safe named event handlers and named timers via `registerNamedEventHandler` and `registerNamedTimer`.
 
 ## Install
 
@@ -54,7 +54,7 @@ The automation is intentionally conservative:
 - It does not try to run a full combat bot.
 - It prefers one action per tick.
 - It uses a reserve mana floor so it does not buff itself empty.
-- It uses `Char.Status.state == 8` and enemy presence as combat detection. citeturn507310view0
+- It uses `Char.Status.state == 8` and enemy presence as combat detection.
 
 ## Files
 
