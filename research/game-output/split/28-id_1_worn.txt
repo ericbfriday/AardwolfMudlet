@@ -1,0 +1,4 @@
+id 1.worn
+You do not have that item.
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >

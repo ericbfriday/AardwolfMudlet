@@ -1,0 +1,14 @@
+affect
+
+You are affected by the following skills/spells:
+  Shield                   : resistance to all magic +19 (09:49)
+  Armor                    : resistance to all physical +17 (34:19)
+
+You have the following skill/spell modifiers:
+  Axe                      : +2
+
+You are affected by 0 skills and 2 spells.
+
+Use 'saffects' to see a short version of your affects.
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >

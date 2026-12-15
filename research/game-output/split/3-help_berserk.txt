@@ -1,0 +1,25 @@
+help berserk
+----------------------------------------------------------------------------
+Help Keywords : Berserk.
+Help Category : Enhancement.
+Related Helps : Frenzy.
+Last Updated  : 2017-08-11 22:44:08.
+----------------------------------------------------------------------------
+
+Syntax:  berserk
+
+Through focusing their minds and allowing their anger free reign, a skilled
+warrior is able to enter a berserked blood rage.  In this frenzied state,
+the focus is on dealing as much damage as possible to an opponent.  This
+leaves the berserked player slightly less resistant to physical and magical,
+though luck will help reduce this penalty.
+
+A warrior closer to death, and therefore more desperate, will find it easier
+to berserk than a well rested and fully healed warrior. Primary class
+warriors will get more benefit from Berserk than remort warriors.
+
+Primary stat: Constitution.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------

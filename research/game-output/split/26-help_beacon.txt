@@ -1,0 +1,5 @@
+help beacon
+Help 'beacon' was not found - possible alternatives are:
+Beacon of Homecoming: Mark or return to a previously visited place.
+Beacon of Light     : Set a point and find a return path.
+Beacons             : Allows Navigators to see locations/times of beacons.

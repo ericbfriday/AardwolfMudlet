@@ -1,0 +1,24 @@
+help acid blast
+----------------------------------------------------------------------------
+Help Keywords : 'Acid Blast'.
+Help Category : Attack Spell.
+Related Helps : Acid Stream.
+Last Updated  : 2017-08-18 19:56:09.
+----------------------------------------------------------------------------
+
+Syntax: cast 'acid blast' <target>
+Damage: acid
+Spell Number: 3
+
+Premise:
+By drawing upon the aggressive side of the water element, the proficient
+spellcaster can create a single stream of very corrosive magical acid that
+will injure their foes.  This spell works against a single foe.
+
+Spell available only to the Primary Class Mages.
+
+Primary stat: Intelligence.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------

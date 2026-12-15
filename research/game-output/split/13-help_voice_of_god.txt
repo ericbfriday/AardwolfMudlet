@@ -1,0 +1,25 @@
+help voice of god
+----------------------------------------------------------------------------
+Help Keywords : 'Voice of God'.
+Help Category : Attack Spell.
+Related Helps : Holy Word.
+Last Updated  : 2017-08-26 21:24:28.
+----------------------------------------------------------------------------
+
+Syntax: cast 'voice of god' <victim>
+Damage: sonic
+Spell Number: 378
+
+One of the most powerful invocations a cleric will ever learn, this spell
+actually captures part of the essence of the Cleric's God, and imbues it in
+the Cleric. Then, the Cleric shouts forth with unstoppable force, and
+unutterable power, the Holy Name of God, sending the victim into darkness.
+This spell affects only one victim.
+
+Spell available only to the Primary Class Cleric.
+
+Primary stat: Wisdom.
+Affected by : Luck, Tier of caster.
+
+
+----------------------------------------------------------------------------

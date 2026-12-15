@@ -1,0 +1,28 @@
+eq
+
+You are using:
+[ Used as light       ]: (Glow) a torch (1)
+[ Worn on head        ]: < empty >
+[ Worn on eyes        ]: < empty >
+[ Worn on left ear    ]: < empty >
+[ Worn on right ear   ]: < empty >
+[ Worn around neck    ]: < empty >
+[ Worn around neck    ]: < empty >
+[ Worn on back        ]: < empty >
+[ Worn on torso       ]: Gueldar's crafted leather jerkin (1)
+[ Worn around body    ]: < empty >
+[ Worn about waist    ]: < empty >
+[ Worn on arms        ]: < empty >
+[ Worn on left wrist  ]: < empty >
+[ Worn on right wrist ]: < empty >
+[ Worn on hands       ]: < empty >
+[ Worn on left finger ]: < empty >
+[ Worn on right finger]: < empty >
+[ Worn on legs        ]: Gueldar's crafted leather pants (1)
+[ Worn on hooves      ]: < empty >
+[ Worn as shield      ]: an Aylorian Shield (1)
+[ Primary Weapon      ]: an Aylorian Axe (1)
+[ Held                ]: < empty >
+[ Floating nearby     ]: < empty >
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >

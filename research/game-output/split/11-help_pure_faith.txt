@@ -1,0 +1,23 @@
+help pure faith
+----------------------------------------------------------------------------
+Help Keywords : 'Pure Faith'.
+Help Category : Enhancement.
+Related Helps : Aid.
+Last Updated  : 2024-11-22 19:04:03.
+----------------------------------------------------------------------------
+Syntax: cast 'pure faith'
+Spell Number: 433
+
+A cleric who is pure of faith, who has not walked roads that lead them from
+their god, can call down divine might and providence on themselves, granting
+them strength of arm, knowledge, wisdom, fleetness, hardiness and luck.
+
+Spell available only to the Primary Class Cleric.
+
+Primary stat: Wisdom.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >

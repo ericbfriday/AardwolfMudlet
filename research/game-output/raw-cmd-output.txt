@@ -1,0 +1,5457 @@
+Queued 31 commands (2s apart). Total time: ~62s</yellow>
+
+--- [CMD 1/31] slist warrior ---
+slist warrior
+{spellheaders warrior}
+3,acid blast,1,0,0,-1,1
+317,absorb,2,0,0,-1,1
+404,abomination,1,0,0,-1,1
+258,accelerate,3,0,0,-1,1
+320,acid stream,1,0,0,-1,1
+83,acid wave,1,0,0,-1,1
+200,acidic touch,1,0,0,-1,1
+249,acidproof,2,0,0,-1,1
+97,adrenaline control,3,0,0,-1,1
+496,aggrandize,0,0,0,-1,2
+98,agitation,1,0,0,-1,1
+155,aid,2,0,0,-1,1
+338,aim,1,0,0,-1,2
+465,air dart,1,0,0,-1,1
+592,air skewer,1,0,0,-1,1
+547,ambush,0,0,0,5,2
+600,amnesia,5,0,0,49,1
+190,angel breath,1,0,0,-1,1
+373,angelfire,1,0,0,-1,1
+138,animal friendship,1,0,0,-1,1
+293,animate object,4,0,0,-1,1
+488,anoint,0,0,0,-1,2
+167,antimagic shell,3,0,0,-1,1
+608,apathy,0,0,0,-1,2
+406,apocalypse,1,0,0,-1,1
+583,archery,0,0,0,45,2
+4,armor,2,2119,0,-1,1
+285,assassinate,0,0,0,10,2
+272,assault,0,0,0,-1,2
+532,augmented healing,2,0,0,0,1
+99,aura sight,2,0,0,-1,1
+168,avoidance,3,0,0,-1,1
+426,awakening,3,0,0,-1,1
+501,awareness,3,0,0,-1,2
+100,awe,0,0,0,-1,1
+607,awol,3,0,0,53,2
+201,axe,0,0,92,-1,2
+5,bless,2,0,0,-1,1
+209,backstab,0,0,0,12,2
+231,balefire,1,0,0,-1,1
+101,ballistic attack,1,0,0,-1,1
+289,balor spittle,0,0,0,11,2
+169,banishment,1,0,0,-1,1
+170,banshee wail,1,0,0,-1,1
+139,barkskin,2,0,0,-1,1
+210,bash,0,0,0,-1,2
+256,bashdoor,0,0,0,-1,2
+616,battle training,0,0,0,-1,2
+463,battlefaith,0,0,0,-1,2
+534,beacon of homecoming,0,0,0,23,1
+536,beacon of light,0,0,0,23,1
+211,berserk,3,0,0,-1,2
+102,biofeedback,3,0,0,-1,1
+90,black lotus,2,0,0,-1,1
+280,black root,0,0,0,-1,2
+476,blackrose,0,0,0,-1,2
+328,blades of light,1,0,0,-1,1
+549,blast undead,1,0,0,-1,1
+473,blazing fury,1,0,0,-1,1
+188,bless weapon,4,0,0,-1,1
+6,blindness,1,0,0,-1,1
+368,blight,1,0,0,-1,1
+597,blindfighting,3,0,0,-1,2
+260,blink,0,0,0,-1,2
+257,blockexit,0,0,0,-1,2
+171,blur,2,0,0,-1,1
+451,bodycheck,1,0,0,-1,2
+582,bow,0,0,85,-1,2
+302,brew,0,0,0,-1,2
+7,burning hands,1,0,0,-1,1
+279,burnt marbu,0,0,0,-1,2
+239,butcher,0,0,0,-1,2
+603,bypass,0,0,0,-1,2
+8,call lightning,0,0,0,-1,1
+435,calculation,3,0,0,-1,1
+156,call upon faith,3,0,0,-1,1
+459,camouflage,0,0,0,-1,2
+246,camp,0,0,0,-1,2
+10,cancellation,2,0,0,-1,1
+266,cannibalize,3,0,0,-1,2
+11,cause critical,1,0,0,-1,1
+294,cause decay,1,0,0,-1,1
+12,cause light,1,0,0,-1,1
+13,cause serious,1,0,0,-1,1
+376,caustic rain,1,0,0,-1,1
+103,cell adjustment,3,0,0,-1,1
+556,cell potential,3,0,0,-1,2
+104,chameleon power,3,0,0,-1,2
+157,champions strength,2,0,0,-1,1
+14,change sex,2,0,0,-1,1
+437,channel energy,3,0,0,-1,1
+334,chaos portal,4,0,0,-1,1
+267,charge,0,0,0,-1,2
+182,chariot of sustarre,0,0,0,-1,1
+15,charm person,1,0,0,-1,1
+16,chill touch,1,0,0,-1,1
+505,choreography,0,0,0,-1,2
+291,circle,0,0,0,-1,2
+494,clandestine,0,0,0,-1,2
+158,cleansing,2,0,0,-1,1
+325,cleave,0,0,0,-1,2
+284,cobra bane,0,0,0,-1,2
+17,colour spray,1,0,0,-1,1
+520,combat empathy,3,0,0,7,1
+105,combat mind,2,0,0,-1,1
+183,command,0,0,0,-1,1
+474,comprehension,0,0,0,-1,2
+439,compression,3,0,0,-1,1
+413,conceal,4,0,0,-1,1
+396,condemn,1,0,0,-1,1
+172,cone of cold,1,0,0,-1,1
+149,conjure elemental,0,0,0,-1,1
+510,conspire,0,0,0,-1,2
+18,continual light,0,0,0,-1,1
+107,control flames,1,0,0,-1,1
+621,conviction,0,0,0,-1,2
+327,counter strike,0,0,0,-1,2
+20,create food,3,0,0,-1,1
+159,create holy symbol,0,0,0,-1,1
+417,create poultice,2,0,0,-1,1
+108,create sound,0,0,0,-1,1
+22,create water,0,0,0,-1,1
+507,creators wisdom,2,0,0,-1,1
+23,cure blindness,2,0,0,-1,1
+24,cure critical,2,0,0,-1,1
+25,cure disease,2,0,0,-1,1
+340,cure epidemic,0,0,0,-1,1
+26,cure light,2,0,0,-1,1
+27,cure poison,2,0,0,-1,1
+28,cure serious,2,0,0,-1,1
+467,cure weakness,2,0,0,-1,1
+29,curse,1,0,0,-1,1
+189,curse item,4,0,0,-1,1
+578,curse of sloth,1,0,0,1,1
+386,cyclone,1,0,0,-1,1
+466,daes,0,0,0,-1,2
+202,dagger,0,0,0,-1,2
+402,damnation,1,0,0,-1,1
+194,dampening field,1,0,0,-1,1
+140,darkness,2,0,0,-1,1
+290,death blow,0,0,0,-1,2
+109,death field,0,0,0,-1,1
+571,deceive,0,0,0,-1,2
+30,demonfire,1,0,0,-1,1
+617,demonform,0,0,0,-1,2
+613,demoralize,1,0,0,56,1
+567,desecration,3,0,0,31,1
+362,desolation,1,0,0,-1,1
+31,detect evil,3,0,0,-1,1
+32,detect good,3,0,0,-1,1
+33,detect hidden,3,0,0,-1,1
+34,detect invis,3,0,0,-1,1
+35,detect magic,3,0,0,-1,1
+36,detect poison,4,0,0,-1,1
+540,detect undead,3,0,0,-1,1
+110,detonate,1,0,0,-1,1
+212,dirt kicking,0,0,0,-1,2
+213,disarm,0,0,0,-1,2
+65,disease,1,0,0,-1,1
+111,disintegrate,1,0,0,-1,1
+37,dispel evil,1,0,0,-1,1
+184,dispel good,1,0,0,-1,1
+38,dispel magic,1,0,0,-1,1
+112,displacement,3,0,0,-1,1
+412,disrupt,0,0,0,-1,1
+238,dissolve,2,0,0,-1,1
+630,divination,0,0,0,-1,2
+160,divine faith,2,0,0,-1,1
+430,divine swiftness,2,0,0,-1,1
+332,divining,0,0,0,-1,2
+214,dodge,0,0,85,-1,2
+113,domination,1,0,0,-1,1
+295,doorway,0,0,0,-1,1
+224,dual wield,0,0,0,-1,2
+141,dust devil,0,0,0,-1,1
+39,earthquake,0,0,0,-1,1
+527,earth focus,3,0,0,3,1
+380,earth maw,1,0,0,-1,1
+387,earth shroud,1,0,0,-1,1
+591,earthen hammer,1,0,0,-1,1
+114,ectoplasmic form,3,0,0,-1,1
+115,ego whip,1,0,0,-1,1
+322,ego boost,2,0,0,-1,1
+526,elemental focus,3,0,0,3,1
+530,elemental ward,3,0,0,55,1
+40,enchant armor,4,0,0,-1,1
+41,enchant weapon,4,0,0,-1,1
+575,enchanters focus,3,0,0,0,1
+440,energy ball,3,0,0,-1,1
+116,energy containment,3,0,0,-1,1
+252,energy shield,2,0,0,-1,1
+375,engulf,1,0,0,-1,1
+287,enhanced backstab,0,0,0,-1,2
+215,enhanced damage,0,0,0,-1,2
+118,enhanced strength,3,0,0,-1,1
+424,enlightenment,2,0,0,-1,1
+523,enrage,3,0,0,4,2
+521,entrap,0,0,0,5,2
+216,envenom,0,0,0,-1,2
+500,equilibrium,0,0,0,-1,2
+392,eruption,1,0,0,-1,1
+509,espresso,0,0,0,-1,2
+492,exaltation,0,0,0,-1,2
+369,exorcise,1,0,0,-1,1
+419,exotic,0,0,85,-1,2
+374,extinguish,1,0,0,-1,1
+543,eye of discovery,2,0,0,24,1
+542,eye of passage,0,0,0,-1,1
+628,eye of vigilance,0,0,0,66,1
+557,eye of warning,2,0,0,27,1
+304,fast healing,0,0,0,-1,2
+471,fate,0,0,0,-1,2
+562,fence,0,0,0,-1,2
+243,fifth attack,0,0,0,-1,2
+95,finger of death,1,0,0,-1,1
+1,fire,0,0,0,-1,2
+379,fire blast,1,0,0,-1,1
+84,fire breath,0,0,0,-1,1
+528,fire focus,3,0,0,3,1
+453,fire rain,0,0,0,-1,1
+148,fire storm,1,0,0,-1,1
+45,fireball,1,0,0,-1,1
+46,fireproof,4,0,0,-1,1
+203,flail,0,0,0,-1,2
+173,flame arrow,1,0,0,-1,1
+142,flame blade,0,0,0,-1,1
+47,flamestrike,1,0,0,-1,1
+346,flaming sphere,1,0,0,-1,1
+570,flank,0,0,0,32,2
+586,flay,0,0,0,42,2
+119,flesh armor,3,0,0,-1,1
+48,fly,2,0,0,-1,1
+576,focused vision,3,0,0,38,1
+225,forage,0,0,0,-1,2
+348,force bolt,1,0,0,-1,1
+627,foresight,0,0,0,-1,2
+390,forestfire,1,0,0,-1,1
+262,forging,0,0,0,-1,2
+276,fortitude,0,0,0,-1,2
+275,fourth attack,0,0,0,-1,2
+49,frenzy,2,0,0,-1,1
+518,gaias revenge,3,0,0,-1,1
+552,gaias focus,3,0,0,-1,1
+626,gaias fury,1,0,0,-1,1
+624,gaias totem,3,0,0,65,1
+50,gate,0,0,0,-1,1
+51,giant strength,2,0,0,-1,1
+394,glare,1,0,0,-1,1
+174,globe of invulnerability,3,0,0,-1,1
+485,gloom,0,0,0,-1,2
+425,godly embrace,3,0,0,-1,1
+143,goodberry,0,0,0,-1,1
+533,gos,4,0,0,-1,1
+450,gouge,1,0,0,-1,2
+271,grab,0,0,0,-1,2
+288,green death,0,0,0,-1,2
+335,grey aura,2,0,0,-1,1
+382,ground strike,1,0,0,-1,1
+305,haggle,0,0,0,-1,2
+162,hallowed light,0,0,0,-1,1
+589,hammer,0,0,0,-1,2
+590,hammerforge,0,0,0,-1,2
+449,hammering blow,1,0,0,-1,2
+614,hammerswing,0,0,0,-1,2
+163,hand of justice,0,0,0,-1,1
+217,hand to hand,0,0,0,-1,2
+422,harden body,2,0,0,-1,1
+52,harm,1,0,0,-1,1
+53,haste,2,0,0,-1,1
+568,haven,0,0,0,34,1
+448,headbutt,1,0,0,-1,2
+54,heal,2,0,0,-1,1
+502,healing touch,2,0,0,-1,1
+152,heat shield,2,0,0,-1,1
+161,heavenly balance,1,0,0,-1,1
+574,heavenly smiting,0,0,0,37,1
+120,heighten senses,3,0,0,-1,2
+330,herbal remedy,0,0,0,-1,2
+579,hex of entropy,1,0,0,40,1
+580,hex of misfortune,1,0,0,40,1
+306,hide,3,0,0,-1,2
+164,holy aura,3,0,0,-1,1
+454,holy arrow,1,0,0,-1,1
+393,holy fury,1,0,0,-1,1
+516,holy intervention,0,0,0,-1,2
+255,holy mirror,2,0,0,-1,1
+619,holy preference,3,0,0,-1,2
+364,holy rain,1,0,0,-1,1
+618,holy reprisal,0,0,0,-1,2
+261,holy rift,0,0,0,-1,2
+569,holy shield,0,0,0,33,1
+472,holy strike,1,0,0,-1,1
+165,holy word,1,0,0,-1,1
+535,homecoming,0,0,0,-1,1
+481,houyou,0,0,0,-1,2
+602,humility,3,0,0,52,1
+301,hunt,0,0,0,-1,2
+513,huntmaster,3,0,0,15,1
+281,hydra blood,0,0,0,-1,2
+385,hydroblast,1,0,0,-1,1
+389,ice bolt,1,0,0,-1,1
+85,ice cloud,0,0,0,-1,1
+593,ice daggers,1,0,0,-1,1
+150,ice storm,0,0,0,-1,1
+56,identify,4,0,0,-1,1
+336,illuminate,4,0,0,-1,1
+464,imbue,0,0,0,-1,2
+361,immolate,1,0,0,-1,1
+106,incomplete healing,2,0,0,-1,1
+91,indestructible aura,2,0,0,-1,1
+121,inertial barrier,0,0,0,-1,1
+397,infernal voice,1,0,0,-1,1
+122,inflict pain,1,0,0,-1,1
+524,insanity,3,0,0,-1,2
+489,insight,0,0,0,-1,2
+462,inspiration,0,0,0,-1,2
+123,intellect fortress,3,0,0,-1,1
+594,intent,0,0,0,-1,2
+587,interrogate,0,0,0,43,2
+483,intervention,0,0,0,-1,2
+274,intimidate,0,0,0,-1,2
+58,invis,2,0,0,-1,1
+596,ironfist,3,0,0,46,2
+218,kick,1,0,100,69,2
+595,knife fighting,0,0,0,-1,2
+411,knock,0,0,0,-1,1
+59,know alignment,0,0,0,-1,1
+457,kobold spray,0,0,0,-1,2
+278,kobold stench,0,0,0,-1,2
+585,lash,1,0,0,-1,2
+228,lay hands,0,0,0,-1,2
+124,lend health,2,0,0,-1,1
+125,levitation,2,0,0,-1,1
+331,light arrow,1,0,0,-1,1
+60,lightning bolt,1,0,0,-1,1
+232,lightning strike,1,0,0,-1,1
+259,lightspeed,2,0,0,-1,1
+185,line of protection,3,0,0,-1,1
+610,link,0,0,0,-1,2
+61,locate object,0,0,0,-1,1
+151,locate animal,0,0,0,-1,1
+240,locate corpse,0,0,0,-1,1
+307,lore,0,0,0,-1,2
+204,mace,0,0,0,-1,2
+62,magic missile,1,0,0,-1,1
+423,magic circle,2,0,0,-1,1
+428,magical rush,3,0,0,-1,1
+175,major creation,0,0,0,-1,1
+192,major swarm,1,0,0,-1,1
+475,mandrake,0,0,0,-1,2
+458,marbu jet,0,0,0,-1,2
+308,meditation,0,0,0,-1,2
+233,megablast,1,0,0,-1,1
+611,mental balance,3,0,0,-1,1
+126,mental barrier,3,0,0,-1,1
+351,miasma,1,0,0,-1,1
+353,mind freeze,1,0,0,-1,1
+197,mind over body,3,0,0,-1,1
+127,mind thrust,1,0,0,-1,1
+622,mindflay,0,0,0,63,2
+176,minor creation,0,0,0,-1,1
+191,minor swarm,1,0,0,-1,1
+408,miracle,2,0,0,-1,1
+515,misdirection,0,0,0,-1,2
+324,mist form,0,0,0,-1,2
+456,mobshield,2,0,0,-1,1
+144,moonbeam,1,0,0,-1,1
+421,mystic might,3,0,0,-1,1
+545,merge chaos,0,0,0,-1,1
+606,napalm,0,0,0,-1,2
+445,natures touch,2,0,0,-1,1
+537,navigate,0,0,0,23,2
+539,necrocide,1,0,0,-1,1
+195,negation,2,0,0,-1,1
+355,nerve shock,1,0,0,-1,1
+354,neural burn,1,0,0,-1,1
+360,neural overload,1,0,0,-1,1
+96,nexus,0,0,0,-1,1
+57,night vision,2,0,0,-1,1
+359,nightmare touch,1,0,0,-1,1
+554,nimble cunning,3,0,0,-1,2
+495,nirvana,0,0,0,-1,2
+349,nova,1,0,0,-1,1
+598,necrotic touch,0,0,0,48,2
+479,oath,0,0,0,-1,2
+296,object read,4,0,0,-1,1
+64,pass door,3,0,0,-1,1
+9,pacify,0,0,0,-1,1
+323,panic,0,0,0,-1,1
+219,parry,0,0,0,-1,2
+443,party harmony,2,0,0,-1,1
+446,party heal,0,0,0,-1,1
+414,party sanctuary,0,0,0,-1,1
+444,party shield,2,0,0,-1,1
+226,pass without trace,3,0,0,-1,2
+538,pathfinding,0,0,0,-1,2
+309,peek,0,0,0,-1,2
+427,perception,3,0,0,-1,1
+577,petrify,1,0,0,39,1
+310,pick lock,0,0,0,-1,2
+555,pilferage,0,0,0,-1,2
+399,pillar of fire,1,0,0,-1,1
+66,poison,1,0,0,-1,1
+205,polearm,0,0,0,-1,2
+92,portal,0,0,0,-1,1
+292,poultice,0,0,0,-1,2
+277,power grip,0,0,0,-1,2
+434,power of faith,3,0,0,-1,1
+525,power projection,3,0,0,2,1
+564,pray for absolution,3,0,0,-1,1
+565,pray for damnation,3,0,0,-1,1
+429,prayer of fortune,2,0,0,-1,1
+615,precision,3,0,0,58,2
+631,premonition,0,0,0,-1,2
+491,preserve,0,0,0,-1,2
+490,pride,0,0,0,-1,2
+177,prismatic spray,1,0,0,-1,1
+67,protection evil,3,0,0,-1,1
+68,protection good,3,0,0,-1,1
+297,probability travel,3,0,0,-1,1
+128,project force,1,0,0,-1,1
+477,prophecy,3,0,0,67,1
+420,protection neutral,0,0,0,-1,2
+129,psionic blast,1,0,0,-1,1
+130,psychic crush,1,0,0,-1,1
+131,psychic drain,1,0,0,-1,1
+132,psychic healing,3,0,0,-1,1
+356,psychosis,1,0,0,-1,1
+433,pure faith,3,0,0,-1,1
+405,purgatory,1,0,0,-1,1
+370,purge,0,0,0,-1,1
+337,purify,4,0,0,-1,1
+270,push,0,0,0,-1,2
+234,pyromania,1,0,0,-1,1
+499,qi,0,0,0,-1,2
+601,quickstab,3,0,0,50,2
+486,rage,0,0,0,-1,2
+145,rainbow,1,0,0,-1,1
+432,rally,2,0,0,-1,1
+286,raven scourge,0,0,0,-1,2
+137,raw flesh,1,0,0,-1,1
+522,reborn,0,0,0,-1,2
+316,recall,0,0,78,-1,2
+193,recharge,4,0,0,-1,1
+407,recon,0,0,0,-1,2
+497,redemption,0,0,0,-1,2
+69,refresh,2,0,0,-1,1
+146,regeneration,2,0,0,-1,1
+553,rehallow,4,0,0,-1,1
+263,reinforce,0,0,0,-1,2
+416,rejuvenate,2,0,0,-1,1
+70,remove curse,2,0,0,-1,1
+503,renew,2,0,0,-1,1
+400,repentance,1,0,0,-1,1
+220,rescue,0,0,0,-1,2
+0,reserved,0,0,0,-1,2
+546,reskin,0,0,0,-1,2
+415,resonate,4,0,0,-1,1
+504,restore life,2,0,0,-1,1
+181,resurrection,0,0,0,-1,1
+241,retreat,0,0,0,-1,2
+247,reverse align,1,0,0,-1,1
+44,reveal,0,0,0,-1,1
+431,revelation,2,0,0,-1,1
+551,righteous anger,3,0,0,26,1
+43,rune of ix,1,0,0,-1,1
+573,sacrifice life,0,0,0,36,1
+566,safeguard,0,0,0,30,2
+71,sanctuary,2,0,0,-1,1
+273,sap,0,0,0,-1,2
+300,scalp,0,0,0,-1,2
+350,scorch,1,0,0,-1,1
+283,scorpion strike,0,0,0,-1,2
+398,scourge,1,0,0,-1,1
+343,scout,0,0,0,-1,2
+303,scribe,0,0,0,-1,2
+313,scrolls,0,0,0,-1,2
+236,scry,0,0,0,-1,1
+222,second attack,0,0,0,-1,2
+244,second attack dual,0,0,0,-1,2
+442,self harmony,3,0,0,-1,1
+612,sense age,3,0,0,38,1
+235,sense anger,3,0,0,-1,1
+548,sense danger,3,0,0,-1,1
+455,sense life,3,0,0,-1,1
+572,serenity,3,0,0,35,1
+72,shield,2,649,0,-1,1
+133,shadow form,3,0,0,-1,2
+352,shard of ice,1,0,0,-1,1
+438,share intellect,2,0,0,-1,1
+134,share strength,2,0,0,-1,1
+436,share wisdom,2,0,0,-1,1
+264,sharpen,0,0,0,-1,2
+206,shield block,0,0,0,-1,2
+508,shiftys sleight of hand,2,0,0,-1,1
+87,shock aura,1,0,0,-1,1
+73,shocking grasp,1,0,0,-1,1
+250,shockproof,2,0,0,-1,1
+599,shoplifting,0,0,0,-1,2
+604,shroud,0,0,0,-1,2
+517,sixth attack,0,0,0,-1,2
+227,skin,0,0,0,-1,2
+74,sleep,1,0,0,-1,1
+282,slit,0,0,0,-1,2
+75,slow,1,0,0,6,1
+469,sluagh,0,0,0,-1,2
+311,sneak,3,0,0,-1,2
+298,soften,1,0,0,-1,1
+339,solidify,4,0,0,-1,1
+384,solar flare,1,0,0,-1,1
+395,soul rip,1,0,0,-1,1
+363,soulburn,1,0,0,-1,1
+358,spasm,1,0,0,-1,1
+207,spear,0,0,0,-1,2
+541,spear of odin,1,0,0,-1,1
+318,spiral,0,0,0,-1,2
+484,spirit shield,3,0,0,-1,1
+365,spirit bolt,1,0,0,-1,1
+418,spirit form,0,0,0,-1,2
+401,spirit strike,1,0,0,-1,1
+94,spiritual armor,2,0,0,-1,1
+377,spiritual disruption,1,0,0,-1,1
+186,spook,1,0,0,-1,1
+265,spunch,0,0,0,-1,2
+341,spy,0,0,0,-1,2
+558,stalk,3,0,0,28,2
+372,starburst,1,0,0,-1,1
+314,staves,0,0,0,-1,2
+312,steal,0,0,0,-1,2
+559,stealth,3,0,0,28,2
+452,stomp,1,0,0,-1,2
+76,stone skin,3,0,0,-1,1
+329,strangle,0,0,0,51,2
+550,strike undead,1,0,0,-1,1
+268,stun,0,0,0,-1,2
+470,stupor,0,0,0,-1,2
+487,sumadji,0,0,0,-1,2
+77,summon,0,0,0,-1,1
+584,summon death,0,0,0,13,1
+514,summon life,0,0,0,13,1
+147,sunray,1,0,0,-1,1
+531,suppressed healing,1,0,0,1,1
+342,survey,0,0,0,-1,2
+321,sustenance,2,0,0,-1,1
+326,sweep,0,0,0,-1,2
+2,sword,0,0,50,-1,2
+93,sword of righteousness,0,0,0,-1,1
+347,talon,1,0,0,-1,1
+319,tame,0,0,0,-1,2
+493,taunt,0,0,0,-1,2
+196,telekinesis,1,0,0,-1,1
+78,teleport,3,0,0,-1,1
+79,teleport behind,1,0,0,-1,1
+581,tempering,0,0,0,41,2
+391,tempest,1,0,0,-1,1
+460,terminate,1,0,0,-1,1
+461,terminate2,1,0,0,-1,2
+519,test of faith,3,0,0,-1,1
+223,third attack,0,0,0,-1,2
+245,third attack dual,0,0,0,-1,2
+135,thought shield,3,0,0,-1,1
+198,time shift,0,0,0,-1,2
+544,timeshifting,3,0,0,-1,1
+367,torment,1,0,0,-1,1
+388,tornado,1,0,0,-1,1
+588,tortured vision,1,0,0,44,1
+512,totem force,3,0,0,-1,1
+511,totem guidance,3,0,0,-1,1
+86,toxic cloud,0,0,0,-1,1
+254,toxic resistance,2,0,0,-1,1
+468,transcend,0,0,0,-1,2
+409,translocate,3,0,0,-1,1
+153,transport via plants,0,0,0,-1,1
+357,trauma,1,0,0,-1,1
+269,treat wounds,0,0,0,-1,2
+482,trickery,0,0,0,-1,2
+221,trip,0,0,0,-1,2
+345,trophy,0,0,0,-1,2
+178,true seeing,3,0,0,-1,1
+136,ultrablast,0,0,0,-1,1
+333,underwater breathing,2,0,0,-1,1
+620,unholy preference,3,0,0,-1,2
+605,unify,0,0,0,-1,2
+242,unlawful entry,0,0,0,-1,1
+447,uppercut,1,0,0,-1,2
+248,vaccinate,2,0,0,-1,1
+506,valgards might,2,0,0,-1,1
+179,vampiric touch,1,0,0,-1,1
+623,veil,3,0,0,64,2
+478,velvet,0,0,0,-1,2
+480,vendetta,0,0,0,-1,2
+371,vengeance,1,0,0,-1,1
+80,ventriloquate,0,0,0,-1,1
+410,vitality,0,0,0,-1,2
+378,voice of god,1,0,0,-1,1
+625,void sermon,1,0,0,-1,1
+609,volley,3,0,0,54,2
+315,wands,0,0,0,-1,2
+229,warcry,0,0,0,-1,2
+230,warhorse,0,0,0,-1,2
+253,warmth,2,0,0,-1,1
+529,water focus,3,0,0,3,1
+344,wayfind,0,0,0,-1,2
+81,weaken,1,0,0,-1,1
+237,web,1,0,0,-1,1
+208,whip,0,0,0,-1,2
+383,whirlwind,1,0,0,-1,1
+366,white flame,1,0,0,-1,1
+251,willpower,2,0,0,-1,1
+381,wind blast,1,0,0,-1,1
+403,winds of reckoning,1,0,0,-1,1
+187,wither,1,0,0,-1,1
+154,wolf spirits,3,0,0,-1,1
+82,word of recall,3,0,0,-1,1
+180,wraith form,3,0,0,-1,1
+166,wrath of god,0,0,0,-1,1
+299,wrench,0,0,0,-1,1
+498,xochimiqui,0,0,0,-1,2
+563,zombify,1,0,0,47,1
+{/spellheaders}
+{recoveries warrior}
+0,Augmentation,0
+1,Suppression,0
+2,Projection,0
+3,Elemental,0
+4,Rage,0
+5,Trapping,0
+6,Slow,0
+7,Empathy,0
+8,Faith,0
+9,Gaia,0
+10,Assassinate,0
+11,Balor,0
+12,Backstab,0
+13,Summoning,0
+15,Huntmaster,0
+16,Totem Aid,0
+18,Shielding Timeout,0
+23,Beacons,0
+24,Discovery,0
+25,Time Control,0
+26,Vengeance,0
+27,Oracle Sight,0
+28,Stealth,0
+30,Safeguard,0
+31,Desecration,0
+32,Combat Tactics,0
+33,Shielding,0
+34,Haven,0
+35,Serenity,0
+36,Sacrifice,0
+37,Smiting,0
+38,Focus,0
+39,Petrify,0
+40,Hex,0
+41,Tempering,0
+42,Whipmaster,0
+43,Interrogation,0
+44,Illusion,0
+45,Archery,0
+46,Ironfist,0
+47,Necromancy,0
+48,Advanced Poisons,0
+49,Mind Control,0
+50,Quickstab,0
+51,Strangle,0
+52,Humility,0
+53,AWOL,0
+54,Volley,0
+55,Warding,0
+56,Demoralize,0
+58,Precision,0
+63,Mindflay,0
+64,Veil,0
+65,Create Totem,0
+66,Vigilance,0
+67,Prophecy,0
+69,Racial Skill,0
+{/recoveries}
+
+--- [CMD 2/31] help hammerswing ---
+help hammerswing
+----------------------------------------------------------------------------
+Help Keywords : Hammerswing autoswing.
+Help Category : Attack Skill.
+Related Helps : Autoswing, Blacksmith.
+Last Updated  : 2023-07-14 17:39:49.
+----------------------------------------------------------------------------
+
+Syntax: Hammerswing      - Attack all characters in the room.
+        Hammerswing stop - Stop swinging your hammer.
+        Autoswing        - Toggle autoswing on / off.
+Damage: Weapon damage type.
+
+Blacksmiths are so versatile with their hammers that during combat they are
+able to swing their hammer in a wide arc, hitting all attackable* targets
+in the room.
+
+Once the Blacksmith is swinging their hammer they will continue to do so
+each round of combat until the fight is over, they stop using a hammer or
+they run out of moves. On any given round of combat, as the hammer swings
+through multiple opponents the momentum will slow down resulting in lower
+damage after the first few targets. The Blacksmith is free to use other
+attacks at the same time as Hammerswing.
+
+Damage on Hammerswing depends on 4 things:
+
+   - A combination of your Str, Dex and Luck. Luck has less impact.
+
+   - Each round of combat with Hammerswing will cost 1% of your moves up
+     to a maximum of 100 and with a minimum of 10. The more moves that are
+     used by the skill, the more damage it will do.
+
+   - The longer your Hammerswing is uninterrupted, the faster your hammer
+     will swing and do more damage. It doesn't have to be the same target,
+     so you should see the damage slowly increase while fighting multiple
+     targets assuming you remain in combat the entire time. Maximum bonus
+     from this is reached at 75 rounds.
+
+   - Your percent practiced in the skill. It is 'nofail' but will adjust
+     damage based on practiced percent.
+
+There are several ways you can use the hammerswing skill depending on your
+playing style:
+
+   - Just type 'hammerswing' to initiate combat like an area attack. This
+     will begin combat with every attackable character in the room.
+
+   - Type 'hammerswing' while in combat to start swinging only against
+     characters attacking you - does not initiate combat with other
+     characters in the room. If you want to attack another character in
+     the room *after* starting to hammerswing, use a skill on it, or if
+     you are a remort use a different area attack.
+
+   - Use the 'autoswing' command to automatically start swinging when
+     you start to fight. This autoswing version will only hit characters
+     already attacking you. Note this is only checked when a fight starts,
+     turning it on in the middle of a fight will not activate it.
+
+If you find yourself in an extended battle running out of moves you can
+'hammerswing stop', but note that if you have autoswing on it will be
+used again the next time you enter combat. Hammerswing will stop
+automatically if you run out of moves and autoswing will not kick in if
+if you have less than 100 moves remaining.
+
+* An 'attackable' target is defined as any target you would be able to
+  'kill' normally that is either not in combat or is in combat directly
+  with you - either you are aimed on it or it is aimed on you. You will
+  not hit targets engaged with other members of your group unless you
+  are aimed at them.
+
+Primary Stat: Strength, Dexterity
+Affected by : Luck.
+
+
+Skill available only to the Blacksmith Warrior Subclass.
+----------------------------------------------------------------------------
+
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >
+
+--- [CMD 3/31] help berserk ---
+help berserk
+----------------------------------------------------------------------------
+Help Keywords : Berserk.
+Help Category : Enhancement.
+Related Helps : Frenzy.
+Last Updated  : 2017-08-11 22:44:08.
+----------------------------------------------------------------------------
+
+Syntax:  berserk
+
+Through focusing their minds and allowing their anger free reign, a skilled
+warrior is able to enter a berserked blood rage.  In this frenzied state,
+the focus is on dealing as much damage as possible to an opponent.  This
+leaves the berserked player slightly less resistant to physical and magical,
+though luck will help reduce this penalty.
+
+A warrior closer to death, and therefore more desperate, will find it easier
+to berserk than a well rested and fully healed warrior. Primary class
+warriors will get more benefit from Berserk than remort warriors.
+
+Primary stat: Constitution.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 4/31] help death blow ---
+help death blow
+----------------------------------------------------------------------------
+Help Keywords : 'Death Blow'.
+Help Category : Attack Skill.
+Related Helps : Vorpal Flag.
+Last Updated  : 2017-08-04 23:21:34.
+----------------------------------------------------------------------------
+
+This is an automatic skill.
+
+Every true warrior lives for this moment- a critical hit upon their foe that
+strikes them down. The death blow skill gives a warrior a small chance to
+mortally wound their monster each round. Because of the intense practice
+and concentration necessary to break an opponent's defense and score a
+killing blow, only those who have studied primarily as a warrior may learn
+this skill.
+
+Skill available only to the Primary Class Warrior.
+
+Primary stat: Strength
+Affected by : Luck
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 5/31] slist mage ---
+slist mage
+{spellheaders mage}
+3,acid blast,1,0,0,-1,1
+317,absorb,2,0,0,-1,1
+404,abomination,1,0,0,-1,1
+258,accelerate,3,0,0,-1,1
+320,acid stream,1,0,0,-1,1
+83,acid wave,1,0,0,-1,1
+200,acidic touch,1,0,0,-1,1
+249,acidproof,2,0,0,-1,1
+97,adrenaline control,3,0,0,-1,1
+496,aggrandize,0,0,0,-1,2
+98,agitation,1,0,0,-1,1
+155,aid,2,0,0,-1,1
+338,aim,1,0,0,-1,2
+465,air dart,1,0,0,-1,1
+592,air skewer,1,0,0,-1,1
+547,ambush,0,0,0,5,2
+600,amnesia,5,0,0,49,1
+190,angel breath,1,0,0,-1,1
+373,angelfire,1,0,0,-1,1
+138,animal friendship,1,0,0,-1,1
+293,animate object,4,0,0,-1,1
+488,anoint,0,0,0,-1,2
+167,antimagic shell,3,0,0,-1,1
+608,apathy,0,0,0,-1,2
+406,apocalypse,1,0,0,-1,1
+583,archery,0,0,0,45,2
+4,armor,2,2111,0,-1,1
+285,assassinate,0,0,0,10,2
+272,assault,0,0,0,-1,2
+532,augmented healing,2,0,0,0,1
+99,aura sight,2,0,0,-1,1
+168,avoidance,3,0,0,-1,1
+426,awakening,3,0,0,-1,1
+501,awareness,3,0,0,-1,2
+100,awe,0,0,0,-1,1
+607,awol,3,0,0,53,2
+201,axe,0,0,92,-1,2
+5,bless,2,0,0,-1,1
+209,backstab,0,0,0,12,2
+231,balefire,1,0,0,-1,1
+101,ballistic attack,1,0,0,-1,1
+289,balor spittle,0,0,0,11,2
+169,banishment,1,0,0,-1,1
+170,banshee wail,1,0,0,-1,1
+139,barkskin,2,0,0,-1,1
+210,bash,0,0,0,-1,2
+256,bashdoor,0,0,0,-1,2
+616,battle training,0,0,0,-1,2
+463,battlefaith,0,0,0,-1,2
+534,beacon of homecoming,0,0,0,23,1
+536,beacon of light,0,0,0,23,1
+211,berserk,3,0,0,-1,2
+102,biofeedback,3,0,0,-1,1
+90,black lotus,2,0,0,-1,1
+280,black root,0,0,0,-1,2
+476,blackrose,0,0,0,-1,2
+328,blades of light,1,0,0,-1,1
+549,blast undead,1,0,0,-1,1
+473,blazing fury,1,0,0,-1,1
+188,bless weapon,4,0,0,-1,1
+6,blindness,1,0,0,-1,1
+368,blight,1,0,0,-1,1
+597,blindfighting,3,0,0,-1,2
+260,blink,0,0,0,-1,2
+257,blockexit,0,0,0,-1,2
+171,blur,2,0,0,-1,1
+451,bodycheck,1,0,0,-1,2
+582,bow,0,0,85,-1,2
+302,brew,0,0,0,-1,2
+7,burning hands,1,0,0,-1,1
+279,burnt marbu,0,0,0,-1,2
+239,butcher,0,0,0,-1,2
+603,bypass,0,0,0,-1,2
+8,call lightning,0,0,0,-1,1
+435,calculation,3,0,0,-1,1
+156,call upon faith,3,0,0,-1,1
+459,camouflage,0,0,0,-1,2
+246,camp,0,0,0,-1,2
+10,cancellation,2,0,0,-1,1
+266,cannibalize,3,0,0,-1,2
+11,cause critical,1,0,0,-1,1
+294,cause decay,1,0,0,-1,1
+12,cause light,1,0,0,-1,1
+13,cause serious,1,0,0,-1,1
+376,caustic rain,1,0,0,-1,1
+103,cell adjustment,3,0,0,-1,1
+556,cell potential,3,0,0,-1,2
+104,chameleon power,3,0,0,-1,2
+157,champions strength,2,0,0,-1,1
+14,change sex,2,0,0,-1,1
+437,channel energy,3,0,0,-1,1
+334,chaos portal,4,0,0,-1,1
+267,charge,0,0,0,-1,2
+182,chariot of sustarre,0,0,0,-1,1
+15,charm person,1,0,0,-1,1
+16,chill touch,1,0,0,-1,1
+505,choreography,0,0,0,-1,2
+291,circle,0,0,0,-1,2
+494,clandestine,0,0,0,-1,2
+158,cleansing,2,0,0,-1,1
+325,cleave,0,0,0,-1,2
+284,cobra bane,0,0,0,-1,2
+17,colour spray,1,0,0,-1,1
+520,combat empathy,3,0,0,7,1
+105,combat mind,2,0,0,-1,1
+183,command,0,0,0,-1,1
+474,comprehension,0,0,0,-1,2
+439,compression,3,0,0,-1,1
+413,conceal,4,0,0,-1,1
+396,condemn,1,0,0,-1,1
+172,cone of cold,1,0,0,-1,1
+149,conjure elemental,0,0,0,-1,1
+510,conspire,0,0,0,-1,2
+18,continual light,0,0,0,-1,1
+107,control flames,1,0,0,-1,1
+621,conviction,0,0,0,-1,2
+327,counter strike,0,0,0,-1,2
+20,create food,3,0,0,-1,1
+159,create holy symbol,0,0,0,-1,1
+417,create poultice,2,0,0,-1,1
+108,create sound,0,0,0,-1,1
+22,create water,0,0,0,-1,1
+507,creators wisdom,2,0,0,-1,1
+23,cure blindness,2,0,0,-1,1
+24,cure critical,2,0,0,-1,1
+25,cure disease,2,0,0,-1,1
+340,cure epidemic,0,0,0,-1,1
+26,cure light,2,0,0,-1,1
+27,cure poison,2,0,0,-1,1
+28,cure serious,2,0,0,-1,1
+467,cure weakness,2,0,0,-1,1
+29,curse,1,0,0,-1,1
+189,curse item,4,0,0,-1,1
+578,curse of sloth,1,0,0,1,1
+386,cyclone,1,0,0,-1,1
+466,daes,0,0,0,-1,2
+202,dagger,0,0,0,-1,2
+402,damnation,1,0,0,-1,1
+194,dampening field,1,0,0,-1,1
+140,darkness,2,0,0,-1,1
+290,death blow,0,0,0,-1,2
+109,death field,0,0,0,-1,1
+571,deceive,0,0,0,-1,2
+30,demonfire,1,0,0,-1,1
+617,demonform,0,0,0,-1,2
+613,demoralize,1,0,0,56,1
+567,desecration,3,0,0,31,1
+362,desolation,1,0,0,-1,1
+31,detect evil,3,0,0,-1,1
+32,detect good,3,0,0,-1,1
+33,detect hidden,3,0,0,-1,1
+34,detect invis,3,0,0,-1,1
+35,detect magic,3,0,0,-1,1
+36,detect poison,4,0,0,-1,1
+540,detect undead,3,0,0,-1,1
+110,detonate,1,0,0,-1,1
+212,dirt kicking,0,0,0,-1,2
+213,disarm,0,0,0,-1,2
+65,disease,1,0,0,-1,1
+111,disintegrate,1,0,0,-1,1
+37,dispel evil,1,0,0,-1,1
+184,dispel good,1,0,0,-1,1
+38,dispel magic,1,0,0,-1,1
+112,displacement,3,0,0,-1,1
+412,disrupt,0,0,0,-1,1
+238,dissolve,2,0,0,-1,1
+630,divination,0,0,0,-1,2
+160,divine faith,2,0,0,-1,1
+430,divine swiftness,2,0,0,-1,1
+332,divining,0,0,0,-1,2
+214,dodge,0,0,85,-1,2
+113,domination,1,0,0,-1,1
+295,doorway,0,0,0,-1,1
+224,dual wield,0,0,0,-1,2
+141,dust devil,0,0,0,-1,1
+39,earthquake,0,0,0,-1,1
+527,earth focus,3,0,0,3,1
+380,earth maw,1,0,0,-1,1
+387,earth shroud,1,0,0,-1,1
+591,earthen hammer,1,0,0,-1,1
+114,ectoplasmic form,3,0,0,-1,1
+115,ego whip,1,0,0,-1,1
+322,ego boost,2,0,0,-1,1
+526,elemental focus,3,0,0,3,1
+530,elemental ward,3,0,0,55,1
+40,enchant armor,4,0,0,-1,1
+41,enchant weapon,4,0,0,-1,1
+575,enchanters focus,3,0,0,0,1
+440,energy ball,3,0,0,-1,1
+116,energy containment,3,0,0,-1,1
+252,energy shield,2,0,0,-1,1
+375,engulf,1,0,0,-1,1
+287,enhanced backstab,0,0,0,-1,2
+215,enhanced damage,0,0,0,-1,2
+118,enhanced strength,3,0,0,-1,1
+424,enlightenment,2,0,0,-1,1
+523,enrage,3,0,0,4,2
+521,entrap,0,0,0,5,2
+216,envenom,0,0,0,-1,2
+500,equilibrium,0,0,0,-1,2
+392,eruption,1,0,0,-1,1
+509,espresso,0,0,0,-1,2
+492,exaltation,0,0,0,-1,2
+369,exorcise,1,0,0,-1,1
+419,exotic,0,0,85,-1,2
+374,extinguish,1,0,0,-1,1
+543,eye of discovery,2,0,0,24,1
+542,eye of passage,0,0,0,-1,1
+628,eye of vigilance,0,0,0,66,1
+557,eye of warning,2,0,0,27,1
+304,fast healing,0,0,0,-1,2
+471,fate,0,0,0,-1,2
+562,fence,0,0,0,-1,2
+243,fifth attack,0,0,0,-1,2
+95,finger of death,1,0,0,-1,1
+1,fire,0,0,0,-1,2
+379,fire blast,1,0,0,-1,1
+84,fire breath,0,0,0,-1,1
+528,fire focus,3,0,0,3,1
+453,fire rain,0,0,0,-1,1
+148,fire storm,1,0,0,-1,1
+45,fireball,1,0,0,-1,1
+46,fireproof,4,0,0,-1,1
+203,flail,0,0,0,-1,2
+173,flame arrow,1,0,0,-1,1
+142,flame blade,0,0,0,-1,1
+47,flamestrike,1,0,0,-1,1
+346,flaming sphere,1,0,0,-1,1
+570,flank,0,0,0,32,2
+586,flay,0,0,0,42,2
+119,flesh armor,3,0,0,-1,1
+48,fly,2,0,0,-1,1
+576,focused vision,3,0,0,38,1
+225,forage,0,0,0,-1,2
+348,force bolt,1,0,0,-1,1
+627,foresight,0,0,0,-1,2
+390,forestfire,1,0,0,-1,1
+262,forging,0,0,0,-1,2
+276,fortitude,0,0,0,-1,2
+275,fourth attack,0,0,0,-1,2
+49,frenzy,2,0,0,-1,1
+518,gaias revenge,3,0,0,-1,1
+552,gaias focus,3,0,0,-1,1
+626,gaias fury,1,0,0,-1,1
+624,gaias totem,3,0,0,65,1
+50,gate,0,0,0,-1,1
+51,giant strength,2,0,0,-1,1
+394,glare,1,0,0,-1,1
+174,globe of invulnerability,3,0,0,-1,1
+485,gloom,0,0,0,-1,2
+425,godly embrace,3,0,0,-1,1
+143,goodberry,0,0,0,-1,1
+533,gos,4,0,0,-1,1
+450,gouge,1,0,0,-1,2
+271,grab,0,0,0,-1,2
+288,green death,0,0,0,-1,2
+335,grey aura,2,0,0,-1,1
+382,ground strike,1,0,0,-1,1
+305,haggle,0,0,0,-1,2
+162,hallowed light,0,0,0,-1,1
+589,hammer,0,0,0,-1,2
+590,hammerforge,0,0,0,-1,2
+449,hammering blow,1,0,0,-1,2
+614,hammerswing,0,0,0,-1,2
+163,hand of justice,0,0,0,-1,1
+217,hand to hand,0,0,0,-1,2
+422,harden body,2,0,0,-1,1
+52,harm,1,0,0,-1,1
+53,haste,2,0,0,-1,1
+568,haven,0,0,0,34,1
+448,headbutt,1,0,0,-1,2
+54,heal,2,0,0,-1,1
+502,healing touch,2,0,0,-1,1
+152,heat shield,2,0,0,-1,1
+161,heavenly balance,1,0,0,-1,1
+574,heavenly smiting,0,0,0,37,1
+120,heighten senses,3,0,0,-1,2
+330,herbal remedy,0,0,0,-1,2
+579,hex of entropy,1,0,0,40,1
+580,hex of misfortune,1,0,0,40,1
+306,hide,3,0,0,-1,2
+164,holy aura,3,0,0,-1,1
+454,holy arrow,1,0,0,-1,1
+393,holy fury,1,0,0,-1,1
+516,holy intervention,0,0,0,-1,2
+255,holy mirror,2,0,0,-1,1
+619,holy preference,3,0,0,-1,2
+364,holy rain,1,0,0,-1,1
+618,holy reprisal,0,0,0,-1,2
+261,holy rift,0,0,0,-1,2
+569,holy shield,0,0,0,33,1
+472,holy strike,1,0,0,-1,1
+165,holy word,1,0,0,-1,1
+535,homecoming,0,0,0,-1,1
+481,houyou,0,0,0,-1,2
+602,humility,3,0,0,52,1
+301,hunt,0,0,0,-1,2
+513,huntmaster,3,0,0,15,1
+281,hydra blood,0,0,0,-1,2
+385,hydroblast,1,0,0,-1,1
+389,ice bolt,1,0,0,-1,1
+85,ice cloud,0,0,0,-1,1
+593,ice daggers,1,0,0,-1,1
+150,ice storm,0,0,0,-1,1
+56,identify,4,0,0,-1,1
+336,illuminate,4,0,0,-1,1
+464,imbue,0,0,0,-1,2
+361,immolate,1,0,0,-1,1
+106,incomplete healing,2,0,0,-1,1
+91,indestructible aura,2,0,0,-1,1
+121,inertial barrier,0,0,0,-1,1
+397,infernal voice,1,0,0,-1,1
+122,inflict pain,1,0,0,-1,1
+524,insanity,3,0,0,-1,2
+489,insight,0,0,0,-1,2
+462,inspiration,0,0,0,-1,2
+123,intellect fortress,3,0,0,-1,1
+594,intent,0,0,0,-1,2
+587,interrogate,0,0,0,43,2
+483,intervention,0,0,0,-1,2
+274,intimidate,0,0,0,-1,2
+58,invis,2,0,0,-1,1
+596,ironfist,3,0,0,46,2
+218,kick,1,0,100,69,2
+595,knife fighting,0,0,0,-1,2
+411,knock,0,0,0,-1,1
+59,know alignment,0,0,0,-1,1
+457,kobold spray,0,0,0,-1,2
+278,kobold stench,0,0,0,-1,2
+585,lash,1,0,0,-1,2
+228,lay hands,0,0,0,-1,2
+124,lend health,2,0,0,-1,1
+125,levitation,2,0,0,-1,1
+331,light arrow,1,0,0,-1,1
+60,lightning bolt,1,0,0,-1,1
+232,lightning strike,1,0,0,-1,1
+259,lightspeed,2,0,0,-1,1
+185,line of protection,3,0,0,-1,1
+610,link,0,0,0,-1,2
+61,locate object,0,0,0,-1,1
+151,locate animal,0,0,0,-1,1
+240,locate corpse,0,0,0,-1,1
+307,lore,0,0,0,-1,2
+204,mace,0,0,0,-1,2
+62,magic missile,1,0,0,-1,1
+423,magic circle,2,0,0,-1,1
+428,magical rush,3,0,0,-1,1
+175,major creation,0,0,0,-1,1
+192,major swarm,1,0,0,-1,1
+475,mandrake,0,0,0,-1,2
+458,marbu jet,0,0,0,-1,2
+308,meditation,0,0,0,-1,2
+233,megablast,1,0,0,-1,1
+611,mental balance,3,0,0,-1,1
+126,mental barrier,3,0,0,-1,1
+351,miasma,1,0,0,-1,1
+353,mind freeze,1,0,0,-1,1
+197,mind over body,3,0,0,-1,1
+127,mind thrust,1,0,0,-1,1
+622,mindflay,0,0,0,63,2
+176,minor creation,0,0,0,-1,1
+191,minor swarm,1,0,0,-1,1
+408,miracle,2,0,0,-1,1
+515,misdirection,0,0,0,-1,2
+324,mist form,0,0,0,-1,2
+456,mobshield,2,0,0,-1,1
+144,moonbeam,1,0,0,-1,1
+421,mystic might,3,0,0,-1,1
+545,merge chaos,0,0,0,-1,1
+606,napalm,0,0,0,-1,2
+445,natures touch,2,0,0,-1,1
+537,navigate,0,0,0,23,2
+539,necrocide,1,0,0,-1,1
+195,negation,2,0,0,-1,1
+355,nerve shock,1,0,0,-1,1
+354,neural burn,1,0,0,-1,1
+360,neural overload,1,0,0,-1,1
+96,nexus,0,0,0,-1,1
+57,night vision,2,0,0,-1,1
+359,nightmare touch,1,0,0,-1,1
+554,nimble cunning,3,0,0,-1,2
+495,nirvana,0,0,0,-1,2
+349,nova,1,0,0,-1,1
+598,necrotic touch,0,0,0,48,2
+479,oath,0,0,0,-1,2
+296,object read,4,0,0,-1,1
+64,pass door,3,0,0,-1,1
+9,pacify,0,0,0,-1,1
+323,panic,0,0,0,-1,1
+219,parry,0,0,0,-1,2
+443,party harmony,2,0,0,-1,1
+446,party heal,0,0,0,-1,1
+414,party sanctuary,0,0,0,-1,1
+444,party shield,2,0,0,-1,1
+226,pass without trace,3,0,0,-1,2
+538,pathfinding,0,0,0,-1,2
+309,peek,0,0,0,-1,2
+427,perception,3,0,0,-1,1
+577,petrify,1,0,0,39,1
+310,pick lock,0,0,0,-1,2
+555,pilferage,0,0,0,-1,2
+399,pillar of fire,1,0,0,-1,1
+66,poison,1,0,0,-1,1
+205,polearm,0,0,0,-1,2
+92,portal,0,0,0,-1,1
+292,poultice,0,0,0,-1,2
+277,power grip,0,0,0,-1,2
+434,power of faith,3,0,0,-1,1
+525,power projection,3,0,0,2,1
+564,pray for absolution,3,0,0,-1,1
+565,pray for damnation,3,0,0,-1,1
+429,prayer of fortune,2,0,0,-1,1
+615,precision,3,0,0,58,2
+631,premonition,0,0,0,-1,2
+491,preserve,0,0,0,-1,2
+490,pride,0,0,0,-1,2
+177,prismatic spray,1,0,0,-1,1
+67,protection evil,3,0,0,-1,1
+68,protection good,3,0,0,-1,1
+297,probability travel,3,0,0,-1,1
+128,project force,1,0,0,-1,1
+477,prophecy,3,0,0,67,1
+420,protection neutral,0,0,0,-1,2
+129,psionic blast,1,0,0,-1,1
+130,psychic crush,1,0,0,-1,1
+131,psychic drain,1,0,0,-1,1
+132,psychic healing,3,0,0,-1,1
+356,psychosis,1,0,0,-1,1
+433,pure faith,3,0,0,-1,1
+405,purgatory,1,0,0,-1,1
+370,purge,0,0,0,-1,1
+337,purify,4,0,0,-1,1
+270,push,0,0,0,-1,2
+234,pyromania,1,0,0,-1,1
+499,qi,0,0,0,-1,2
+601,quickstab,3,0,0,50,2
+486,rage,0,0,0,-1,2
+145,rainbow,1,0,0,-1,1
+432,rally,2,0,0,-1,1
+286,raven scourge,0,0,0,-1,2
+137,raw flesh,1,0,0,-1,1
+522,reborn,0,0,0,-1,2
+316,recall,0,0,78,-1,2
+193,recharge,4,0,0,-1,1
+407,recon,0,0,0,-1,2
+497,redemption,0,0,0,-1,2
+69,refresh,2,0,0,-1,1
+146,regeneration,2,0,0,-1,1
+553,rehallow,4,0,0,-1,1
+263,reinforce,0,0,0,-1,2
+416,rejuvenate,2,0,0,-1,1
+70,remove curse,2,0,0,-1,1
+503,renew,2,0,0,-1,1
+400,repentance,1,0,0,-1,1
+220,rescue,0,0,0,-1,2
+0,reserved,0,0,0,-1,2
+546,reskin,0,0,0,-1,2
+415,resonate,4,0,0,-1,1
+504,restore life,2,0,0,-1,1
+181,resurrection,0,0,0,-1,1
+241,retreat,0,0,0,-1,2
+247,reverse align,1,0,0,-1,1
+44,reveal,0,0,0,-1,1
+431,revelation,2,0,0,-1,1
+551,righteous anger,3,0,0,26,1
+43,rune of ix,1,0,0,-1,1
+573,sacrifice life,0,0,0,36,1
+566,safeguard,0,0,0,30,2
+71,sanctuary,2,0,0,-1,1
+273,sap,0,0,0,-1,2
+300,scalp,0,0,0,-1,2
+350,scorch,1,0,0,-1,1
+283,scorpion strike,0,0,0,-1,2
+398,scourge,1,0,0,-1,1
+343,scout,0,0,0,-1,2
+303,scribe,0,0,0,-1,2
+313,scrolls,0,0,0,-1,2
+236,scry,0,0,0,-1,1
+222,second attack,0,0,0,-1,2
+244,second attack dual,0,0,0,-1,2
+442,self harmony,3,0,0,-1,1
+612,sense age,3,0,0,38,1
+235,sense anger,3,0,0,-1,1
+548,sense danger,3,0,0,-1,1
+455,sense life,3,0,0,-1,1
+572,serenity,3,0,0,35,1
+72,shield,2,641,0,-1,1
+133,shadow form,3,0,0,-1,2
+352,shard of ice,1,0,0,-1,1
+438,share intellect,2,0,0,-1,1
+134,share strength,2,0,0,-1,1
+436,share wisdom,2,0,0,-1,1
+264,sharpen,0,0,0,-1,2
+206,shield block,0,0,0,-1,2
+508,shiftys sleight of hand,2,0,0,-1,1
+87,shock aura,1,0,0,-1,1
+73,shocking grasp,1,0,0,-1,1
+250,shockproof,2,0,0,-1,1
+599,shoplifting,0,0,0,-1,2
+604,shroud,0,0,0,-1,2
+517,sixth attack,0,0,0,-1,2
+227,skin,0,0,0,-1,2
+74,sleep,1,0,0,-1,1
+282,slit,0,0,0,-1,2
+75,slow,1,0,0,6,1
+469,sluagh,0,0,0,-1,2
+311,sneak,3,0,0,-1,2
+298,soften,1,0,0,-1,1
+339,solidify,4,0,0,-1,1
+384,solar flare,1,0,0,-1,1
+395,soul rip,1,0,0,-1,1
+363,soulburn,1,0,0,-1,1
+358,spasm,1,0,0,-1,1
+207,spear,0,0,0,-1,2
+541,spear of odin,1,0,0,-1,1
+318,spiral,0,0,0,-1,2
+484,spirit shield,3,0,0,-1,1
+365,spirit bolt,1,0,0,-1,1
+418,spirit form,0,0,0,-1,2
+401,spirit strike,1,0,0,-1,1
+94,spiritual armor,2,0,0,-1,1
+377,spiritual disruption,1,0,0,-1,1
+186,spook,1,0,0,-1,1
+265,spunch,0,0,0,-1,2
+341,spy,0,0,0,-1,2
+558,stalk,3,0,0,28,2
+372,starburst,1,0,0,-1,1
+314,staves,0,0,0,-1,2
+312,steal,0,0,0,-1,2
+559,stealth,3,0,0,28,2
+452,stomp,1,0,0,-1,2
+76,stone skin,3,0,0,-1,1
+329,strangle,0,0,0,51,2
+550,strike undead,1,0,0,-1,1
+268,stun,0,0,0,-1,2
+470,stupor,0,0,0,-1,2
+487,sumadji,0,0,0,-1,2
+77,summon,0,0,0,-1,1
+584,summon death,0,0,0,13,1
+514,summon life,0,0,0,13,1
+147,sunray,1,0,0,-1,1
+531,suppressed healing,1,0,0,1,1
+342,survey,0,0,0,-1,2
+321,sustenance,2,0,0,-1,1
+326,sweep,0,0,0,-1,2
+2,sword,0,0,50,-1,2
+93,sword of righteousness,0,0,0,-1,1
+347,talon,1,0,0,-1,1
+319,tame,0,0,0,-1,2
+493,taunt,0,0,0,-1,2
+196,telekinesis,1,0,0,-1,1
+78,teleport,3,0,0,-1,1
+79,teleport behind,1,0,0,-1,1
+581,tempering,0,0,0,41,2
+391,tempest,1,0,0,-1,1
+460,terminate,1,0,0,-1,1
+461,terminate2,1,0,0,-1,2
+519,test of faith,3,0,0,-1,1
+223,third attack,0,0,0,-1,2
+245,third attack dual,0,0,0,-1,2
+135,thought shield,3,0,0,-1,1
+198,time shift,0,0,0,-1,2
+544,timeshifting,3,0,0,-1,1
+367,torment,1,0,0,-1,1
+388,tornado,1,0,0,-1,1
+588,tortured vision,1,0,0,44,1
+512,totem force,3,0,0,-1,1
+511,totem guidance,3,0,0,-1,1
+86,toxic cloud,0,0,0,-1,1
+254,toxic resistance,2,0,0,-1,1
+468,transcend,0,0,0,-1,2
+409,translocate,3,0,0,-1,1
+153,transport via plants,0,0,0,-1,1
+357,trauma,1,0,0,-1,1
+269,treat wounds,0,0,0,-1,2
+482,trickery,0,0,0,-1,2
+221,trip,0,0,0,-1,2
+345,trophy,0,0,0,-1,2
+178,true seeing,3,0,0,-1,1
+136,ultrablast,0,0,0,-1,1
+333,underwater breathing,2,0,0,-1,1
+620,unholy preference,3,0,0,-1,2
+605,unify,0,0,0,-1,2
+242,unlawful entry,0,0,0,-1,1
+447,uppercut,1,0,0,-1,2
+248,vaccinate,2,0,0,-1,1
+506,valgards might,2,0,0,-1,1
+179,vampiric touch,1,0,0,-1,1
+623,veil,3,0,0,64,2
+478,velvet,0,0,0,-1,2
+480,vendetta,0,0,0,-1,2
+371,vengeance,1,0,0,-1,1
+80,ventriloquate,0,0,0,-1,1
+410,vitality,0,0,0,-1,2
+378,voice of god,1,0,0,-1,1
+625,void sermon,1,0,0,-1,1
+609,volley,3,0,0,54,2
+315,wands,0,0,0,-1,2
+229,warcry,0,0,0,-1,2
+230,warhorse,0,0,0,-1,2
+253,warmth,2,0,0,-1,1
+529,water focus,3,0,0,3,1
+344,wayfind,0,0,0,-1,2
+81,weaken,1,0,0,-1,1
+237,web,1,0,0,-1,1
+208,whip,0,0,0,-1,2
+383,whirlwind,1,0,0,-1,1
+366,white flame,1,0,0,-1,1
+251,willpower,2,0,0,-1,1
+381,wind blast,1,0,0,-1,1
+403,winds of reckoning,1,0,0,-1,1
+187,wither,1,0,0,-1,1
+154,wolf spirits,3,0,0,-1,1
+82,word of recall,3,0,0,-1,1
+180,wraith form,3,0,0,-1,1
+166,wrath of god,0,0,0,-1,1
+299,wrench,0,0,0,-1,1
+498,xochimiqui,0,0,0,-1,2
+563,zombify,1,0,0,47,1
+{/spellheaders}
+{recoveries mage}
+0,Augmentation,0
+1,Suppression,0
+2,Projection,0
+3,Elemental,0
+4,Rage,0
+5,Trapping,0
+6,Slow,0
+7,Empathy,0
+8,Faith,0
+9,Gaia,0
+10,Assassinate,0
+11,Balor,0
+12,Backstab,0
+13,Summoning,0
+15,Huntmaster,0
+16,Totem Aid,0
+18,Shielding Timeout,0
+23,Beacons,0
+24,Discovery,0
+25,Time Control,0
+26,Vengeance,0
+27,Oracle Sight,0
+28,Stealth,0
+30,Safeguard,0
+31,Desecration,0
+32,Combat Tactics,0
+33,Shielding,0
+34,Haven,0
+35,Serenity,0
+36,Sacrifice,0
+37,Smiting,0
+38,Focus,0
+39,Petrify,0
+40,Hex,0
+41,Tempering,0
+42,Whipmaster,0
+43,Interrogation,0
+44,Illusion,0
+45,Archery,0
+46,Ironfist,0
+47,Necromancy,0
+48,Advanced Poisons,0
+49,Mind Control,0
+50,Quickstab,0
+51,Strangle,0
+52,Humility,0
+53,AWOL,0
+54,Volley,0
+55,Warding,0
+56,Demoralize,0
+58,Precision,0
+63,Mindflay,0
+64,Veil,0
+65,Create Totem,0
+66,Vigilance,0
+67,Prophecy,0
+69,Racial Skill,0
+{/recoveries}
+
+--- [CMD 6/31] help disintegrate ---
+help disintegrate
+----------------------------------------------------------------------------
+Help Keywords : Disintegrate.
+Help Category : Attack Spell.
+Related Helps : Detonate, Banishment.
+Last Updated  : 2019-07-29 21:43:08.
+----------------------------------------------------------------------------
+Syntax: cast "disintegrate" <character>
+Spell Number: 111
+
+A psionicist can manipulate the latent energy within inanimate objects,
+causing them to inflict damage on a nearby victim. If the object is
+close enough to the victim, it can cause great damage. For this
+reason, most psionicists choose the victim itself as the target, since
+there's bound to be SOMETHING on it, sooner or later.  Mid-level
+psionicists can DETONATE objects on their victim, and extremely
+skilled psionicists can even DISINTEGRATE their victims, killing them
+instantly.
+
+In addition, you will not receive experience points, gold, or equipment
+for the kill. Mind you, after failing to disintegrate a creature isn't
+going to make the mob your friend.....
+
+Primary stat: Wisdom, Intelligence
+Affected by : Luck
+
+
+----------------------------------------------------------------------------
+
+
+--- [CMD 7/31] help meteor swarm ---
+help meteor swarm
+There is no help with that keyword.
+Try looking at 'help search <text>' to find helpfiles. For example if you were
+looking for help on scan, 'help search scan' would show the keywords.
+
+--- [CMD 8/31] help acid blast ---
+help acid blast
+----------------------------------------------------------------------------
+Help Keywords : 'Acid Blast'.
+Help Category : Attack Spell.
+Related Helps : Acid Stream.
+Last Updated  : 2017-08-18 19:56:09.
+----------------------------------------------------------------------------
+
+Syntax: cast 'acid blast' <target>
+Damage: acid
+Spell Number: 3
+
+Premise:
+By drawing upon the aggressive side of the water element, the proficient
+spellcaster can create a single stream of very corrosive magical acid that
+will injure their foes.  This spell works against a single foe.
+
+Spell available only to the Primary Class Mages.
+
+Primary stat: Intelligence.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 9/31] slist cleric ---
+slist cleric
+{spellheaders cleric}
+3,acid blast,1,0,0,-1,1
+317,absorb,2,0,0,-1,1
+404,abomination,1,0,0,-1,1
+258,accelerate,3,0,0,-1,1
+320,acid stream,1,0,0,-1,1
+83,acid wave,1,0,0,-1,1
+200,acidic touch,1,0,0,-1,1
+249,acidproof,2,0,0,-1,1
+97,adrenaline control,3,0,0,-1,1
+496,aggrandize,0,0,0,-1,2
+98,agitation,1,0,0,-1,1
+155,aid,2,0,0,-1,1
+338,aim,1,0,0,-1,2
+465,air dart,1,0,0,-1,1
+592,air skewer,1,0,0,-1,1
+547,ambush,0,0,0,5,2
+600,amnesia,5,0,0,49,1
+190,angel breath,1,0,0,-1,1
+373,angelfire,1,0,0,-1,1
+138,animal friendship,1,0,0,-1,1
+293,animate object,4,0,0,-1,1
+488,anoint,0,0,0,-1,2
+167,antimagic shell,3,0,0,-1,1
+608,apathy,0,0,0,-1,2
+406,apocalypse,1,0,0,-1,1
+583,archery,0,0,0,45,2
+4,armor,2,2103,0,-1,1
+285,assassinate,0,0,0,10,2
+272,assault,0,0,0,-1,2
+532,augmented healing,2,0,0,0,1
+99,aura sight,2,0,0,-1,1
+168,avoidance,3,0,0,-1,1
+426,awakening,3,0,0,-1,1
+501,awareness,3,0,0,-1,2
+100,awe,0,0,0,-1,1
+607,awol,3,0,0,53,2
+201,axe,0,0,92,-1,2
+5,bless,2,0,0,-1,1
+209,backstab,0,0,0,12,2
+231,balefire,1,0,0,-1,1
+101,ballistic attack,1,0,0,-1,1
+289,balor spittle,0,0,0,11,2
+169,banishment,1,0,0,-1,1
+170,banshee wail,1,0,0,-1,1
+139,barkskin,2,0,0,-1,1
+210,bash,0,0,0,-1,2
+256,bashdoor,0,0,0,-1,2
+616,battle training,0,0,0,-1,2
+463,battlefaith,0,0,0,-1,2
+534,beacon of homecoming,0,0,0,23,1
+536,beacon of light,0,0,0,23,1
+211,berserk,3,0,0,-1,2
+102,biofeedback,3,0,0,-1,1
+90,black lotus,2,0,0,-1,1
+280,black root,0,0,0,-1,2
+476,blackrose,0,0,0,-1,2
+328,blades of light,1,0,0,-1,1
+549,blast undead,1,0,0,-1,1
+473,blazing fury,1,0,0,-1,1
+188,bless weapon,4,0,0,-1,1
+6,blindness,1,0,0,-1,1
+368,blight,1,0,0,-1,1
+597,blindfighting,3,0,0,-1,2
+260,blink,0,0,0,-1,2
+257,blockexit,0,0,0,-1,2
+171,blur,2,0,0,-1,1
+451,bodycheck,1,0,0,-1,2
+582,bow,0,0,85,-1,2
+302,brew,0,0,0,-1,2
+7,burning hands,1,0,0,-1,1
+279,burnt marbu,0,0,0,-1,2
+239,butcher,0,0,0,-1,2
+603,bypass,0,0,0,-1,2
+8,call lightning,0,0,0,-1,1
+435,calculation,3,0,0,-1,1
+156,call upon faith,3,0,0,-1,1
+459,camouflage,0,0,0,-1,2
+246,camp,0,0,0,-1,2
+10,cancellation,2,0,0,-1,1
+266,cannibalize,3,0,0,-1,2
+11,cause critical,1,0,0,-1,1
+294,cause decay,1,0,0,-1,1
+12,cause light,1,0,0,-1,1
+13,cause serious,1,0,0,-1,1
+376,caustic rain,1,0,0,-1,1
+103,cell adjustment,3,0,0,-1,1
+556,cell potential,3,0,0,-1,2
+104,chameleon power,3,0,0,-1,2
+157,champions strength,2,0,0,-1,1
+14,change sex,2,0,0,-1,1
+437,channel energy,3,0,0,-1,1
+334,chaos portal,4,0,0,-1,1
+267,charge,0,0,0,-1,2
+182,chariot of sustarre,0,0,0,-1,1
+15,charm person,1,0,0,-1,1
+16,chill touch,1,0,0,-1,1
+505,choreography,0,0,0,-1,2
+291,circle,0,0,0,-1,2
+494,clandestine,0,0,0,-1,2
+158,cleansing,2,0,0,-1,1
+325,cleave,0,0,0,-1,2
+284,cobra bane,0,0,0,-1,2
+17,colour spray,1,0,0,-1,1
+520,combat empathy,3,0,0,7,1
+105,combat mind,2,0,0,-1,1
+183,command,0,0,0,-1,1
+474,comprehension,0,0,0,-1,2
+439,compression,3,0,0,-1,1
+413,conceal,4,0,0,-1,1
+396,condemn,1,0,0,-1,1
+172,cone of cold,1,0,0,-1,1
+149,conjure elemental,0,0,0,-1,1
+510,conspire,0,0,0,-1,2
+18,continual light,0,0,0,-1,1
+107,control flames,1,0,0,-1,1
+621,conviction,0,0,0,-1,2
+327,counter strike,0,0,0,-1,2
+20,create food,3,0,0,-1,1
+159,create holy symbol,0,0,0,-1,1
+417,create poultice,2,0,0,-1,1
+108,create sound,0,0,0,-1,1
+22,create water,0,0,0,-1,1
+507,creators wisdom,2,0,0,-1,1
+23,cure blindness,2,0,0,-1,1
+24,cure critical,2,0,0,-1,1
+25,cure disease,2,0,0,-1,1
+340,cure epidemic,0,0,0,-1,1
+26,cure light,2,0,0,-1,1
+27,cure poison,2,0,0,-1,1
+28,cure serious,2,0,0,-1,1
+467,cure weakness,2,0,0,-1,1
+29,curse,1,0,0,-1,1
+189,curse item,4,0,0,-1,1
+578,curse of sloth,1,0,0,1,1
+386,cyclone,1,0,0,-1,1
+466,daes,0,0,0,-1,2
+202,dagger,0,0,0,-1,2
+402,damnation,1,0,0,-1,1
+194,dampening field,1,0,0,-1,1
+140,darkness,2,0,0,-1,1
+290,death blow,0,0,0,-1,2
+109,death field,0,0,0,-1,1
+571,deceive,0,0,0,-1,2
+30,demonfire,1,0,0,-1,1
+617,demonform,0,0,0,-1,2
+613,demoralize,1,0,0,56,1
+567,desecration,3,0,0,31,1
+362,desolation,1,0,0,-1,1
+31,detect evil,3,0,0,-1,1
+32,detect good,3,0,0,-1,1
+33,detect hidden,3,0,0,-1,1
+34,detect invis,3,0,0,-1,1
+35,detect magic,3,0,0,-1,1
+36,detect poison,4,0,0,-1,1
+540,detect undead,3,0,0,-1,1
+110,detonate,1,0,0,-1,1
+212,dirt kicking,0,0,0,-1,2
+213,disarm,0,0,0,-1,2
+65,disease,1,0,0,-1,1
+111,disintegrate,1,0,0,-1,1
+37,dispel evil,1,0,0,-1,1
+184,dispel good,1,0,0,-1,1
+38,dispel magic,1,0,0,-1,1
+112,displacement,3,0,0,-1,1
+412,disrupt,0,0,0,-1,1
+238,dissolve,2,0,0,-1,1
+630,divination,0,0,0,-1,2
+160,divine faith,2,0,0,-1,1
+430,divine swiftness,2,0,0,-1,1
+332,divining,0,0,0,-1,2
+214,dodge,0,0,85,-1,2
+113,domination,1,0,0,-1,1
+295,doorway,0,0,0,-1,1
+224,dual wield,0,0,0,-1,2
+141,dust devil,0,0,0,-1,1
+39,earthquake,0,0,0,-1,1
+527,earth focus,3,0,0,3,1
+380,earth maw,1,0,0,-1,1
+387,earth shroud,1,0,0,-1,1
+591,earthen hammer,1,0,0,-1,1
+114,ectoplasmic form,3,0,0,-1,1
+115,ego whip,1,0,0,-1,1
+322,ego boost,2,0,0,-1,1
+526,elemental focus,3,0,0,3,1
+530,elemental ward,3,0,0,55,1
+40,enchant armor,4,0,0,-1,1
+41,enchant weapon,4,0,0,-1,1
+575,enchanters focus,3,0,0,0,1
+440,energy ball,3,0,0,-1,1
+116,energy containment,3,0,0,-1,1
+252,energy shield,2,0,0,-1,1
+375,engulf,1,0,0,-1,1
+287,enhanced backstab,0,0,0,-1,2
+215,enhanced damage,0,0,0,-1,2
+118,enhanced strength,3,0,0,-1,1
+424,enlightenment,2,0,0,-1,1
+523,enrage,3,0,0,4,2
+521,entrap,0,0,0,5,2
+216,envenom,0,0,0,-1,2
+500,equilibrium,0,0,0,-1,2
+392,eruption,1,0,0,-1,1
+509,espresso,0,0,0,-1,2
+492,exaltation,0,0,0,-1,2
+369,exorcise,1,0,0,-1,1
+419,exotic,0,0,85,-1,2
+374,extinguish,1,0,0,-1,1
+543,eye of discovery,2,0,0,24,1
+542,eye of passage,0,0,0,-1,1
+628,eye of vigilance,0,0,0,66,1
+557,eye of warning,2,0,0,27,1
+304,fast healing,0,0,0,-1,2
+471,fate,0,0,0,-1,2
+562,fence,0,0,0,-1,2
+243,fifth attack,0,0,0,-1,2
+95,finger of death,1,0,0,-1,1
+1,fire,0,0,0,-1,2
+379,fire blast,1,0,0,-1,1
+84,fire breath,0,0,0,-1,1
+528,fire focus,3,0,0,3,1
+453,fire rain,0,0,0,-1,1
+148,fire storm,1,0,0,-1,1
+45,fireball,1,0,0,-1,1
+46,fireproof,4,0,0,-1,1
+203,flail,0,0,0,-1,2
+173,flame arrow,1,0,0,-1,1
+142,flame blade,0,0,0,-1,1
+47,flamestrike,1,0,0,-1,1
+346,flaming sphere,1,0,0,-1,1
+570,flank,0,0,0,32,2
+586,flay,0,0,0,42,2
+119,flesh armor,3,0,0,-1,1
+48,fly,2,0,0,-1,1
+576,focused vision,3,0,0,38,1
+225,forage,0,0,0,-1,2
+348,force bolt,1,0,0,-1,1
+627,foresight,0,0,0,-1,2
+390,forestfire,1,0,0,-1,1
+262,forging,0,0,0,-1,2
+276,fortitude,0,0,0,-1,2
+275,fourth attack,0,0,0,-1,2
+49,frenzy,2,0,0,-1,1
+518,gaias revenge,3,0,0,-1,1
+552,gaias focus,3,0,0,-1,1
+626,gaias fury,1,0,0,-1,1
+624,gaias totem,3,0,0,65,1
+50,gate,0,0,0,-1,1
+51,giant strength,2,0,0,-1,1
+394,glare,1,0,0,-1,1
+174,globe of invulnerability,3,0,0,-1,1
+485,gloom,0,0,0,-1,2
+425,godly embrace,3,0,0,-1,1
+143,goodberry,0,0,0,-1,1
+533,gos,4,0,0,-1,1
+450,gouge,1,0,0,-1,2
+271,grab,0,0,0,-1,2
+288,green death,0,0,0,-1,2
+335,grey aura,2,0,0,-1,1
+382,ground strike,1,0,0,-1,1
+305,haggle,0,0,0,-1,2
+162,hallowed light,0,0,0,-1,1
+589,hammer,0,0,0,-1,2
+590,hammerforge,0,0,0,-1,2
+449,hammering blow,1,0,0,-1,2
+614,hammerswing,0,0,0,-1,2
+163,hand of justice,0,0,0,-1,1
+217,hand to hand,0,0,0,-1,2
+422,harden body,2,0,0,-1,1
+52,harm,1,0,0,-1,1
+53,haste,2,0,0,-1,1
+568,haven,0,0,0,34,1
+448,headbutt,1,0,0,-1,2
+54,heal,2,0,0,-1,1
+502,healing touch,2,0,0,-1,1
+152,heat shield,2,0,0,-1,1
+161,heavenly balance,1,0,0,-1,1
+574,heavenly smiting,0,0,0,37,1
+120,heighten senses,3,0,0,-1,2
+330,herbal remedy,0,0,0,-1,2
+579,hex of entropy,1,0,0,40,1
+580,hex of misfortune,1,0,0,40,1
+306,hide,3,0,0,-1,2
+164,holy aura,3,0,0,-1,1
+454,holy arrow,1,0,0,-1,1
+393,holy fury,1,0,0,-1,1
+516,holy intervention,0,0,0,-1,2
+255,holy mirror,2,0,0,-1,1
+619,holy preference,3,0,0,-1,2
+364,holy rain,1,0,0,-1,1
+618,holy reprisal,0,0,0,-1,2
+261,holy rift,0,0,0,-1,2
+569,holy shield,0,0,0,33,1
+472,holy strike,1,0,0,-1,1
+165,holy word,1,0,0,-1,1
+535,homecoming,0,0,0,-1,1
+481,houyou,0,0,0,-1,2
+602,humility,3,0,0,52,1
+301,hunt,0,0,0,-1,2
+513,huntmaster,3,0,0,15,1
+281,hydra blood,0,0,0,-1,2
+385,hydroblast,1,0,0,-1,1
+389,ice bolt,1,0,0,-1,1
+85,ice cloud,0,0,0,-1,1
+593,ice daggers,1,0,0,-1,1
+150,ice storm,0,0,0,-1,1
+56,identify,4,0,0,-1,1
+336,illuminate,4,0,0,-1,1
+464,imbue,0,0,0,-1,2
+361,immolate,1,0,0,-1,1
+106,incomplete healing,2,0,0,-1,1
+91,indestructible aura,2,0,0,-1,1
+121,inertial barrier,0,0,0,-1,1
+397,infernal voice,1,0,0,-1,1
+122,inflict pain,1,0,0,-1,1
+524,insanity,3,0,0,-1,2
+489,insight,0,0,0,-1,2
+462,inspiration,0,0,0,-1,2
+123,intellect fortress,3,0,0,-1,1
+594,intent,0,0,0,-1,2
+587,interrogate,0,0,0,43,2
+483,intervention,0,0,0,-1,2
+274,intimidate,0,0,0,-1,2
+58,invis,2,0,0,-1,1
+596,ironfist,3,0,0,46,2
+218,kick,1,0,100,69,2
+595,knife fighting,0,0,0,-1,2
+411,knock,0,0,0,-1,1
+59,know alignment,0,0,0,-1,1
+457,kobold spray,0,0,0,-1,2
+278,kobold stench,0,0,0,-1,2
+585,lash,1,0,0,-1,2
+228,lay hands,0,0,0,-1,2
+124,lend health,2,0,0,-1,1
+125,levitation,2,0,0,-1,1
+331,light arrow,1,0,0,-1,1
+60,lightning bolt,1,0,0,-1,1
+232,lightning strike,1,0,0,-1,1
+259,lightspeed,2,0,0,-1,1
+185,line of protection,3,0,0,-1,1
+610,link,0,0,0,-1,2
+61,locate object,0,0,0,-1,1
+151,locate animal,0,0,0,-1,1
+240,locate corpse,0,0,0,-1,1
+307,lore,0,0,0,-1,2
+204,mace,0,0,0,-1,2
+62,magic missile,1,0,0,-1,1
+423,magic circle,2,0,0,-1,1
+428,magical rush,3,0,0,-1,1
+175,major creation,0,0,0,-1,1
+192,major swarm,1,0,0,-1,1
+475,mandrake,0,0,0,-1,2
+458,marbu jet,0,0,0,-1,2
+308,meditation,0,0,0,-1,2
+233,megablast,1,0,0,-1,1
+611,mental balance,3,0,0,-1,1
+126,mental barrier,3,0,0,-1,1
+351,miasma,1,0,0,-1,1
+353,mind freeze,1,0,0,-1,1
+197,mind over body,3,0,0,-1,1
+127,mind thrust,1,0,0,-1,1
+622,mindflay,0,0,0,63,2
+176,minor creation,0,0,0,-1,1
+191,minor swarm,1,0,0,-1,1
+408,miracle,2,0,0,-1,1
+515,misdirection,0,0,0,-1,2
+324,mist form,0,0,0,-1,2
+456,mobshield,2,0,0,-1,1
+144,moonbeam,1,0,0,-1,1
+421,mystic might,3,0,0,-1,1
+545,merge chaos,0,0,0,-1,1
+606,napalm,0,0,0,-1,2
+445,natures touch,2,0,0,-1,1
+537,navigate,0,0,0,23,2
+539,necrocide,1,0,0,-1,1
+195,negation,2,0,0,-1,1
+355,nerve shock,1,0,0,-1,1
+354,neural burn,1,0,0,-1,1
+360,neural overload,1,0,0,-1,1
+96,nexus,0,0,0,-1,1
+57,night vision,2,0,0,-1,1
+359,nightmare touch,1,0,0,-1,1
+554,nimble cunning,3,0,0,-1,2
+495,nirvana,0,0,0,-1,2
+349,nova,1,0,0,-1,1
+598,necrotic touch,0,0,0,48,2
+479,oath,0,0,0,-1,2
+296,object read,4,0,0,-1,1
+64,pass door,3,0,0,-1,1
+9,pacify,0,0,0,-1,1
+323,panic,0,0,0,-1,1
+219,parry,0,0,0,-1,2
+443,party harmony,2,0,0,-1,1
+446,party heal,0,0,0,-1,1
+414,party sanctuary,0,0,0,-1,1
+444,party shield,2,0,0,-1,1
+226,pass without trace,3,0,0,-1,2
+538,pathfinding,0,0,0,-1,2
+309,peek,0,0,0,-1,2
+427,perception,3,0,0,-1,1
+577,petrify,1,0,0,39,1
+310,pick lock,0,0,0,-1,2
+555,pilferage,0,0,0,-1,2
+399,pillar of fire,1,0,0,-1,1
+66,poison,1,0,0,-1,1
+205,polearm,0,0,0,-1,2
+92,portal,0,0,0,-1,1
+292,poultice,0,0,0,-1,2
+277,power grip,0,0,0,-1,2
+434,power of faith,3,0,0,-1,1
+525,power projection,3,0,0,2,1
+564,pray for absolution,3,0,0,-1,1
+565,pray for damnation,3,0,0,-1,1
+429,prayer of fortune,2,0,0,-1,1
+615,precision,3,0,0,58,2
+631,premonition,0,0,0,-1,2
+491,preserve,0,0,0,-1,2
+490,pride,0,0,0,-1,2
+177,prismatic spray,1,0,0,-1,1
+67,protection evil,3,0,0,-1,1
+68,protection good,3,0,0,-1,1
+297,probability travel,3,0,0,-1,1
+128,project force,1,0,0,-1,1
+477,prophecy,3,0,0,67,1
+420,protection neutral,0,0,0,-1,2
+129,psionic blast,1,0,0,-1,1
+130,psychic crush,1,0,0,-1,1
+131,psychic drain,1,0,0,-1,1
+132,psychic healing,3,0,0,-1,1
+356,psychosis,1,0,0,-1,1
+433,pure faith,3,0,0,-1,1
+405,purgatory,1,0,0,-1,1
+370,purge,0,0,0,-1,1
+337,purify,4,0,0,-1,1
+270,push,0,0,0,-1,2
+234,pyromania,1,0,0,-1,1
+499,qi,0,0,0,-1,2
+601,quickstab,3,0,0,50,2
+486,rage,0,0,0,-1,2
+145,rainbow,1,0,0,-1,1
+432,rally,2,0,0,-1,1
+286,raven scourge,0,0,0,-1,2
+137,raw flesh,1,0,0,-1,1
+522,reborn,0,0,0,-1,2
+316,recall,0,0,78,-1,2
+193,recharge,4,0,0,-1,1
+407,recon,0,0,0,-1,2
+497,redemption,0,0,0,-1,2
+69,refresh,2,0,0,-1,1
+146,regeneration,2,0,0,-1,1
+553,rehallow,4,0,0,-1,1
+263,reinforce,0,0,0,-1,2
+416,rejuvenate,2,0,0,-1,1
+70,remove curse,2,0,0,-1,1
+503,renew,2,0,0,-1,1
+400,repentance,1,0,0,-1,1
+220,rescue,0,0,0,-1,2
+0,reserved,0,0,0,-1,2
+546,reskin,0,0,0,-1,2
+415,resonate,4,0,0,-1,1
+504,restore life,2,0,0,-1,1
+181,resurrection,0,0,0,-1,1
+241,retreat,0,0,0,-1,2
+247,reverse align,1,0,0,-1,1
+44,reveal,0,0,0,-1,1
+431,revelation,2,0,0,-1,1
+551,righteous anger,3,0,0,26,1
+43,rune of ix,1,0,0,-1,1
+573,sacrifice life,0,0,0,36,1
+566,safeguard,0,0,0,30,2
+71,sanctuary,2,0,0,-1,1
+273,sap,0,0,0,-1,2
+300,scalp,0,0,0,-1,2
+350,scorch,1,0,0,-1,1
+283,scorpion strike,0,0,0,-1,2
+398,scourge,1,0,0,-1,1
+343,scout,0,0,0,-1,2
+303,scribe,0,0,0,-1,2
+313,scrolls,0,0,0,-1,2
+236,scry,0,0,0,-1,1
+222,second attack,0,0,0,-1,2
+244,second attack dual,0,0,0,-1,2
+442,self harmony,3,0,0,-1,1
+612,sense age,3,0,0,38,1
+235,sense anger,3,0,0,-1,1
+548,sense danger,3,0,0,-1,1
+455,sense life,3,0,0,-1,1
+572,serenity,3,0,0,35,1
+72,shield,2,633,0,-1,1
+133,shadow form,3,0,0,-1,2
+352,shard of ice,1,0,0,-1,1
+438,share intellect,2,0,0,-1,1
+134,share strength,2,0,0,-1,1
+436,share wisdom,2,0,0,-1,1
+264,sharpen,0,0,0,-1,2
+206,shield block,0,0,0,-1,2
+508,shiftys sleight of hand,2,0,0,-1,1
+87,shock aura,1,0,0,-1,1
+73,shocking grasp,1,0,0,-1,1
+250,shockproof,2,0,0,-1,1
+599,shoplifting,0,0,0,-1,2
+604,shroud,0,0,0,-1,2
+517,sixth attack,0,0,0,-1,2
+227,skin,0,0,0,-1,2
+74,sleep,1,0,0,-1,1
+282,slit,0,0,0,-1,2
+75,slow,1,0,0,6,1
+469,sluagh,0,0,0,-1,2
+311,sneak,3,0,0,-1,2
+298,soften,1,0,0,-1,1
+339,solidify,4,0,0,-1,1
+384,solar flare,1,0,0,-1,1
+395,soul rip,1,0,0,-1,1
+363,soulburn,1,0,0,-1,1
+358,spasm,1,0,0,-1,1
+207,spear,0,0,0,-1,2
+541,spear of odin,1,0,0,-1,1
+318,spiral,0,0,0,-1,2
+484,spirit shield,3,0,0,-1,1
+365,spirit bolt,1,0,0,-1,1
+418,spirit form,0,0,0,-1,2
+401,spirit strike,1,0,0,-1,1
+94,spiritual armor,2,0,0,-1,1
+377,spiritual disruption,1,0,0,-1,1
+186,spook,1,0,0,-1,1
+265,spunch,0,0,0,-1,2
+341,spy,0,0,0,-1,2
+558,stalk,3,0,0,28,2
+372,starburst,1,0,0,-1,1
+314,staves,0,0,0,-1,2
+312,steal,0,0,0,-1,2
+559,stealth,3,0,0,28,2
+452,stomp,1,0,0,-1,2
+76,stone skin,3,0,0,-1,1
+329,strangle,0,0,0,51,2
+550,strike undead,1,0,0,-1,1
+268,stun,0,0,0,-1,2
+470,stupor,0,0,0,-1,2
+487,sumadji,0,0,0,-1,2
+77,summon,0,0,0,-1,1
+584,summon death,0,0,0,13,1
+514,summon life,0,0,0,13,1
+147,sunray,1,0,0,-1,1
+531,suppressed healing,1,0,0,1,1
+342,survey,0,0,0,-1,2
+321,sustenance,2,0,0,-1,1
+326,sweep,0,0,0,-1,2
+2,sword,0,0,50,-1,2
+93,sword of righteousness,0,0,0,-1,1
+347,talon,1,0,0,-1,1
+319,tame,0,0,0,-1,2
+493,taunt,0,0,0,-1,2
+196,telekinesis,1,0,0,-1,1
+78,teleport,3,0,0,-1,1
+79,teleport behind,1,0,0,-1,1
+581,tempering,0,0,0,41,2
+391,tempest,1,0,0,-1,1
+460,terminate,1,0,0,-1,1
+461,terminate2,1,0,0,-1,2
+519,test of faith,3,0,0,-1,1
+223,third attack,0,0,0,-1,2
+245,third attack dual,0,0,0,-1,2
+135,thought shield,3,0,0,-1,1
+198,time shift,0,0,0,-1,2
+544,timeshifting,3,0,0,-1,1
+367,torment,1,0,0,-1,1
+388,tornado,1,0,0,-1,1
+588,tortured vision,1,0,0,44,1
+512,totem force,3,0,0,-1,1
+511,totem guidance,3,0,0,-1,1
+86,toxic cloud,0,0,0,-1,1
+254,toxic resistance,2,0,0,-1,1
+468,transcend,0,0,0,-1,2
+409,translocate,3,0,0,-1,1
+153,transport via plants,0,0,0,-1,1
+357,trauma,1,0,0,-1,1
+269,treat wounds,0,0,0,-1,2
+482,trickery,0,0,0,-1,2
+221,trip,0,0,0,-1,2
+345,trophy,0,0,0,-1,2
+178,true seeing,3,0,0,-1,1
+136,ultrablast,0,0,0,-1,1
+333,underwater breathing,2,0,0,-1,1
+620,unholy preference,3,0,0,-1,2
+605,unify,0,0,0,-1,2
+242,unlawful entry,0,0,0,-1,1
+447,uppercut,1,0,0,-1,2
+248,vaccinate,2,0,0,-1,1
+506,valgards might,2,0,0,-1,1
+179,vampiric touch,1,0,0,-1,1
+623,veil,3,0,0,64,2
+478,velvet,0,0,0,-1,2
+480,vendetta,0,0,0,-1,2
+371,vengeance,1,0,0,-1,1
+80,ventriloquate,0,0,0,-1,1
+410,vitality,0,0,0,-1,2
+378,voice of god,1,0,0,-1,1
+625,void sermon,1,0,0,-1,1
+609,volley,3,0,0,54,2
+315,wands,0,0,0,-1,2
+229,warcry,0,0,0,-1,2
+230,warhorse,0,0,0,-1,2
+253,warmth,2,0,0,-1,1
+529,water focus,3,0,0,3,1
+344,wayfind,0,0,0,-1,2
+81,weaken,1,0,0,-1,1
+237,web,1,0,0,-1,1
+208,whip,0,0,0,-1,2
+383,whirlwind,1,0,0,-1,1
+366,white flame,1,0,0,-1,1
+251,willpower,2,0,0,-1,1
+381,wind blast,1,0,0,-1,1
+403,winds of reckoning,1,0,0,-1,1
+187,wither,1,0,0,-1,1
+154,wolf spirits,3,0,0,-1,1
+82,word of recall,3,0,0,-1,1
+180,wraith form,3,0,0,-1,1
+166,wrath of god,0,0,0,-1,1
+299,wrench,0,0,0,-1,1
+498,xochimiqui,0,0,0,-1,2
+563,zombify,1,0,0,47,1
+{/spellheaders}
+{recoveries cleric}
+0,Augmentation,0
+1,Suppression,0
+2,Projection,0
+3,Elemental,0
+4,Rage,0
+5,Trapping,0
+6,Slow,0
+7,Empathy,0
+8,Faith,0
+9,Gaia,0
+10,Assassinate,0
+11,Balor,0
+12,Backstab,0
+13,Summoning,0
+15,Huntmaster,0
+16,Totem Aid,0
+18,Shielding Timeout,0
+23,Beacons,0
+24,Discovery,0
+25,Time Control,0
+26,Vengeance,0
+27,Oracle Sight,0
+28,Stealth,0
+30,Safeguard,0
+31,Desecration,0
+32,Combat Tactics,0
+33,Shielding,0
+34,Haven,0
+35,Serenity,0
+36,Sacrifice,0
+37,Smiting,0
+38,Focus,0
+39,Petrify,0
+40,Hex,0
+41,Tempering,0
+42,Whipmaster,0
+43,Interrogation,0
+44,Illusion,0
+45,Archery,0
+46,Ironfist,0
+47,Necromancy,0
+48,Advanced Poisons,0
+49,Mind Control,0
+50,Quickstab,0
+51,Strangle,0
+52,Humility,0
+53,AWOL,0
+54,Volley,0
+55,Warding,0
+56,Demoralize,0
+58,Precision,0
+63,Mindflay,0
+64,Veil,0
+65,Create Totem,0
+66,Vigilance,0
+67,Prophecy,0
+69,Racial Skill,0
+{/recoveries}
+
+
+--- [CMD 10/31] help rally ---
+help rally
+----------------------------------------------------------------------------
+Help Keywords : Rally.
+Help Category : Enhancement.
+Related Helps : Enlightenment, Prayer of Fortune, Revelation.
+Last Updated  : 2017-08-29 17:20:53.
+----------------------------------------------------------------------------
+
+Syntax: cast 'rally' <target>
+Spell Number: 432
+
+A cleric can rally themselves or a friend to a cause. With their spirits
+thusly buoyed, the beneficiary is more likely to hit an opponent, and less
+likely to be hurt by an opponent. They will also find their constitution has
+been improved for the duration of the spell.
+
+Spell available only to the Primary Class Cleric.
+
+Primary stat: Wisdom
+Affected by : Intelligence, Luck
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 11/31] help pure faith ---
+help pure faith
+----------------------------------------------------------------------------
+Help Keywords : 'Pure Faith'.
+Help Category : Enhancement.
+Related Helps : Aid.
+Last Updated  : 2024-11-22 19:04:03.
+----------------------------------------------------------------------------
+Syntax: cast 'pure faith'
+Spell Number: 433
+
+A cleric who is pure of faith, who has not walked roads that lead them from
+their god, can call down divine might and providence on themselves, granting
+them strength of arm, knowledge, wisdom, fleetness, hardiness and luck.
+
+Spell available only to the Primary Class Cleric.
+
+Primary stat: Wisdom.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >
+
+--- [CMD 12/31] help party sanctuary ---
+help party sanctuary
+----------------------------------------------------------------------------
+Help Keywords : 'Party Sanctuary'.
+Help Category : Enhancement.
+Related Helps : Sanctuary.
+Last Updated  : 2024-11-17 09:17:51.
+----------------------------------------------------------------------------
+Syntax: cast 'party sanctuary'
+Spell Number: 414
+
+With experience and power, a cleric can cast a divine shield
+over their party, protecting them from the dangers and travails
+of the dungeon.
+
+Spell available only to the Primary Class Cleric.
+
+Primary stat: Wisdom.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------
+
+
+----------------------------------------------------------------------------
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >
+
+--- [CMD 13/31] help voice of god ---
+help voice of god
+----------------------------------------------------------------------------
+Help Keywords : 'Voice of God'.
+Help Category : Attack Spell.
+Related Helps : Holy Word.
+Last Updated  : 2017-08-26 21:24:28.
+----------------------------------------------------------------------------
+
+Syntax: cast 'voice of god' <victim>
+Damage: sonic
+Spell Number: 378
+
+One of the most powerful invocations a cleric will ever learn, this spell
+actually captures part of the essence of the Cleric's God, and imbues it in
+the Cleric. Then, the Cleric shouts forth with unstoppable force, and
+unutterable power, the Holy Name of God, sending the victim into darkness.
+This spell affects only one victim.
+
+Spell available only to the Primary Class Cleric.
+
+Primary stat: Wisdom.
+Affected by : Luck, Tier of caster.
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 14/31] slist thief ---
+slist thief
+{spellheaders thief}
+3,acid blast,1,0,0,-1,1
+317,absorb,2,0,0,-1,1
+404,abomination,1,0,0,-1,1
+258,accelerate,3,0,0,-1,1
+320,acid stream,1,0,0,-1,1
+83,acid wave,1,0,0,-1,1
+200,acidic touch,1,0,0,-1,1
+249,acidproof,2,0,0,-1,1
+97,adrenaline control,3,0,0,-1,1
+496,aggrandize,0,0,0,-1,2
+98,agitation,1,0,0,-1,1
+155,aid,2,0,0,-1,1
+338,aim,1,0,0,-1,2
+465,air dart,1,0,0,-1,1
+592,air skewer,1,0,0,-1,1
+547,ambush,0,0,0,5,2
+600,amnesia,5,0,0,49,1
+190,angel breath,1,0,0,-1,1
+373,angelfire,1,0,0,-1,1
+138,animal friendship,1,0,0,-1,1
+293,animate object,4,0,0,-1,1
+488,anoint,0,0,0,-1,2
+167,antimagic shell,3,0,0,-1,1
+608,apathy,0,0,0,-1,2
+406,apocalypse,1,0,0,-1,1
+583,archery,0,0,0,45,2
+4,armor,2,2093,0,-1,1
+285,assassinate,0,0,0,10,2
+272,assault,0,0,0,-1,2
+532,augmented healing,2,0,0,0,1
+99,aura sight,2,0,0,-1,1
+168,avoidance,3,0,0,-1,1
+426,awakening,3,0,0,-1,1
+501,awareness,3,0,0,-1,2
+100,awe,0,0,0,-1,1
+607,awol,3,0,0,53,2
+201,axe,0,0,92,-1,2
+5,bless,2,0,0,-1,1
+209,backstab,0,0,0,12,2
+231,balefire,1,0,0,-1,1
+101,ballistic attack,1,0,0,-1,1
+289,balor spittle,0,0,0,11,2
+169,banishment,1,0,0,-1,1
+170,banshee wail,1,0,0,-1,1
+139,barkskin,2,0,0,-1,1
+210,bash,0,0,0,-1,2
+256,bashdoor,0,0,0,-1,2
+616,battle training,0,0,0,-1,2
+463,battlefaith,0,0,0,-1,2
+534,beacon of homecoming,0,0,0,23,1
+536,beacon of light,0,0,0,23,1
+211,berserk,3,0,0,-1,2
+102,biofeedback,3,0,0,-1,1
+90,black lotus,2,0,0,-1,1
+280,black root,0,0,0,-1,2
+476,blackrose,0,0,0,-1,2
+328,blades of light,1,0,0,-1,1
+549,blast undead,1,0,0,-1,1
+473,blazing fury,1,0,0,-1,1
+188,bless weapon,4,0,0,-1,1
+6,blindness,1,0,0,-1,1
+368,blight,1,0,0,-1,1
+597,blindfighting,3,0,0,-1,2
+260,blink,0,0,0,-1,2
+257,blockexit,0,0,0,-1,2
+171,blur,2,0,0,-1,1
+451,bodycheck,1,0,0,-1,2
+582,bow,0,0,85,-1,2
+302,brew,0,0,0,-1,2
+7,burning hands,1,0,0,-1,1
+279,burnt marbu,0,0,0,-1,2
+239,butcher,0,0,0,-1,2
+603,bypass,0,0,0,-1,2
+8,call lightning,0,0,0,-1,1
+435,calculation,3,0,0,-1,1
+156,call upon faith,3,0,0,-1,1
+459,camouflage,0,0,0,-1,2
+246,camp,0,0,0,-1,2
+10,cancellation,2,0,0,-1,1
+266,cannibalize,3,0,0,-1,2
+11,cause critical,1,0,0,-1,1
+294,cause decay,1,0,0,-1,1
+12,cause light,1,0,0,-1,1
+13,cause serious,1,0,0,-1,1
+376,caustic rain,1,0,0,-1,1
+103,cell adjustment,3,0,0,-1,1
+556,cell potential,3,0,0,-1,2
+104,chameleon power,3,0,0,-1,2
+157,champions strength,2,0,0,-1,1
+14,change sex,2,0,0,-1,1
+437,channel energy,3,0,0,-1,1
+334,chaos portal,4,0,0,-1,1
+267,charge,0,0,0,-1,2
+182,chariot of sustarre,0,0,0,-1,1
+15,charm person,1,0,0,-1,1
+16,chill touch,1,0,0,-1,1
+505,choreography,0,0,0,-1,2
+291,circle,0,0,0,-1,2
+494,clandestine,0,0,0,-1,2
+158,cleansing,2,0,0,-1,1
+325,cleave,0,0,0,-1,2
+284,cobra bane,0,0,0,-1,2
+17,colour spray,1,0,0,-1,1
+520,combat empathy,3,0,0,7,1
+105,combat mind,2,0,0,-1,1
+183,command,0,0,0,-1,1
+474,comprehension,0,0,0,-1,2
+439,compression,3,0,0,-1,1
+413,conceal,4,0,0,-1,1
+396,condemn,1,0,0,-1,1
+172,cone of cold,1,0,0,-1,1
+149,conjure elemental,0,0,0,-1,1
+510,conspire,0,0,0,-1,2
+18,continual light,0,0,0,-1,1
+107,control flames,1,0,0,-1,1
+621,conviction,0,0,0,-1,2
+327,counter strike,0,0,0,-1,2
+20,create food,3,0,0,-1,1
+159,create holy symbol,0,0,0,-1,1
+417,create poultice,2,0,0,-1,1
+108,create sound,0,0,0,-1,1
+22,create water,0,0,0,-1,1
+507,creators wisdom,2,0,0,-1,1
+23,cure blindness,2,0,0,-1,1
+24,cure critical,2,0,0,-1,1
+25,cure disease,2,0,0,-1,1
+340,cure epidemic,0,0,0,-1,1
+26,cure light,2,0,0,-1,1
+27,cure poison,2,0,0,-1,1
+28,cure serious,2,0,0,-1,1
+467,cure weakness,2,0,0,-1,1
+29,curse,1,0,0,-1,1
+189,curse item,4,0,0,-1,1
+578,curse of sloth,1,0,0,1,1
+386,cyclone,1,0,0,-1,1
+466,daes,0,0,0,-1,2
+202,dagger,0,0,0,-1,2
+402,damnation,1,0,0,-1,1
+194,dampening field,1,0,0,-1,1
+140,darkness,2,0,0,-1,1
+290,death blow,0,0,0,-1,2
+109,death field,0,0,0,-1,1
+571,deceive,0,0,0,-1,2
+30,demonfire,1,0,0,-1,1
+617,demonform,0,0,0,-1,2
+613,demoralize,1,0,0,56,1
+567,desecration,3,0,0,31,1
+362,desolation,1,0,0,-1,1
+31,detect evil,3,0,0,-1,1
+32,detect good,3,0,0,-1,1
+33,detect hidden,3,0,0,-1,1
+34,detect invis,3,0,0,-1,1
+35,detect magic,3,0,0,-1,1
+36,detect poison,4,0,0,-1,1
+540,detect undead,3,0,0,-1,1
+110,detonate,1,0,0,-1,1
+212,dirt kicking,0,0,0,-1,2
+213,disarm,0,0,0,-1,2
+65,disease,1,0,0,-1,1
+111,disintegrate,1,0,0,-1,1
+37,dispel evil,1,0,0,-1,1
+184,dispel good,1,0,0,-1,1
+38,dispel magic,1,0,0,-1,1
+112,displacement,3,0,0,-1,1
+412,disrupt,0,0,0,-1,1
+238,dissolve,2,0,0,-1,1
+630,divination,0,0,0,-1,2
+160,divine faith,2,0,0,-1,1
+430,divine swiftness,2,0,0,-1,1
+332,divining,0,0,0,-1,2
+214,dodge,0,0,85,-1,2
+113,domination,1,0,0,-1,1
+295,doorway,0,0,0,-1,1
+224,dual wield,0,0,0,-1,2
+141,dust devil,0,0,0,-1,1
+39,earthquake,0,0,0,-1,1
+527,earth focus,3,0,0,3,1
+380,earth maw,1,0,0,-1,1
+387,earth shroud,1,0,0,-1,1
+591,earthen hammer,1,0,0,-1,1
+114,ectoplasmic form,3,0,0,-1,1
+115,ego whip,1,0,0,-1,1
+322,ego boost,2,0,0,-1,1
+526,elemental focus,3,0,0,3,1
+530,elemental ward,3,0,0,55,1
+40,enchant armor,4,0,0,-1,1
+41,enchant weapon,4,0,0,-1,1
+575,enchanters focus,3,0,0,0,1
+440,energy ball,3,0,0,-1,1
+116,energy containment,3,0,0,-1,1
+252,energy shield,2,0,0,-1,1
+375,engulf,1,0,0,-1,1
+287,enhanced backstab,0,0,0,-1,2
+215,enhanced damage,0,0,0,-1,2
+118,enhanced strength,3,0,0,-1,1
+424,enlightenment,2,0,0,-1,1
+523,enrage,3,0,0,4,2
+521,entrap,0,0,0,5,2
+216,envenom,0,0,0,-1,2
+500,equilibrium,0,0,0,-1,2
+392,eruption,1,0,0,-1,1
+509,espresso,0,0,0,-1,2
+492,exaltation,0,0,0,-1,2
+369,exorcise,1,0,0,-1,1
+419,exotic,0,0,85,-1,2
+374,extinguish,1,0,0,-1,1
+543,eye of discovery,2,0,0,24,1
+542,eye of passage,0,0,0,-1,1
+628,eye of vigilance,0,0,0,66,1
+557,eye of warning,2,0,0,27,1
+304,fast healing,0,0,0,-1,2
+471,fate,0,0,0,-1,2
+562,fence,0,0,0,-1,2
+243,fifth attack,0,0,0,-1,2
+95,finger of death,1,0,0,-1,1
+1,fire,0,0,0,-1,2
+379,fire blast,1,0,0,-1,1
+84,fire breath,0,0,0,-1,1
+528,fire focus,3,0,0,3,1
+453,fire rain,0,0,0,-1,1
+148,fire storm,1,0,0,-1,1
+45,fireball,1,0,0,-1,1
+46,fireproof,4,0,0,-1,1
+203,flail,0,0,0,-1,2
+173,flame arrow,1,0,0,-1,1
+142,flame blade,0,0,0,-1,1
+47,flamestrike,1,0,0,-1,1
+346,flaming sphere,1,0,0,-1,1
+570,flank,0,0,0,32,2
+586,flay,0,0,0,42,2
+119,flesh armor,3,0,0,-1,1
+48,fly,2,0,0,-1,1
+576,focused vision,3,0,0,38,1
+225,forage,0,0,0,-1,2
+348,force bolt,1,0,0,-1,1
+627,foresight,0,0,0,-1,2
+390,forestfire,1,0,0,-1,1
+262,forging,0,0,0,-1,2
+276,fortitude,0,0,0,-1,2
+275,fourth attack,0,0,0,-1,2
+49,frenzy,2,0,0,-1,1
+518,gaias revenge,3,0,0,-1,1
+552,gaias focus,3,0,0,-1,1
+626,gaias fury,1,0,0,-1,1
+624,gaias totem,3,0,0,65,1
+50,gate,0,0,0,-1,1
+51,giant strength,2,0,0,-1,1
+394,glare,1,0,0,-1,1
+174,globe of invulnerability,3,0,0,-1,1
+485,gloom,0,0,0,-1,2
+425,godly embrace,3,0,0,-1,1
+143,goodberry,0,0,0,-1,1
+533,gos,4,0,0,-1,1
+450,gouge,1,0,0,-1,2
+271,grab,0,0,0,-1,2
+288,green death,0,0,0,-1,2
+335,grey aura,2,0,0,-1,1
+382,ground strike,1,0,0,-1,1
+305,haggle,0,0,0,-1,2
+162,hallowed light,0,0,0,-1,1
+589,hammer,0,0,0,-1,2
+590,hammerforge,0,0,0,-1,2
+449,hammering blow,1,0,0,-1,2
+614,hammerswing,0,0,0,-1,2
+163,hand of justice,0,0,0,-1,1
+217,hand to hand,0,0,0,-1,2
+422,harden body,2,0,0,-1,1
+52,harm,1,0,0,-1,1
+53,haste,2,0,0,-1,1
+568,haven,0,0,0,34,1
+448,headbutt,1,0,0,-1,2
+54,heal,2,0,0,-1,1
+502,healing touch,2,0,0,-1,1
+152,heat shield,2,0,0,-1,1
+161,heavenly balance,1,0,0,-1,1
+574,heavenly smiting,0,0,0,37,1
+120,heighten senses,3,0,0,-1,2
+330,herbal remedy,0,0,0,-1,2
+579,hex of entropy,1,0,0,40,1
+580,hex of misfortune,1,0,0,40,1
+306,hide,3,0,0,-1,2
+164,holy aura,3,0,0,-1,1
+454,holy arrow,1,0,0,-1,1
+393,holy fury,1,0,0,-1,1
+516,holy intervention,0,0,0,-1,2
+255,holy mirror,2,0,0,-1,1
+619,holy preference,3,0,0,-1,2
+364,holy rain,1,0,0,-1,1
+618,holy reprisal,0,0,0,-1,2
+261,holy rift,0,0,0,-1,2
+569,holy shield,0,0,0,33,1
+472,holy strike,1,0,0,-1,1
+165,holy word,1,0,0,-1,1
+535,homecoming,0,0,0,-1,1
+481,houyou,0,0,0,-1,2
+602,humility,3,0,0,52,1
+301,hunt,0,0,0,-1,2
+513,huntmaster,3,0,0,15,1
+281,hydra blood,0,0,0,-1,2
+385,hydroblast,1,0,0,-1,1
+389,ice bolt,1,0,0,-1,1
+85,ice cloud,0,0,0,-1,1
+593,ice daggers,1,0,0,-1,1
+150,ice storm,0,0,0,-1,1
+56,identify,4,0,0,-1,1
+336,illuminate,4,0,0,-1,1
+464,imbue,0,0,0,-1,2
+361,immolate,1,0,0,-1,1
+106,incomplete healing,2,0,0,-1,1
+91,indestructible aura,2,0,0,-1,1
+121,inertial barrier,0,0,0,-1,1
+397,infernal voice,1,0,0,-1,1
+122,inflict pain,1,0,0,-1,1
+524,insanity,3,0,0,-1,2
+489,insight,0,0,0,-1,2
+462,inspiration,0,0,0,-1,2
+123,intellect fortress,3,0,0,-1,1
+594,intent,0,0,0,-1,2
+587,interrogate,0,0,0,43,2
+483,intervention,0,0,0,-1,2
+274,intimidate,0,0,0,-1,2
+58,invis,2,0,0,-1,1
+596,ironfist,3,0,0,46,2
+218,kick,1,0,100,69,2
+595,knife fighting,0,0,0,-1,2
+411,knock,0,0,0,-1,1
+59,know alignment,0,0,0,-1,1
+457,kobold spray,0,0,0,-1,2
+278,kobold stench,0,0,0,-1,2
+585,lash,1,0,0,-1,2
+228,lay hands,0,0,0,-1,2
+124,lend health,2,0,0,-1,1
+125,levitation,2,0,0,-1,1
+331,light arrow,1,0,0,-1,1
+60,lightning bolt,1,0,0,-1,1
+232,lightning strike,1,0,0,-1,1
+259,lightspeed,2,0,0,-1,1
+185,line of protection,3,0,0,-1,1
+610,link,0,0,0,-1,2
+61,locate object,0,0,0,-1,1
+151,locate animal,0,0,0,-1,1
+240,locate corpse,0,0,0,-1,1
+307,lore,0,0,0,-1,2
+204,mace,0,0,0,-1,2
+62,magic missile,1,0,0,-1,1
+423,magic circle,2,0,0,-1,1
+428,magical rush,3,0,0,-1,1
+175,major creation,0,0,0,-1,1
+192,major swarm,1,0,0,-1,1
+475,mandrake,0,0,0,-1,2
+458,marbu jet,0,0,0,-1,2
+308,meditation,0,0,0,-1,2
+233,megablast,1,0,0,-1,1
+611,mental balance,3,0,0,-1,1
+126,mental barrier,3,0,0,-1,1
+351,miasma,1,0,0,-1,1
+353,mind freeze,1,0,0,-1,1
+197,mind over body,3,0,0,-1,1
+127,mind thrust,1,0,0,-1,1
+622,mindflay,0,0,0,63,2
+176,minor creation,0,0,0,-1,1
+191,minor swarm,1,0,0,-1,1
+408,miracle,2,0,0,-1,1
+515,misdirection,0,0,0,-1,2
+324,mist form,0,0,0,-1,2
+456,mobshield,2,0,0,-1,1
+144,moonbeam,1,0,0,-1,1
+421,mystic might,3,0,0,-1,1
+545,merge chaos,0,0,0,-1,1
+606,napalm,0,0,0,-1,2
+445,natures touch,2,0,0,-1,1
+537,navigate,0,0,0,23,2
+539,necrocide,1,0,0,-1,1
+195,negation,2,0,0,-1,1
+355,nerve shock,1,0,0,-1,1
+354,neural burn,1,0,0,-1,1
+360,neural overload,1,0,0,-1,1
+96,nexus,0,0,0,-1,1
+57,night vision,2,0,0,-1,1
+359,nightmare touch,1,0,0,-1,1
+554,nimble cunning,3,0,0,-1,2
+495,nirvana,0,0,0,-1,2
+349,nova,1,0,0,-1,1
+598,necrotic touch,0,0,0,48,2
+479,oath,0,0,0,-1,2
+296,object read,4,0,0,-1,1
+64,pass door,3,0,0,-1,1
+9,pacify,0,0,0,-1,1
+323,panic,0,0,0,-1,1
+219,parry,0,0,0,-1,2
+443,party harmony,2,0,0,-1,1
+446,party heal,0,0,0,-1,1
+414,party sanctuary,0,0,0,-1,1
+444,party shield,2,0,0,-1,1
+226,pass without trace,3,0,0,-1,2
+538,pathfinding,0,0,0,-1,2
+309,peek,0,0,0,-1,2
+427,perception,3,0,0,-1,1
+577,petrify,1,0,0,39,1
+310,pick lock,0,0,0,-1,2
+555,pilferage,0,0,0,-1,2
+399,pillar of fire,1,0,0,-1,1
+66,poison,1,0,0,-1,1
+205,polearm,0,0,0,-1,2
+92,portal,0,0,0,-1,1
+292,poultice,0,0,0,-1,2
+277,power grip,0,0,0,-1,2
+434,power of faith,3,0,0,-1,1
+525,power projection,3,0,0,2,1
+564,pray for absolution,3,0,0,-1,1
+565,pray for damnation,3,0,0,-1,1
+429,prayer of fortune,2,0,0,-1,1
+615,precision,3,0,0,58,2
+631,premonition,0,0,0,-1,2
+491,preserve,0,0,0,-1,2
+490,pride,0,0,0,-1,2
+177,prismatic spray,1,0,0,-1,1
+67,protection evil,3,0,0,-1,1
+68,protection good,3,0,0,-1,1
+297,probability travel,3,0,0,-1,1
+128,project force,1,0,0,-1,1
+477,prophecy,3,0,0,67,1
+420,protection neutral,0,0,0,-1,2
+129,psionic blast,1,0,0,-1,1
+130,psychic crush,1,0,0,-1,1
+131,psychic drain,1,0,0,-1,1
+132,psychic healing,3,0,0,-1,1
+356,psychosis,1,0,0,-1,1
+433,pure faith,3,0,0,-1,1
+405,purgatory,1,0,0,-1,1
+370,purge,0,0,0,-1,1
+337,purify,4,0,0,-1,1
+270,push,0,0,0,-1,2
+234,pyromania,1,0,0,-1,1
+499,qi,0,0,0,-1,2
+601,quickstab,3,0,0,50,2
+486,rage,0,0,0,-1,2
+145,rainbow,1,0,0,-1,1
+432,rally,2,0,0,-1,1
+286,raven scourge,0,0,0,-1,2
+137,raw flesh,1,0,0,-1,1
+522,reborn,0,0,0,-1,2
+316,recall,0,0,78,-1,2
+193,recharge,4,0,0,-1,1
+407,recon,0,0,0,-1,2
+497,redemption,0,0,0,-1,2
+69,refresh,2,0,0,-1,1
+146,regeneration,2,0,0,-1,1
+553,rehallow,4,0,0,-1,1
+263,reinforce,0,0,0,-1,2
+416,rejuvenate,2,0,0,-1,1
+70,remove curse,2,0,0,-1,1
+503,renew,2,0,0,-1,1
+400,repentance,1,0,0,-1,1
+220,rescue,0,0,0,-1,2
+0,reserved,0,0,0,-1,2
+546,reskin,0,0,0,-1,2
+415,resonate,4,0,0,-1,1
+504,restore life,2,0,0,-1,1
+181,resurrection,0,0,0,-1,1
+241,retreat,0,0,0,-1,2
+247,reverse align,1,0,0,-1,1
+44,reveal,0,0,0,-1,1
+431,revelation,2,0,0,-1,1
+551,righteous anger,3,0,0,26,1
+43,rune of ix,1,0,0,-1,1
+573,sacrifice life,0,0,0,36,1
+566,safeguard,0,0,0,30,2
+71,sanctuary,2,0,0,-1,1
+273,sap,0,0,0,-1,2
+300,scalp,0,0,0,-1,2
+350,scorch,1,0,0,-1,1
+283,scorpion strike,0,0,0,-1,2
+398,scourge,1,0,0,-1,1
+343,scout,0,0,0,-1,2
+303,scribe,0,0,0,-1,2
+313,scrolls,0,0,0,-1,2
+236,scry,0,0,0,-1,1
+222,second attack,0,0,0,-1,2
+244,second attack dual,0,0,0,-1,2
+442,self harmony,3,0,0,-1,1
+612,sense age,3,0,0,38,1
+235,sense anger,3,0,0,-1,1
+548,sense danger,3,0,0,-1,1
+455,sense life,3,0,0,-1,1
+572,serenity,3,0,0,35,1
+72,shield,2,623,0,-1,1
+133,shadow form,3,0,0,-1,2
+352,shard of ice,1,0,0,-1,1
+438,share intellect,2,0,0,-1,1
+134,share strength,2,0,0,-1,1
+436,share wisdom,2,0,0,-1,1
+264,sharpen,0,0,0,-1,2
+206,shield block,0,0,0,-1,2
+508,shiftys sleight of hand,2,0,0,-1,1
+87,shock aura,1,0,0,-1,1
+73,shocking grasp,1,0,0,-1,1
+250,shockproof,2,0,0,-1,1
+599,shoplifting,0,0,0,-1,2
+604,shroud,0,0,0,-1,2
+517,sixth attack,0,0,0,-1,2
+227,skin,0,0,0,-1,2
+74,sleep,1,0,0,-1,1
+282,slit,0,0,0,-1,2
+75,slow,1,0,0,6,1
+469,sluagh,0,0,0,-1,2
+311,sneak,3,0,0,-1,2
+298,soften,1,0,0,-1,1
+339,solidify,4,0,0,-1,1
+384,solar flare,1,0,0,-1,1
+395,soul rip,1,0,0,-1,1
+363,soulburn,1,0,0,-1,1
+358,spasm,1,0,0,-1,1
+207,spear,0,0,0,-1,2
+541,spear of odin,1,0,0,-1,1
+318,spiral,0,0,0,-1,2
+484,spirit shield,3,0,0,-1,1
+365,spirit bolt,1,0,0,-1,1
+418,spirit form,0,0,0,-1,2
+401,spirit strike,1,0,0,-1,1
+94,spiritual armor,2,0,0,-1,1
+377,spiritual disruption,1,0,0,-1,1
+186,spook,1,0,0,-1,1
+265,spunch,0,0,0,-1,2
+341,spy,0,0,0,-1,2
+558,stalk,3,0,0,28,2
+372,starburst,1,0,0,-1,1
+314,staves,0,0,0,-1,2
+312,steal,0,0,0,-1,2
+559,stealth,3,0,0,28,2
+452,stomp,1,0,0,-1,2
+76,stone skin,3,0,0,-1,1
+329,strangle,0,0,0,51,2
+550,strike undead,1,0,0,-1,1
+268,stun,0,0,0,-1,2
+470,stupor,0,0,0,-1,2
+487,sumadji,0,0,0,-1,2
+77,summon,0,0,0,-1,1
+584,summon death,0,0,0,13,1
+514,summon life,0,0,0,13,1
+147,sunray,1,0,0,-1,1
+531,suppressed healing,1,0,0,1,1
+342,survey,0,0,0,-1,2
+321,sustenance,2,0,0,-1,1
+326,sweep,0,0,0,-1,2
+2,sword,0,0,50,-1,2
+93,sword of righteousness,0,0,0,-1,1
+347,talon,1,0,0,-1,1
+319,tame,0,0,0,-1,2
+493,taunt,0,0,0,-1,2
+196,telekinesis,1,0,0,-1,1
+78,teleport,3,0,0,-1,1
+79,teleport behind,1,0,0,-1,1
+581,tempering,0,0,0,41,2
+391,tempest,1,0,0,-1,1
+460,terminate,1,0,0,-1,1
+461,terminate2,1,0,0,-1,2
+519,test of faith,3,0,0,-1,1
+223,third attack,0,0,0,-1,2
+245,third attack dual,0,0,0,-1,2
+135,thought shield,3,0,0,-1,1
+198,time shift,0,0,0,-1,2
+544,timeshifting,3,0,0,-1,1
+367,torment,1,0,0,-1,1
+388,tornado,1,0,0,-1,1
+588,tortured vision,1,0,0,44,1
+512,totem force,3,0,0,-1,1
+511,totem guidance,3,0,0,-1,1
+86,toxic cloud,0,0,0,-1,1
+254,toxic resistance,2,0,0,-1,1
+468,transcend,0,0,0,-1,2
+409,translocate,3,0,0,-1,1
+153,transport via plants,0,0,0,-1,1
+357,trauma,1,0,0,-1,1
+269,treat wounds,0,0,0,-1,2
+482,trickery,0,0,0,-1,2
+221,trip,0,0,0,-1,2
+345,trophy,0,0,0,-1,2
+178,true seeing,3,0,0,-1,1
+136,ultrablast,0,0,0,-1,1
+333,underwater breathing,2,0,0,-1,1
+620,unholy preference,3,0,0,-1,2
+605,unify,0,0,0,-1,2
+242,unlawful entry,0,0,0,-1,1
+447,uppercut,1,0,0,-1,2
+248,vaccinate,2,0,0,-1,1
+506,valgards might,2,0,0,-1,1
+179,vampiric touch,1,0,0,-1,1
+623,veil,3,0,0,64,2
+478,velvet,0,0,0,-1,2
+480,vendetta,0,0,0,-1,2
+371,vengeance,1,0,0,-1,1
+80,ventriloquate,0,0,0,-1,1
+410,vitality,0,0,0,-1,2
+378,voice of god,1,0,0,-1,1
+625,void sermon,1,0,0,-1,1
+609,volley,3,0,0,54,2
+315,wands,0,0,0,-1,2
+229,warcry,0,0,0,-1,2
+230,warhorse,0,0,0,-1,2
+253,warmth,2,0,0,-1,1
+529,water focus,3,0,0,3,1
+344,wayfind,0,0,0,-1,2
+81,weaken,1,0,0,-1,1
+237,web,1,0,0,-1,1
+208,whip,0,0,0,-1,2
+383,whirlwind,1,0,0,-1,1
+366,white flame,1,0,0,-1,1
+251,willpower,2,0,0,-1,1
+381,wind blast,1,0,0,-1,1
+403,winds of reckoning,1,0,0,-1,1
+187,wither,1,0,0,-1,1
+154,wolf spirits,3,0,0,-1,1
+82,word of recall,3,0,0,-1,1
+180,wraith form,3,0,0,-1,1
+166,wrath of god,0,0,0,-1,1
+299,wrench,0,0,0,-1,1
+498,xochimiqui,0,0,0,-1,2
+563,zombify,1,0,0,47,1
+{/spellheaders}
+{recoveries thief}
+0,Augmentation,0
+1,Suppression,0
+2,Projection,0
+3,Elemental,0
+4,Rage,0
+5,Trapping,0
+6,Slow,0
+7,Empathy,0
+8,Faith,0
+9,Gaia,0
+10,Assassinate,0
+11,Balor,0
+12,Backstab,0
+13,Summoning,0
+15,Huntmaster,0
+16,Totem Aid,0
+18,Shielding Timeout,0
+23,Beacons,0
+24,Discovery,0
+25,Time Control,0
+26,Vengeance,0
+27,Oracle Sight,0
+28,Stealth,0
+30,Safeguard,0
+31,Desecration,0
+32,Combat Tactics,0
+33,Shielding,0
+34,Haven,0
+35,Serenity,0
+36,Sacrifice,0
+37,Smiting,0
+38,Focus,0
+39,Petrify,0
+40,Hex,0
+41,Tempering,0
+42,Whipmaster,0
+43,Interrogation,0
+44,Illusion,0
+45,Archery,0
+46,Ironfist,0
+47,Necromancy,0
+48,Advanced Poisons,0
+49,Mind Control,0
+50,Quickstab,0
+51,Strangle,0
+52,Humility,0
+53,AWOL,0
+54,Volley,0
+55,Warding,0
+56,Demoralize,0
+58,Precision,0
+63,Mindflay,0
+64,Veil,0
+65,Create Totem,0
+66,Vigilance,0
+67,Prophecy,0
+69,Racial Skill,0
+{/recoveries}
+
+--- [CMD 15/31] help backstab ---
+help backstab
+----------------------------------------------------------------------------
+Help Keywords : Backstab .
+Help Category : Attack Skill.
+Related Helps : Awareness, Enhanced Backstab, Quickstab.
+Last Updated  : 2024-11-16 08:40:38.
+----------------------------------------------------------------------------
+Syntax: backstab (<victim>)
+        bs (<victim>)
+
+Damage: weapon damtype
+
+Backstab is the favored attack of thieves, murderers, and other rogues. The
+damage inflicted by a backstab is determined by the attacker's level, weapon
+skill, backstab skill, and the power of the opponent.
+
+The dagger is the preferred weapon type for backstabbing; other weapon
+types are generally not as effective.  Only thieves may learn to backstab,
+and primary-class thieves will find themselves doing more damage on a
+backstab.
+
+The Ninja subclass is so adept at stealth that it may backstab
+monsters even if already engaged in combat.  (You may use 'backstab' without
+an argument to backstab your current target.)  Venomists will often inflict
+an extra poison-based hit when they backstab.
+
+Bandits can backstab a second opponent in the room while they are already
+in combat and have a chance to instantly kill a mob with backstab.
+
+Attempting to backstab an opponent, whether successful or not, will raise
+its awareness and leave it too watchful to backstab again for a period
+of time.  The (Wounded) flag only indicates a target's overall health; it
+does not affect whether the target may be backstabbed again.
+
+
+Primary stat: Dex (attack & avoid), Str (attack), Con (avoid).
+Affected by : Luck (all).
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 16/31] help spiral ---
+help spiral
+----------------------------------------------------------------------------
+Help Keywords : Spiral.
+Help Category : Attack Skill.
+Related Helps : Circle.
+Last Updated  : 2017-08-26 16:50:27.
+----------------------------------------------------------------------------
+
+Syntax: spiral
+Damage: weapon damtype
+
+With the power of their primary arts mastered, noble thieves are required
+to undergo training in more conventional fighting methods.  The fastest
+thieves learn the ability to circle around their opponent at such speeds
+that the victim will not even be aware of the first attack until the second
+has already landed!
+
+For an exceptionally fleet-footed thief, it's common to land 3 or 4 attacks
+before the victim can react, and possibly even more.  However, as the
+thief's spinning slows, the last blows will cause less damage.
+
+Note that thieves have found it practically impossible to spiral using a
+whip.  This ability is based upon the damage of the weapon being used; if a
+target is immune to your weapon, trying to cut it multiple times with the
+same weapon won't work any better!  Venomists, however, have adapted this
+ability to apply poison to damage opponents that would otherwise be immune
+to the damage.
+
+Skill available only to the Primary Class Thief.
+
+Primary stat: Dexterity, Strength.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 17/31] help circle ---
+help circle
+----------------------------------------------------------------------------
+Help Keywords : Circle.
+Help Category : Attack Skill.
+Related Helps : Spiral.
+Last Updated  : 2017-08-18 21:20:34.
+----------------------------------------------------------------------------
+
+Syntax: circle
+Damage: pierce
+
+Whilst not a 'true' backstab, the circle discipline allows a thief to
+deftly step behind an opponent in combat and deliver a nasty blow to
+their vital organs. Whilst this sort of behaviour is generally frowned
+upon by more 'civilized' classes, that's never stopped the thieves from
+enjoying it...
+
+For those with high dexterity, there is a small chance of more than one
+blow being inflicted when you circle around your opponent.
+
+Primary stat: Dexterity.
+Affected by : Strength.
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 18/31] slist ranger ---
+slist ranger
+{spellheaders ranger}
+3,acid blast,1,0,0,-1,1
+317,absorb,2,0,0,-1,1
+404,abomination,1,0,0,-1,1
+258,accelerate,3,0,0,-1,1
+320,acid stream,1,0,0,-1,1
+83,acid wave,1,0,0,-1,1
+200,acidic touch,1,0,0,-1,1
+249,acidproof,2,0,0,-1,1
+97,adrenaline control,3,0,0,-1,1
+496,aggrandize,0,0,0,-1,2
+98,agitation,1,0,0,-1,1
+155,aid,2,0,0,-1,1
+338,aim,1,0,0,-1,2
+465,air dart,1,0,0,-1,1
+592,air skewer,1,0,0,-1,1
+547,ambush,0,0,0,5,2
+600,amnesia,5,0,0,49,1
+190,angel breath,1,0,0,-1,1
+373,angelfire,1,0,0,-1,1
+138,animal friendship,1,0,0,-1,1
+293,animate object,4,0,0,-1,1
+488,anoint,0,0,0,-1,2
+167,antimagic shell,3,0,0,-1,1
+608,apathy,0,0,0,-1,2
+406,apocalypse,1,0,0,-1,1
+583,archery,0,0,0,45,2
+4,armor,2,2085,0,-1,1
+285,assassinate,0,0,0,10,2
+272,assault,0,0,0,-1,2
+532,augmented healing,2,0,0,0,1
+99,aura sight,2,0,0,-1,1
+168,avoidance,3,0,0,-1,1
+426,awakening,3,0,0,-1,1
+501,awareness,3,0,0,-1,2
+100,awe,0,0,0,-1,1
+607,awol,3,0,0,53,2
+201,axe,0,0,92,-1,2
+5,bless,2,0,0,-1,1
+209,backstab,0,0,0,12,2
+231,balefire,1,0,0,-1,1
+101,ballistic attack,1,0,0,-1,1
+289,balor spittle,0,0,0,11,2
+169,banishment,1,0,0,-1,1
+170,banshee wail,1,0,0,-1,1
+139,barkskin,2,0,0,-1,1
+210,bash,0,0,0,-1,2
+256,bashdoor,0,0,0,-1,2
+616,battle training,0,0,0,-1,2
+463,battlefaith,0,0,0,-1,2
+534,beacon of homecoming,0,0,0,23,1
+536,beacon of light,0,0,0,23,1
+211,berserk,3,0,0,-1,2
+102,biofeedback,3,0,0,-1,1
+90,black lotus,2,0,0,-1,1
+280,black root,0,0,0,-1,2
+476,blackrose,0,0,0,-1,2
+328,blades of light,1,0,0,-1,1
+549,blast undead,1,0,0,-1,1
+473,blazing fury,1,0,0,-1,1
+188,bless weapon,4,0,0,-1,1
+6,blindness,1,0,0,-1,1
+368,blight,1,0,0,-1,1
+597,blindfighting,3,0,0,-1,2
+260,blink,0,0,0,-1,2
+257,blockexit,0,0,0,-1,2
+171,blur,2,0,0,-1,1
+451,bodycheck,1,0,0,-1,2
+582,bow,0,0,85,-1,2
+302,brew,0,0,0,-1,2
+7,burning hands,1,0,0,-1,1
+279,burnt marbu,0,0,0,-1,2
+239,butcher,0,0,0,-1,2
+603,bypass,0,0,0,-1,2
+8,call lightning,0,0,0,-1,1
+435,calculation,3,0,0,-1,1
+156,call upon faith,3,0,0,-1,1
+459,camouflage,0,0,0,-1,2
+246,camp,0,0,0,-1,2
+10,cancellation,2,0,0,-1,1
+266,cannibalize,3,0,0,-1,2
+11,cause critical,1,0,0,-1,1
+294,cause decay,1,0,0,-1,1
+12,cause light,1,0,0,-1,1
+13,cause serious,1,0,0,-1,1
+376,caustic rain,1,0,0,-1,1
+103,cell adjustment,3,0,0,-1,1
+556,cell potential,3,0,0,-1,2
+104,chameleon power,3,0,0,-1,2
+157,champions strength,2,0,0,-1,1
+14,change sex,2,0,0,-1,1
+437,channel energy,3,0,0,-1,1
+334,chaos portal,4,0,0,-1,1
+267,charge,0,0,0,-1,2
+182,chariot of sustarre,0,0,0,-1,1
+15,charm person,1,0,0,-1,1
+16,chill touch,1,0,0,-1,1
+505,choreography,0,0,0,-1,2
+291,circle,0,0,0,-1,2
+494,clandestine,0,0,0,-1,2
+158,cleansing,2,0,0,-1,1
+325,cleave,0,0,0,-1,2
+284,cobra bane,0,0,0,-1,2
+17,colour spray,1,0,0,-1,1
+520,combat empathy,3,0,0,7,1
+105,combat mind,2,0,0,-1,1
+183,command,0,0,0,-1,1
+474,comprehension,0,0,0,-1,2
+439,compression,3,0,0,-1,1
+413,conceal,4,0,0,-1,1
+396,condemn,1,0,0,-1,1
+172,cone of cold,1,0,0,-1,1
+149,conjure elemental,0,0,0,-1,1
+510,conspire,0,0,0,-1,2
+18,continual light,0,0,0,-1,1
+107,control flames,1,0,0,-1,1
+621,conviction,0,0,0,-1,2
+327,counter strike,0,0,0,-1,2
+20,create food,3,0,0,-1,1
+159,create holy symbol,0,0,0,-1,1
+417,create poultice,2,0,0,-1,1
+108,create sound,0,0,0,-1,1
+22,create water,0,0,0,-1,1
+507,creators wisdom,2,0,0,-1,1
+23,cure blindness,2,0,0,-1,1
+24,cure critical,2,0,0,-1,1
+25,cure disease,2,0,0,-1,1
+340,cure epidemic,0,0,0,-1,1
+26,cure light,2,0,0,-1,1
+27,cure poison,2,0,0,-1,1
+28,cure serious,2,0,0,-1,1
+467,cure weakness,2,0,0,-1,1
+29,curse,1,0,0,-1,1
+189,curse item,4,0,0,-1,1
+578,curse of sloth,1,0,0,1,1
+386,cyclone,1,0,0,-1,1
+466,daes,0,0,0,-1,2
+202,dagger,0,0,0,-1,2
+402,damnation,1,0,0,-1,1
+194,dampening field,1,0,0,-1,1
+140,darkness,2,0,0,-1,1
+290,death blow,0,0,0,-1,2
+109,death field,0,0,0,-1,1
+571,deceive,0,0,0,-1,2
+30,demonfire,1,0,0,-1,1
+617,demonform,0,0,0,-1,2
+613,demoralize,1,0,0,56,1
+567,desecration,3,0,0,31,1
+362,desolation,1,0,0,-1,1
+31,detect evil,3,0,0,-1,1
+32,detect good,3,0,0,-1,1
+33,detect hidden,3,0,0,-1,1
+34,detect invis,3,0,0,-1,1
+35,detect magic,3,0,0,-1,1
+36,detect poison,4,0,0,-1,1
+540,detect undead,3,0,0,-1,1
+110,detonate,1,0,0,-1,1
+212,dirt kicking,0,0,0,-1,2
+213,disarm,0,0,0,-1,2
+65,disease,1,0,0,-1,1
+111,disintegrate,1,0,0,-1,1
+37,dispel evil,1,0,0,-1,1
+184,dispel good,1,0,0,-1,1
+38,dispel magic,1,0,0,-1,1
+112,displacement,3,0,0,-1,1
+412,disrupt,0,0,0,-1,1
+238,dissolve,2,0,0,-1,1
+630,divination,0,0,0,-1,2
+160,divine faith,2,0,0,-1,1
+430,divine swiftness,2,0,0,-1,1
+332,divining,0,0,0,-1,2
+214,dodge,0,0,85,-1,2
+113,domination,1,0,0,-1,1
+295,doorway,0,0,0,-1,1
+224,dual wield,0,0,0,-1,2
+141,dust devil,0,0,0,-1,1
+39,earthquake,0,0,0,-1,1
+527,earth focus,3,0,0,3,1
+380,earth maw,1,0,0,-1,1
+387,earth shroud,1,0,0,-1,1
+591,earthen hammer,1,0,0,-1,1
+114,ectoplasmic form,3,0,0,-1,1
+115,ego whip,1,0,0,-1,1
+322,ego boost,2,0,0,-1,1
+526,elemental focus,3,0,0,3,1
+530,elemental ward,3,0,0,55,1
+40,enchant armor,4,0,0,-1,1
+41,enchant weapon,4,0,0,-1,1
+575,enchanters focus,3,0,0,0,1
+440,energy ball,3,0,0,-1,1
+116,energy containment,3,0,0,-1,1
+252,energy shield,2,0,0,-1,1
+375,engulf,1,0,0,-1,1
+287,enhanced backstab,0,0,0,-1,2
+215,enhanced damage,0,0,0,-1,2
+118,enhanced strength,3,0,0,-1,1
+424,enlightenment,2,0,0,-1,1
+523,enrage,3,0,0,4,2
+521,entrap,0,0,0,5,2
+216,envenom,0,0,0,-1,2
+500,equilibrium,0,0,0,-1,2
+392,eruption,1,0,0,-1,1
+509,espresso,0,0,0,-1,2
+492,exaltation,0,0,0,-1,2
+369,exorcise,1,0,0,-1,1
+419,exotic,0,0,85,-1,2
+374,extinguish,1,0,0,-1,1
+543,eye of discovery,2,0,0,24,1
+542,eye of passage,0,0,0,-1,1
+628,eye of vigilance,0,0,0,66,1
+557,eye of warning,2,0,0,27,1
+304,fast healing,0,0,0,-1,2
+471,fate,0,0,0,-1,2
+562,fence,0,0,0,-1,2
+243,fifth attack,0,0,0,-1,2
+95,finger of death,1,0,0,-1,1
+1,fire,0,0,0,-1,2
+379,fire blast,1,0,0,-1,1
+84,fire breath,0,0,0,-1,1
+528,fire focus,3,0,0,3,1
+453,fire rain,0,0,0,-1,1
+148,fire storm,1,0,0,-1,1
+45,fireball,1,0,0,-1,1
+46,fireproof,4,0,0,-1,1
+203,flail,0,0,0,-1,2
+173,flame arrow,1,0,0,-1,1
+142,flame blade,0,0,0,-1,1
+47,flamestrike,1,0,0,-1,1
+346,flaming sphere,1,0,0,-1,1
+570,flank,0,0,0,32,2
+586,flay,0,0,0,42,2
+119,flesh armor,3,0,0,-1,1
+48,fly,2,0,0,-1,1
+576,focused vision,3,0,0,38,1
+225,forage,0,0,0,-1,2
+348,force bolt,1,0,0,-1,1
+627,foresight,0,0,0,-1,2
+390,forestfire,1,0,0,-1,1
+262,forging,0,0,0,-1,2
+276,fortitude,0,0,0,-1,2
+275,fourth attack,0,0,0,-1,2
+49,frenzy,2,0,0,-1,1
+518,gaias revenge,3,0,0,-1,1
+552,gaias focus,3,0,0,-1,1
+626,gaias fury,1,0,0,-1,1
+624,gaias totem,3,0,0,65,1
+50,gate,0,0,0,-1,1
+51,giant strength,2,0,0,-1,1
+394,glare,1,0,0,-1,1
+174,globe of invulnerability,3,0,0,-1,1
+485,gloom,0,0,0,-1,2
+425,godly embrace,3,0,0,-1,1
+143,goodberry,0,0,0,-1,1
+533,gos,4,0,0,-1,1
+450,gouge,1,0,0,-1,2
+271,grab,0,0,0,-1,2
+288,green death,0,0,0,-1,2
+335,grey aura,2,0,0,-1,1
+382,ground strike,1,0,0,-1,1
+305,haggle,0,0,0,-1,2
+162,hallowed light,0,0,0,-1,1
+589,hammer,0,0,0,-1,2
+590,hammerforge,0,0,0,-1,2
+449,hammering blow,1,0,0,-1,2
+614,hammerswing,0,0,0,-1,2
+163,hand of justice,0,0,0,-1,1
+217,hand to hand,0,0,0,-1,2
+422,harden body,2,0,0,-1,1
+52,harm,1,0,0,-1,1
+53,haste,2,0,0,-1,1
+568,haven,0,0,0,34,1
+448,headbutt,1,0,0,-1,2
+54,heal,2,0,0,-1,1
+502,healing touch,2,0,0,-1,1
+152,heat shield,2,0,0,-1,1
+161,heavenly balance,1,0,0,-1,1
+574,heavenly smiting,0,0,0,37,1
+120,heighten senses,3,0,0,-1,2
+330,herbal remedy,0,0,0,-1,2
+579,hex of entropy,1,0,0,40,1
+580,hex of misfortune,1,0,0,40,1
+306,hide,3,0,0,-1,2
+164,holy aura,3,0,0,-1,1
+454,holy arrow,1,0,0,-1,1
+393,holy fury,1,0,0,-1,1
+516,holy intervention,0,0,0,-1,2
+255,holy mirror,2,0,0,-1,1
+619,holy preference,3,0,0,-1,2
+364,holy rain,1,0,0,-1,1
+618,holy reprisal,0,0,0,-1,2
+261,holy rift,0,0,0,-1,2
+569,holy shield,0,0,0,33,1
+472,holy strike,1,0,0,-1,1
+165,holy word,1,0,0,-1,1
+535,homecoming,0,0,0,-1,1
+481,houyou,0,0,0,-1,2
+602,humility,3,0,0,52,1
+301,hunt,0,0,0,-1,2
+513,huntmaster,3,0,0,15,1
+281,hydra blood,0,0,0,-1,2
+385,hydroblast,1,0,0,-1,1
+389,ice bolt,1,0,0,-1,1
+85,ice cloud,0,0,0,-1,1
+593,ice daggers,1,0,0,-1,1
+150,ice storm,0,0,0,-1,1
+56,identify,4,0,0,-1,1
+336,illuminate,4,0,0,-1,1
+464,imbue,0,0,0,-1,2
+361,immolate,1,0,0,-1,1
+106,incomplete healing,2,0,0,-1,1
+91,indestructible aura,2,0,0,-1,1
+121,inertial barrier,0,0,0,-1,1
+397,infernal voice,1,0,0,-1,1
+122,inflict pain,1,0,0,-1,1
+524,insanity,3,0,0,-1,2
+489,insight,0,0,0,-1,2
+462,inspiration,0,0,0,-1,2
+123,intellect fortress,3,0,0,-1,1
+594,intent,0,0,0,-1,2
+587,interrogate,0,0,0,43,2
+483,intervention,0,0,0,-1,2
+274,intimidate,0,0,0,-1,2
+58,invis,2,0,0,-1,1
+596,ironfist,3,0,0,46,2
+218,kick,1,0,100,69,2
+595,knife fighting,0,0,0,-1,2
+411,knock,0,0,0,-1,1
+59,know alignment,0,0,0,-1,1
+457,kobold spray,0,0,0,-1,2
+278,kobold stench,0,0,0,-1,2
+585,lash,1,0,0,-1,2
+228,lay hands,0,0,0,-1,2
+124,lend health,2,0,0,-1,1
+125,levitation,2,0,0,-1,1
+331,light arrow,1,0,0,-1,1
+60,lightning bolt,1,0,0,-1,1
+232,lightning strike,1,0,0,-1,1
+259,lightspeed,2,0,0,-1,1
+185,line of protection,3,0,0,-1,1
+610,link,0,0,0,-1,2
+61,locate object,0,0,0,-1,1
+151,locate animal,0,0,0,-1,1
+240,locate corpse,0,0,0,-1,1
+307,lore,0,0,0,-1,2
+204,mace,0,0,0,-1,2
+62,magic missile,1,0,0,-1,1
+423,magic circle,2,0,0,-1,1
+428,magical rush,3,0,0,-1,1
+175,major creation,0,0,0,-1,1
+192,major swarm,1,0,0,-1,1
+475,mandrake,0,0,0,-1,2
+458,marbu jet,0,0,0,-1,2
+308,meditation,0,0,0,-1,2
+233,megablast,1,0,0,-1,1
+611,mental balance,3,0,0,-1,1
+126,mental barrier,3,0,0,-1,1
+351,miasma,1,0,0,-1,1
+353,mind freeze,1,0,0,-1,1
+197,mind over body,3,0,0,-1,1
+127,mind thrust,1,0,0,-1,1
+622,mindflay,0,0,0,63,2
+176,minor creation,0,0,0,-1,1
+191,minor swarm,1,0,0,-1,1
+408,miracle,2,0,0,-1,1
+515,misdirection,0,0,0,-1,2
+324,mist form,0,0,0,-1,2
+456,mobshield,2,0,0,-1,1
+144,moonbeam,1,0,0,-1,1
+421,mystic might,3,0,0,-1,1
+545,merge chaos,0,0,0,-1,1
+606,napalm,0,0,0,-1,2
+445,natures touch,2,0,0,-1,1
+537,navigate,0,0,0,23,2
+539,necrocide,1,0,0,-1,1
+195,negation,2,0,0,-1,1
+355,nerve shock,1,0,0,-1,1
+354,neural burn,1,0,0,-1,1
+360,neural overload,1,0,0,-1,1
+96,nexus,0,0,0,-1,1
+57,night vision,2,0,0,-1,1
+359,nightmare touch,1,0,0,-1,1
+554,nimble cunning,3,0,0,-1,2
+495,nirvana,0,0,0,-1,2
+349,nova,1,0,0,-1,1
+598,necrotic touch,0,0,0,48,2
+479,oath,0,0,0,-1,2
+296,object read,4,0,0,-1,1
+64,pass door,3,0,0,-1,1
+9,pacify,0,0,0,-1,1
+323,panic,0,0,0,-1,1
+219,parry,0,0,0,-1,2
+443,party harmony,2,0,0,-1,1
+446,party heal,0,0,0,-1,1
+414,party sanctuary,0,0,0,-1,1
+444,party shield,2,0,0,-1,1
+226,pass without trace,3,0,0,-1,2
+538,pathfinding,0,0,0,-1,2
+309,peek,0,0,0,-1,2
+427,perception,3,0,0,-1,1
+577,petrify,1,0,0,39,1
+310,pick lock,0,0,0,-1,2
+555,pilferage,0,0,0,-1,2
+399,pillar of fire,1,0,0,-1,1
+66,poison,1,0,0,-1,1
+205,polearm,0,0,0,-1,2
+92,portal,0,0,0,-1,1
+292,poultice,0,0,0,-1,2
+277,power grip,0,0,0,-1,2
+434,power of faith,3,0,0,-1,1
+525,power projection,3,0,0,2,1
+564,pray for absolution,3,0,0,-1,1
+565,pray for damnation,3,0,0,-1,1
+429,prayer of fortune,2,0,0,-1,1
+615,precision,3,0,0,58,2
+631,premonition,0,0,0,-1,2
+491,preserve,0,0,0,-1,2
+490,pride,0,0,0,-1,2
+177,prismatic spray,1,0,0,-1,1
+67,protection evil,3,0,0,-1,1
+68,protection good,3,0,0,-1,1
+297,probability travel,3,0,0,-1,1
+128,project force,1,0,0,-1,1
+477,prophecy,3,0,0,67,1
+420,protection neutral,0,0,0,-1,2
+129,psionic blast,1,0,0,-1,1
+130,psychic crush,1,0,0,-1,1
+131,psychic drain,1,0,0,-1,1
+132,psychic healing,3,0,0,-1,1
+356,psychosis,1,0,0,-1,1
+433,pure faith,3,0,0,-1,1
+405,purgatory,1,0,0,-1,1
+370,purge,0,0,0,-1,1
+337,purify,4,0,0,-1,1
+270,push,0,0,0,-1,2
+234,pyromania,1,0,0,-1,1
+499,qi,0,0,0,-1,2
+601,quickstab,3,0,0,50,2
+486,rage,0,0,0,-1,2
+145,rainbow,1,0,0,-1,1
+432,rally,2,0,0,-1,1
+286,raven scourge,0,0,0,-1,2
+137,raw flesh,1,0,0,-1,1
+522,reborn,0,0,0,-1,2
+316,recall,0,0,78,-1,2
+193,recharge,4,0,0,-1,1
+407,recon,0,0,0,-1,2
+497,redemption,0,0,0,-1,2
+69,refresh,2,0,0,-1,1
+146,regeneration,2,0,0,-1,1
+553,rehallow,4,0,0,-1,1
+263,reinforce,0,0,0,-1,2
+416,rejuvenate,2,0,0,-1,1
+70,remove curse,2,0,0,-1,1
+503,renew,2,0,0,-1,1
+400,repentance,1,0,0,-1,1
+220,rescue,0,0,0,-1,2
+0,reserved,0,0,0,-1,2
+546,reskin,0,0,0,-1,2
+415,resonate,4,0,0,-1,1
+504,restore life,2,0,0,-1,1
+181,resurrection,0,0,0,-1,1
+241,retreat,0,0,0,-1,2
+247,reverse align,1,0,0,-1,1
+44,reveal,0,0,0,-1,1
+431,revelation,2,0,0,-1,1
+551,righteous anger,3,0,0,26,1
+43,rune of ix,1,0,0,-1,1
+573,sacrifice life,0,0,0,36,1
+566,safeguard,0,0,0,30,2
+71,sanctuary,2,0,0,-1,1
+273,sap,0,0,0,-1,2
+300,scalp,0,0,0,-1,2
+350,scorch,1,0,0,-1,1
+283,scorpion strike,0,0,0,-1,2
+398,scourge,1,0,0,-1,1
+343,scout,0,0,0,-1,2
+303,scribe,0,0,0,-1,2
+313,scrolls,0,0,0,-1,2
+236,scry,0,0,0,-1,1
+222,second attack,0,0,0,-1,2
+244,second attack dual,0,0,0,-1,2
+442,self harmony,3,0,0,-1,1
+612,sense age,3,0,0,38,1
+235,sense anger,3,0,0,-1,1
+548,sense danger,3,0,0,-1,1
+455,sense life,3,0,0,-1,1
+572,serenity,3,0,0,35,1
+72,shield,2,615,0,-1,1
+133,shadow form,3,0,0,-1,2
+352,shard of ice,1,0,0,-1,1
+438,share intellect,2,0,0,-1,1
+134,share strength,2,0,0,-1,1
+436,share wisdom,2,0,0,-1,1
+264,sharpen,0,0,0,-1,2
+206,shield block,0,0,0,-1,2
+508,shiftys sleight of hand,2,0,0,-1,1
+87,shock aura,1,0,0,-1,1
+73,shocking grasp,1,0,0,-1,1
+250,shockproof,2,0,0,-1,1
+599,shoplifting,0,0,0,-1,2
+604,shroud,0,0,0,-1,2
+517,sixth attack,0,0,0,-1,2
+227,skin,0,0,0,-1,2
+74,sleep,1,0,0,-1,1
+282,slit,0,0,0,-1,2
+75,slow,1,0,0,6,1
+469,sluagh,0,0,0,-1,2
+311,sneak,3,0,0,-1,2
+298,soften,1,0,0,-1,1
+339,solidify,4,0,0,-1,1
+384,solar flare,1,0,0,-1,1
+395,soul rip,1,0,0,-1,1
+363,soulburn,1,0,0,-1,1
+358,spasm,1,0,0,-1,1
+207,spear,0,0,0,-1,2
+541,spear of odin,1,0,0,-1,1
+318,spiral,0,0,0,-1,2
+484,spirit shield,3,0,0,-1,1
+365,spirit bolt,1,0,0,-1,1
+418,spirit form,0,0,0,-1,2
+401,spirit strike,1,0,0,-1,1
+94,spiritual armor,2,0,0,-1,1
+377,spiritual disruption,1,0,0,-1,1
+186,spook,1,0,0,-1,1
+265,spunch,0,0,0,-1,2
+341,spy,0,0,0,-1,2
+558,stalk,3,0,0,28,2
+372,starburst,1,0,0,-1,1
+314,staves,0,0,0,-1,2
+312,steal,0,0,0,-1,2
+559,stealth,3,0,0,28,2
+452,stomp,1,0,0,-1,2
+76,stone skin,3,0,0,-1,1
+329,strangle,0,0,0,51,2
+550,strike undead,1,0,0,-1,1
+268,stun,0,0,0,-1,2
+470,stupor,0,0,0,-1,2
+487,sumadji,0,0,0,-1,2
+77,summon,0,0,0,-1,1
+584,summon death,0,0,0,13,1
+514,summon life,0,0,0,13,1
+147,sunray,1,0,0,-1,1
+531,suppressed healing,1,0,0,1,1
+342,survey,0,0,0,-1,2
+321,sustenance,2,0,0,-1,1
+326,sweep,0,0,0,-1,2
+2,sword,0,0,50,-1,2
+93,sword of righteousness,0,0,0,-1,1
+347,talon,1,0,0,-1,1
+319,tame,0,0,0,-1,2
+493,taunt,0,0,0,-1,2
+196,telekinesis,1,0,0,-1,1
+78,teleport,3,0,0,-1,1
+79,teleport behind,1,0,0,-1,1
+581,tempering,0,0,0,41,2
+391,tempest,1,0,0,-1,1
+460,terminate,1,0,0,-1,1
+461,terminate2,1,0,0,-1,2
+519,test of faith,3,0,0,-1,1
+223,third attack,0,0,0,-1,2
+245,third attack dual,0,0,0,-1,2
+135,thought shield,3,0,0,-1,1
+198,time shift,0,0,0,-1,2
+544,timeshifting,3,0,0,-1,1
+367,torment,1,0,0,-1,1
+388,tornado,1,0,0,-1,1
+588,tortured vision,1,0,0,44,1
+512,totem force,3,0,0,-1,1
+511,totem guidance,3,0,0,-1,1
+86,toxic cloud,0,0,0,-1,1
+254,toxic resistance,2,0,0,-1,1
+468,transcend,0,0,0,-1,2
+409,translocate,3,0,0,-1,1
+153,transport via plants,0,0,0,-1,1
+357,trauma,1,0,0,-1,1
+269,treat wounds,0,0,0,-1,2
+482,trickery,0,0,0,-1,2
+221,trip,0,0,0,-1,2
+345,trophy,0,0,0,-1,2
+178,true seeing,3,0,0,-1,1
+136,ultrablast,0,0,0,-1,1
+333,underwater breathing,2,0,0,-1,1
+620,unholy preference,3,0,0,-1,2
+605,unify,0,0,0,-1,2
+242,unlawful entry,0,0,0,-1,1
+447,uppercut,1,0,0,-1,2
+248,vaccinate,2,0,0,-1,1
+506,valgards might,2,0,0,-1,1
+179,vampiric touch,1,0,0,-1,1
+623,veil,3,0,0,64,2
+478,velvet,0,0,0,-1,2
+480,vendetta,0,0,0,-1,2
+371,vengeance,1,0,0,-1,1
+80,ventriloquate,0,0,0,-1,1
+410,vitality,0,0,0,-1,2
+378,voice of god,1,0,0,-1,1
+625,void sermon,1,0,0,-1,1
+609,volley,3,0,0,54,2
+315,wands,0,0,0,-1,2
+229,warcry,0,0,0,-1,2
+230,warhorse,0,0,0,-1,2
+253,warmth,2,0,0,-1,1
+529,water focus,3,0,0,3,1
+344,wayfind,0,0,0,-1,2
+81,weaken,1,0,0,-1,1
+237,web,1,0,0,-1,1
+208,whip,0,0,0,-1,2
+383,whirlwind,1,0,0,-1,1
+366,white flame,1,0,0,-1,1
+251,willpower,2,0,0,-1,1
+381,wind blast,1,0,0,-1,1
+403,winds of reckoning,1,0,0,-1,1
+187,wither,1,0,0,-1,1
+154,wolf spirits,3,0,0,-1,1
+82,word of recall,3,0,0,-1,1
+180,wraith form,3,0,0,-1,1
+166,wrath of god,0,0,0,-1,1
+299,wrench,0,0,0,-1,1
+498,xochimiqui,0,0,0,-1,2
+563,zombify,1,0,0,47,1
+{/spellheaders}
+{recoveries ranger}
+0,Augmentation,0
+1,Suppression,0
+2,Projection,0
+3,Elemental,0
+4,Rage,0
+5,Trapping,0
+6,Slow,0
+7,Empathy,0
+8,Faith,0
+9,Gaia,0
+10,Assassinate,0
+11,Balor,0
+12,Backstab,0
+13,Summoning,0
+15,Huntmaster,0
+16,Totem Aid,0
+18,Shielding Timeout,0
+23,Beacons,0
+24,Discovery,0
+25,Time Control,0
+26,Vengeance,0
+27,Oracle Sight,0
+28,Stealth,0
+30,Safeguard,0
+31,Desecration,0
+32,Combat Tactics,0
+33,Shielding,0
+34,Haven,0
+35,Serenity,0
+36,Sacrifice,0
+37,Smiting,0
+38,Focus,0
+39,Petrify,0
+40,Hex,0
+41,Tempering,0
+42,Whipmaster,0
+43,Interrogation,0
+44,Illusion,0
+45,Archery,0
+46,Ironfist,0
+47,Necromancy,0
+48,Advanced Poisons,0
+49,Mind Control,0
+50,Quickstab,0
+51,Strangle,0
+52,Humility,0
+53,AWOL,0
+54,Volley,0
+55,Warding,0
+56,Demoralize,0
+58,Precision,0
+63,Mindflay,0
+64,Veil,0
+65,Create Totem,0
+66,Vigilance,0
+67,Prophecy,0
+69,Racial Skill,0
+{/recoveries}
+
+--- [CMD 19/31] help gaias revenge ---
+help gaias revenge
+----------------------------------------------------------------------------
+Help Keywords : 'Gaias Revenge'.
+Help Category : Enhancement.
+Related Helps : Gaias Focus.
+Last Updated  : 2024-06-23 15:12:11.
+----------------------------------------------------------------------------
+
+Syntax: cast 'gaias revenge'
+Spell Number: 518
+
+This spell summons the power of the elements to aid primary-class rangers
+during combat.  While under the effect of this spell, a ranger will have
+the assistance of the Earth Mother herself in every battle fought.
+
+Once this spell is cast, the player will have at least one extra attack per
+round.  This attack cannot be dodged and deals damage of one of
+a few elemental damage types (earth, electric, energy or cold) each
+round.  This damage is random, but Shamans may choose to focus on a
+particular element-see 'help gaias focus'.
+
+This ability is automatic for the entire duration of the spell and works
+regardless of room flags.  The effects of this blessing will be most
+noticeable when all three moons are in the sky.
+
+Spell available only to the Primary Class Ranger.
+
+Primary Stat   : Constitution, Wisdom.
+Affected by    : Luck.
+Damage Category: Magic
+
+Instinct Bonus: Gaias Revenge instinct will increase the damage done
+                by each hit.
+
+----------------------------------------------------------------------------
+
+--- [CMD 20/31] help skin ---
+help skin
+----------------------------------------------------------------------------
+Help Keywords : Skin.
+Help Category : Equipment.
+Related Helps : Preserve, Reskin, Autosac.
+Last Updated  : 2024-11-23 09:32:53.
+----------------------------------------------------------------------------
+Syntax:  skin <boots | leggings | sleeves | cloak | gloves | helm>
+
+This skill allows a ranger to skin the corpse of their victim into armor,
+thus providing a trophy of the victim's corpse. A wise and lucky Ranger may
+even be able to add some magical attributes to a skinned item.  Corpses must
+be at least the ranger's level or higher to ensure they are of appropriate
+quality.
+
+Freshly-skinned items are fragile by nature; skins will quickly rot away if
+left to the elements or even carried in inventory without proper attention.
+To prevent this breakdown process, a ranger may preserve (see 'help preserve')
+a skin that is desirable.
+
+Primary stat: Constitution, Wisdom.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 21/31] help call lightning ---
+help call lightning
+----------------------------------------------------------------------------
+Help Keywords : 'Call Lightning'.
+Help Category : Attack Spell.
+Related Helps : Weather.
+Last Updated  : 2020-09-24 00:36:42.
+----------------------------------------------------------------------------
+Syntax: cast 'call lightning'
+Damage: electric
+Spell Number: 8
+
+This spell calls lightning bolts out of the sky to strike your foes.
+Call Lightning is a powerful area attack spell that does more damage
+when used outside.
+
+Spell available only to the Primary Class Ranger.
+
+Primary stat: Wisdom.
+Affected by : Constitution, Luck.
+
+
+----------------------------------------------------------------------------
+
+
+--- [CMD 22/31] slist paladin ---
+slist paladin
+{spellheaders paladin}
+3,acid blast,1,0,0,-1,1
+317,absorb,2,0,0,-1,1
+404,abomination,1,0,0,-1,1
+258,accelerate,3,0,0,-1,1
+320,acid stream,1,0,0,-1,1
+83,acid wave,1,0,0,-1,1
+200,acidic touch,1,0,0,-1,1
+249,acidproof,2,0,0,-1,1
+97,adrenaline control,3,0,0,-1,1
+496,aggrandize,0,0,0,-1,2
+98,agitation,1,0,0,-1,1
+155,aid,2,0,0,-1,1
+338,aim,1,0,0,-1,2
+465,air dart,1,0,0,-1,1
+592,air skewer,1,0,0,-1,1
+547,ambush,0,0,0,5,2
+600,amnesia,5,0,0,49,1
+190,angel breath,1,0,0,-1,1
+373,angelfire,1,0,0,-1,1
+138,animal friendship,1,0,0,-1,1
+293,animate object,4,0,0,-1,1
+488,anoint,0,0,0,-1,2
+167,antimagic shell,3,0,0,-1,1
+608,apathy,0,0,0,-1,2
+406,apocalypse,1,0,0,-1,1
+583,archery,0,0,0,45,2
+4,armor,2,2077,0,-1,1
+285,assassinate,0,0,0,10,2
+272,assault,0,0,0,-1,2
+532,augmented healing,2,0,0,0,1
+99,aura sight,2,0,0,-1,1
+168,avoidance,3,0,0,-1,1
+426,awakening,3,0,0,-1,1
+501,awareness,3,0,0,-1,2
+100,awe,0,0,0,-1,1
+607,awol,3,0,0,53,2
+201,axe,0,0,92,-1,2
+5,bless,2,0,0,-1,1
+209,backstab,0,0,0,12,2
+231,balefire,1,0,0,-1,1
+101,ballistic attack,1,0,0,-1,1
+289,balor spittle,0,0,0,11,2
+169,banishment,1,0,0,-1,1
+170,banshee wail,1,0,0,-1,1
+139,barkskin,2,0,0,-1,1
+210,bash,0,0,0,-1,2
+256,bashdoor,0,0,0,-1,2
+616,battle training,0,0,0,-1,2
+463,battlefaith,0,0,0,-1,2
+534,beacon of homecoming,0,0,0,23,1
+536,beacon of light,0,0,0,23,1
+211,berserk,3,0,0,-1,2
+102,biofeedback,3,0,0,-1,1
+90,black lotus,2,0,0,-1,1
+280,black root,0,0,0,-1,2
+476,blackrose,0,0,0,-1,2
+328,blades of light,1,0,0,-1,1
+549,blast undead,1,0,0,-1,1
+473,blazing fury,1,0,0,-1,1
+188,bless weapon,4,0,0,-1,1
+6,blindness,1,0,0,-1,1
+368,blight,1,0,0,-1,1
+597,blindfighting,3,0,0,-1,2
+260,blink,0,0,0,-1,2
+257,blockexit,0,0,0,-1,2
+171,blur,2,0,0,-1,1
+451,bodycheck,1,0,0,-1,2
+582,bow,0,0,85,-1,2
+302,brew,0,0,0,-1,2
+7,burning hands,1,0,0,-1,1
+279,burnt marbu,0,0,0,-1,2
+239,butcher,0,0,0,-1,2
+603,bypass,0,0,0,-1,2
+8,call lightning,0,0,0,-1,1
+435,calculation,3,0,0,-1,1
+156,call upon faith,3,0,0,-1,1
+459,camouflage,0,0,0,-1,2
+246,camp,0,0,0,-1,2
+10,cancellation,2,0,0,-1,1
+266,cannibalize,3,0,0,-1,2
+11,cause critical,1,0,0,-1,1
+294,cause decay,1,0,0,-1,1
+12,cause light,1,0,0,-1,1
+13,cause serious,1,0,0,-1,1
+376,caustic rain,1,0,0,-1,1
+103,cell adjustment,3,0,0,-1,1
+556,cell potential,3,0,0,-1,2
+104,chameleon power,3,0,0,-1,2
+157,champions strength,2,0,0,-1,1
+14,change sex,2,0,0,-1,1
+437,channel energy,3,0,0,-1,1
+334,chaos portal,4,0,0,-1,1
+267,charge,0,0,0,-1,2
+182,chariot of sustarre,0,0,0,-1,1
+15,charm person,1,0,0,-1,1
+16,chill touch,1,0,0,-1,1
+505,choreography,0,0,0,-1,2
+291,circle,0,0,0,-1,2
+494,clandestine,0,0,0,-1,2
+158,cleansing,2,0,0,-1,1
+325,cleave,0,0,0,-1,2
+284,cobra bane,0,0,0,-1,2
+17,colour spray,1,0,0,-1,1
+520,combat empathy,3,0,0,7,1
+105,combat mind,2,0,0,-1,1
+183,command,0,0,0,-1,1
+474,comprehension,0,0,0,-1,2
+439,compression,3,0,0,-1,1
+413,conceal,4,0,0,-1,1
+396,condemn,1,0,0,-1,1
+172,cone of cold,1,0,0,-1,1
+149,conjure elemental,0,0,0,-1,1
+510,conspire,0,0,0,-1,2
+18,continual light,0,0,0,-1,1
+107,control flames,1,0,0,-1,1
+621,conviction,0,0,0,-1,2
+327,counter strike,0,0,0,-1,2
+20,create food,3,0,0,-1,1
+159,create holy symbol,0,0,0,-1,1
+417,create poultice,2,0,0,-1,1
+108,create sound,0,0,0,-1,1
+22,create water,0,0,0,-1,1
+507,creators wisdom,2,0,0,-1,1
+23,cure blindness,2,0,0,-1,1
+24,cure critical,2,0,0,-1,1
+25,cure disease,2,0,0,-1,1
+340,cure epidemic,0,0,0,-1,1
+26,cure light,2,0,0,-1,1
+27,cure poison,2,0,0,-1,1
+28,cure serious,2,0,0,-1,1
+467,cure weakness,2,0,0,-1,1
+29,curse,1,0,0,-1,1
+189,curse item,4,0,0,-1,1
+578,curse of sloth,1,0,0,1,1
+386,cyclone,1,0,0,-1,1
+466,daes,0,0,0,-1,2
+202,dagger,0,0,0,-1,2
+402,damnation,1,0,0,-1,1
+194,dampening field,1,0,0,-1,1
+140,darkness,2,0,0,-1,1
+290,death blow,0,0,0,-1,2
+109,death field,0,0,0,-1,1
+571,deceive,0,0,0,-1,2
+30,demonfire,1,0,0,-1,1
+617,demonform,0,0,0,-1,2
+613,demoralize,1,0,0,56,1
+567,desecration,3,0,0,31,1
+362,desolation,1,0,0,-1,1
+31,detect evil,3,0,0,-1,1
+32,detect good,3,0,0,-1,1
+33,detect hidden,3,0,0,-1,1
+34,detect invis,3,0,0,-1,1
+35,detect magic,3,0,0,-1,1
+36,detect poison,4,0,0,-1,1
+540,detect undead,3,0,0,-1,1
+110,detonate,1,0,0,-1,1
+212,dirt kicking,0,0,0,-1,2
+213,disarm,0,0,0,-1,2
+65,disease,1,0,0,-1,1
+111,disintegrate,1,0,0,-1,1
+37,dispel evil,1,0,0,-1,1
+184,dispel good,1,0,0,-1,1
+38,dispel magic,1,0,0,-1,1
+112,displacement,3,0,0,-1,1
+412,disrupt,0,0,0,-1,1
+238,dissolve,2,0,0,-1,1
+630,divination,0,0,0,-1,2
+160,divine faith,2,0,0,-1,1
+430,divine swiftness,2,0,0,-1,1
+332,divining,0,0,0,-1,2
+214,dodge,0,0,85,-1,2
+113,domination,1,0,0,-1,1
+295,doorway,0,0,0,-1,1
+224,dual wield,0,0,0,-1,2
+141,dust devil,0,0,0,-1,1
+39,earthquake,0,0,0,-1,1
+527,earth focus,3,0,0,3,1
+380,earth maw,1,0,0,-1,1
+387,earth shroud,1,0,0,-1,1
+591,earthen hammer,1,0,0,-1,1
+114,ectoplasmic form,3,0,0,-1,1
+115,ego whip,1,0,0,-1,1
+322,ego boost,2,0,0,-1,1
+526,elemental focus,3,0,0,3,1
+530,elemental ward,3,0,0,55,1
+40,enchant armor,4,0,0,-1,1
+41,enchant weapon,4,0,0,-1,1
+575,enchanters focus,3,0,0,0,1
+440,energy ball,3,0,0,-1,1
+116,energy containment,3,0,0,-1,1
+252,energy shield,2,0,0,-1,1
+375,engulf,1,0,0,-1,1
+287,enhanced backstab,0,0,0,-1,2
+215,enhanced damage,0,0,0,-1,2
+118,enhanced strength,3,0,0,-1,1
+424,enlightenment,2,0,0,-1,1
+523,enrage,3,0,0,4,2
+521,entrap,0,0,0,5,2
+216,envenom,0,0,0,-1,2
+500,equilibrium,0,0,0,-1,2
+392,eruption,1,0,0,-1,1
+509,espresso,0,0,0,-1,2
+492,exaltation,0,0,0,-1,2
+369,exorcise,1,0,0,-1,1
+419,exotic,0,0,85,-1,2
+374,extinguish,1,0,0,-1,1
+543,eye of discovery,2,0,0,24,1
+542,eye of passage,0,0,0,-1,1
+628,eye of vigilance,0,0,0,66,1
+557,eye of warning,2,0,0,27,1
+304,fast healing,0,0,0,-1,2
+471,fate,0,0,0,-1,2
+562,fence,0,0,0,-1,2
+243,fifth attack,0,0,0,-1,2
+95,finger of death,1,0,0,-1,1
+1,fire,0,0,0,-1,2
+379,fire blast,1,0,0,-1,1
+84,fire breath,0,0,0,-1,1
+528,fire focus,3,0,0,3,1
+453,fire rain,0,0,0,-1,1
+148,fire storm,1,0,0,-1,1
+45,fireball,1,0,0,-1,1
+46,fireproof,4,0,0,-1,1
+203,flail,0,0,0,-1,2
+173,flame arrow,1,0,0,-1,1
+142,flame blade,0,0,0,-1,1
+47,flamestrike,1,0,0,-1,1
+346,flaming sphere,1,0,0,-1,1
+570,flank,0,0,0,32,2
+586,flay,0,0,0,42,2
+119,flesh armor,3,0,0,-1,1
+48,fly,2,0,0,-1,1
+576,focused vision,3,0,0,38,1
+225,forage,0,0,0,-1,2
+348,force bolt,1,0,0,-1,1
+627,foresight,0,0,0,-1,2
+390,forestfire,1,0,0,-1,1
+262,forging,0,0,0,-1,2
+276,fortitude,0,0,0,-1,2
+275,fourth attack,0,0,0,-1,2
+49,frenzy,2,0,0,-1,1
+518,gaias revenge,3,0,0,-1,1
+552,gaias focus,3,0,0,-1,1
+626,gaias fury,1,0,0,-1,1
+624,gaias totem,3,0,0,65,1
+50,gate,0,0,0,-1,1
+51,giant strength,2,0,0,-1,1
+394,glare,1,0,0,-1,1
+174,globe of invulnerability,3,0,0,-1,1
+485,gloom,0,0,0,-1,2
+425,godly embrace,3,0,0,-1,1
+143,goodberry,0,0,0,-1,1
+533,gos,4,0,0,-1,1
+450,gouge,1,0,0,-1,2
+271,grab,0,0,0,-1,2
+288,green death,0,0,0,-1,2
+335,grey aura,2,0,0,-1,1
+382,ground strike,1,0,0,-1,1
+305,haggle,0,0,0,-1,2
+162,hallowed light,0,0,0,-1,1
+589,hammer,0,0,0,-1,2
+590,hammerforge,0,0,0,-1,2
+449,hammering blow,1,0,0,-1,2
+614,hammerswing,0,0,0,-1,2
+163,hand of justice,0,0,0,-1,1
+217,hand to hand,0,0,0,-1,2
+422,harden body,2,0,0,-1,1
+52,harm,1,0,0,-1,1
+53,haste,2,0,0,-1,1
+568,haven,0,0,0,34,1
+448,headbutt,1,0,0,-1,2
+54,heal,2,0,0,-1,1
+502,healing touch,2,0,0,-1,1
+152,heat shield,2,0,0,-1,1
+161,heavenly balance,1,0,0,-1,1
+574,heavenly smiting,0,0,0,37,1
+120,heighten senses,3,0,0,-1,2
+330,herbal remedy,0,0,0,-1,2
+579,hex of entropy,1,0,0,40,1
+580,hex of misfortune,1,0,0,40,1
+306,hide,3,0,0,-1,2
+164,holy aura,3,0,0,-1,1
+454,holy arrow,1,0,0,-1,1
+393,holy fury,1,0,0,-1,1
+516,holy intervention,0,0,0,-1,2
+255,holy mirror,2,0,0,-1,1
+619,holy preference,3,0,0,-1,2
+364,holy rain,1,0,0,-1,1
+618,holy reprisal,0,0,0,-1,2
+261,holy rift,0,0,0,-1,2
+569,holy shield,0,0,0,33,1
+472,holy strike,1,0,0,-1,1
+165,holy word,1,0,0,-1,1
+535,homecoming,0,0,0,-1,1
+481,houyou,0,0,0,-1,2
+602,humility,3,0,0,52,1
+301,hunt,0,0,0,-1,2
+513,huntmaster,3,0,0,15,1
+281,hydra blood,0,0,0,-1,2
+385,hydroblast,1,0,0,-1,1
+389,ice bolt,1,0,0,-1,1
+85,ice cloud,0,0,0,-1,1
+593,ice daggers,1,0,0,-1,1
+150,ice storm,0,0,0,-1,1
+56,identify,4,0,0,-1,1
+336,illuminate,4,0,0,-1,1
+464,imbue,0,0,0,-1,2
+361,immolate,1,0,0,-1,1
+106,incomplete healing,2,0,0,-1,1
+91,indestructible aura,2,0,0,-1,1
+121,inertial barrier,0,0,0,-1,1
+397,infernal voice,1,0,0,-1,1
+122,inflict pain,1,0,0,-1,1
+524,insanity,3,0,0,-1,2
+489,insight,0,0,0,-1,2
+462,inspiration,0,0,0,-1,2
+123,intellect fortress,3,0,0,-1,1
+594,intent,0,0,0,-1,2
+587,interrogate,0,0,0,43,2
+483,intervention,0,0,0,-1,2
+274,intimidate,0,0,0,-1,2
+58,invis,2,0,0,-1,1
+596,ironfist,3,0,0,46,2
+218,kick,1,0,100,69,2
+595,knife fighting,0,0,0,-1,2
+411,knock,0,0,0,-1,1
+59,know alignment,0,0,0,-1,1
+457,kobold spray,0,0,0,-1,2
+278,kobold stench,0,0,0,-1,2
+585,lash,1,0,0,-1,2
+228,lay hands,0,0,0,-1,2
+124,lend health,2,0,0,-1,1
+125,levitation,2,0,0,-1,1
+331,light arrow,1,0,0,-1,1
+60,lightning bolt,1,0,0,-1,1
+232,lightning strike,1,0,0,-1,1
+259,lightspeed,2,0,0,-1,1
+185,line of protection,3,0,0,-1,1
+610,link,0,0,0,-1,2
+61,locate object,0,0,0,-1,1
+151,locate animal,0,0,0,-1,1
+240,locate corpse,0,0,0,-1,1
+307,lore,0,0,0,-1,2
+204,mace,0,0,0,-1,2
+62,magic missile,1,0,0,-1,1
+423,magic circle,2,0,0,-1,1
+428,magical rush,3,0,0,-1,1
+175,major creation,0,0,0,-1,1
+192,major swarm,1,0,0,-1,1
+475,mandrake,0,0,0,-1,2
+458,marbu jet,0,0,0,-1,2
+308,meditation,0,0,0,-1,2
+233,megablast,1,0,0,-1,1
+611,mental balance,3,0,0,-1,1
+126,mental barrier,3,0,0,-1,1
+351,miasma,1,0,0,-1,1
+353,mind freeze,1,0,0,-1,1
+197,mind over body,3,0,0,-1,1
+127,mind thrust,1,0,0,-1,1
+622,mindflay,0,0,0,63,2
+176,minor creation,0,0,0,-1,1
+191,minor swarm,1,0,0,-1,1
+408,miracle,2,0,0,-1,1
+515,misdirection,0,0,0,-1,2
+324,mist form,0,0,0,-1,2
+456,mobshield,2,0,0,-1,1
+144,moonbeam,1,0,0,-1,1
+421,mystic might,3,0,0,-1,1
+545,merge chaos,0,0,0,-1,1
+606,napalm,0,0,0,-1,2
+445,natures touch,2,0,0,-1,1
+537,navigate,0,0,0,23,2
+539,necrocide,1,0,0,-1,1
+195,negation,2,0,0,-1,1
+355,nerve shock,1,0,0,-1,1
+354,neural burn,1,0,0,-1,1
+360,neural overload,1,0,0,-1,1
+96,nexus,0,0,0,-1,1
+57,night vision,2,0,0,-1,1
+359,nightmare touch,1,0,0,-1,1
+554,nimble cunning,3,0,0,-1,2
+495,nirvana,0,0,0,-1,2
+349,nova,1,0,0,-1,1
+598,necrotic touch,0,0,0,48,2
+479,oath,0,0,0,-1,2
+296,object read,4,0,0,-1,1
+64,pass door,3,0,0,-1,1
+9,pacify,0,0,0,-1,1
+323,panic,0,0,0,-1,1
+219,parry,0,0,0,-1,2
+443,party harmony,2,0,0,-1,1
+446,party heal,0,0,0,-1,1
+414,party sanctuary,0,0,0,-1,1
+444,party shield,2,0,0,-1,1
+226,pass without trace,3,0,0,-1,2
+538,pathfinding,0,0,0,-1,2
+309,peek,0,0,0,-1,2
+427,perception,3,0,0,-1,1
+577,petrify,1,0,0,39,1
+310,pick lock,0,0,0,-1,2
+555,pilferage,0,0,0,-1,2
+399,pillar of fire,1,0,0,-1,1
+66,poison,1,0,0,-1,1
+205,polearm,0,0,0,-1,2
+92,portal,0,0,0,-1,1
+292,poultice,0,0,0,-1,2
+277,power grip,0,0,0,-1,2
+434,power of faith,3,0,0,-1,1
+525,power projection,3,0,0,2,1
+564,pray for absolution,3,0,0,-1,1
+565,pray for damnation,3,0,0,-1,1
+429,prayer of fortune,2,0,0,-1,1
+615,precision,3,0,0,58,2
+631,premonition,0,0,0,-1,2
+491,preserve,0,0,0,-1,2
+490,pride,0,0,0,-1,2
+177,prismatic spray,1,0,0,-1,1
+67,protection evil,3,0,0,-1,1
+68,protection good,3,0,0,-1,1
+297,probability travel,3,0,0,-1,1
+128,project force,1,0,0,-1,1
+477,prophecy,3,0,0,67,1
+420,protection neutral,0,0,0,-1,2
+129,psionic blast,1,0,0,-1,1
+130,psychic crush,1,0,0,-1,1
+131,psychic drain,1,0,0,-1,1
+132,psychic healing,3,0,0,-1,1
+356,psychosis,1,0,0,-1,1
+433,pure faith,3,0,0,-1,1
+405,purgatory,1,0,0,-1,1
+370,purge,0,0,0,-1,1
+337,purify,4,0,0,-1,1
+270,push,0,0,0,-1,2
+234,pyromania,1,0,0,-1,1
+499,qi,0,0,0,-1,2
+601,quickstab,3,0,0,50,2
+486,rage,0,0,0,-1,2
+145,rainbow,1,0,0,-1,1
+432,rally,2,0,0,-1,1
+286,raven scourge,0,0,0,-1,2
+137,raw flesh,1,0,0,-1,1
+522,reborn,0,0,0,-1,2
+316,recall,0,0,78,-1,2
+193,recharge,4,0,0,-1,1
+407,recon,0,0,0,-1,2
+497,redemption,0,0,0,-1,2
+69,refresh,2,0,0,-1,1
+146,regeneration,2,0,0,-1,1
+553,rehallow,4,0,0,-1,1
+263,reinforce,0,0,0,-1,2
+416,rejuvenate,2,0,0,-1,1
+70,remove curse,2,0,0,-1,1
+503,renew,2,0,0,-1,1
+400,repentance,1,0,0,-1,1
+220,rescue,0,0,0,-1,2
+0,reserved,0,0,0,-1,2
+546,reskin,0,0,0,-1,2
+415,resonate,4,0,0,-1,1
+504,restore life,2,0,0,-1,1
+181,resurrection,0,0,0,-1,1
+241,retreat,0,0,0,-1,2
+247,reverse align,1,0,0,-1,1
+44,reveal,0,0,0,-1,1
+431,revelation,2,0,0,-1,1
+551,righteous anger,3,0,0,26,1
+43,rune of ix,1,0,0,-1,1
+573,sacrifice life,0,0,0,36,1
+566,safeguard,0,0,0,30,2
+71,sanctuary,2,0,0,-1,1
+273,sap,0,0,0,-1,2
+300,scalp,0,0,0,-1,2
+350,scorch,1,0,0,-1,1
+283,scorpion strike,0,0,0,-1,2
+398,scourge,1,0,0,-1,1
+343,scout,0,0,0,-1,2
+303,scribe,0,0,0,-1,2
+313,scrolls,0,0,0,-1,2
+236,scry,0,0,0,-1,1
+222,second attack,0,0,0,-1,2
+244,second attack dual,0,0,0,-1,2
+442,self harmony,3,0,0,-1,1
+612,sense age,3,0,0,38,1
+235,sense anger,3,0,0,-1,1
+548,sense danger,3,0,0,-1,1
+455,sense life,3,0,0,-1,1
+572,serenity,3,0,0,35,1
+72,shield,2,607,0,-1,1
+133,shadow form,3,0,0,-1,2
+352,shard of ice,1,0,0,-1,1
+438,share intellect,2,0,0,-1,1
+134,share strength,2,0,0,-1,1
+436,share wisdom,2,0,0,-1,1
+264,sharpen,0,0,0,-1,2
+206,shield block,0,0,0,-1,2
+508,shiftys sleight of hand,2,0,0,-1,1
+87,shock aura,1,0,0,-1,1
+73,shocking grasp,1,0,0,-1,1
+250,shockproof,2,0,0,-1,1
+599,shoplifting,0,0,0,-1,2
+604,shroud,0,0,0,-1,2
+517,sixth attack,0,0,0,-1,2
+227,skin,0,0,0,-1,2
+74,sleep,1,0,0,-1,1
+282,slit,0,0,0,-1,2
+75,slow,1,0,0,6,1
+469,sluagh,0,0,0,-1,2
+311,sneak,3,0,0,-1,2
+298,soften,1,0,0,-1,1
+339,solidify,4,0,0,-1,1
+384,solar flare,1,0,0,-1,1
+395,soul rip,1,0,0,-1,1
+363,soulburn,1,0,0,-1,1
+358,spasm,1,0,0,-1,1
+207,spear,0,0,0,-1,2
+541,spear of odin,1,0,0,-1,1
+318,spiral,0,0,0,-1,2
+484,spirit shield,3,0,0,-1,1
+365,spirit bolt,1,0,0,-1,1
+418,spirit form,0,0,0,-1,2
+401,spirit strike,1,0,0,-1,1
+94,spiritual armor,2,0,0,-1,1
+377,spiritual disruption,1,0,0,-1,1
+186,spook,1,0,0,-1,1
+265,spunch,0,0,0,-1,2
+341,spy,0,0,0,-1,2
+558,stalk,3,0,0,28,2
+372,starburst,1,0,0,-1,1
+314,staves,0,0,0,-1,2
+312,steal,0,0,0,-1,2
+559,stealth,3,0,0,28,2
+452,stomp,1,0,0,-1,2
+76,stone skin,3,0,0,-1,1
+329,strangle,0,0,0,51,2
+550,strike undead,1,0,0,-1,1
+268,stun,0,0,0,-1,2
+470,stupor,0,0,0,-1,2
+487,sumadji,0,0,0,-1,2
+77,summon,0,0,0,-1,1
+584,summon death,0,0,0,13,1
+514,summon life,0,0,0,13,1
+147,sunray,1,0,0,-1,1
+531,suppressed healing,1,0,0,1,1
+342,survey,0,0,0,-1,2
+321,sustenance,2,0,0,-1,1
+326,sweep,0,0,0,-1,2
+2,sword,0,0,50,-1,2
+93,sword of righteousness,0,0,0,-1,1
+347,talon,1,0,0,-1,1
+319,tame,0,0,0,-1,2
+493,taunt,0,0,0,-1,2
+196,telekinesis,1,0,0,-1,1
+78,teleport,3,0,0,-1,1
+79,teleport behind,1,0,0,-1,1
+581,tempering,0,0,0,41,2
+391,tempest,1,0,0,-1,1
+460,terminate,1,0,0,-1,1
+461,terminate2,1,0,0,-1,2
+519,test of faith,3,0,0,-1,1
+223,third attack,0,0,0,-1,2
+245,third attack dual,0,0,0,-1,2
+135,thought shield,3,0,0,-1,1
+198,time shift,0,0,0,-1,2
+544,timeshifting,3,0,0,-1,1
+367,torment,1,0,0,-1,1
+388,tornado,1,0,0,-1,1
+588,tortured vision,1,0,0,44,1
+512,totem force,3,0,0,-1,1
+511,totem guidance,3,0,0,-1,1
+86,toxic cloud,0,0,0,-1,1
+254,toxic resistance,2,0,0,-1,1
+468,transcend,0,0,0,-1,2
+409,translocate,3,0,0,-1,1
+153,transport via plants,0,0,0,-1,1
+357,trauma,1,0,0,-1,1
+269,treat wounds,0,0,0,-1,2
+482,trickery,0,0,0,-1,2
+221,trip,0,0,0,-1,2
+345,trophy,0,0,0,-1,2
+178,true seeing,3,0,0,-1,1
+136,ultrablast,0,0,0,-1,1
+333,underwater breathing,2,0,0,-1,1
+620,unholy preference,3,0,0,-1,2
+605,unify,0,0,0,-1,2
+242,unlawful entry,0,0,0,-1,1
+447,uppercut,1,0,0,-1,2
+248,vaccinate,2,0,0,-1,1
+506,valgards might,2,0,0,-1,1
+179,vampiric touch,1,0,0,-1,1
+623,veil,3,0,0,64,2
+478,velvet,0,0,0,-1,2
+480,vendetta,0,0,0,-1,2
+371,vengeance,1,0,0,-1,1
+80,ventriloquate,0,0,0,-1,1
+410,vitality,0,0,0,-1,2
+378,voice of god,1,0,0,-1,1
+625,void sermon,1,0,0,-1,1
+609,volley,3,0,0,54,2
+315,wands,0,0,0,-1,2
+229,warcry,0,0,0,-1,2
+230,warhorse,0,0,0,-1,2
+253,warmth,2,0,0,-1,1
+529,water focus,3,0,0,3,1
+344,wayfind,0,0,0,-1,2
+81,weaken,1,0,0,-1,1
+237,web,1,0,0,-1,1
+208,whip,0,0,0,-1,2
+383,whirlwind,1,0,0,-1,1
+366,white flame,1,0,0,-1,1
+251,willpower,2,0,0,-1,1
+381,wind blast,1,0,0,-1,1
+403,winds of reckoning,1,0,0,-1,1
+187,wither,1,0,0,-1,1
+154,wolf spirits,3,0,0,-1,1
+82,word of recall,3,0,0,-1,1
+180,wraith form,3,0,0,-1,1
+166,wrath of god,0,0,0,-1,1
+299,wrench,0,0,0,-1,1
+498,xochimiqui,0,0,0,-1,2
+563,zombify,1,0,0,47,1
+{/spellheaders}
+{recoveries paladin}
+0,Augmentation,0
+1,Suppression,0
+2,Projection,0
+3,Elemental,0
+4,Rage,0
+5,Trapping,0
+6,Slow,0
+7,Empathy,0
+8,Faith,0
+9,Gaia,0
+10,Assassinate,0
+11,Balor,0
+12,Backstab,0
+13,Summoning,0
+15,Huntmaster,0
+16,Totem Aid,0
+18,Shielding Timeout,0
+23,Beacons,0
+24,Discovery,0
+25,Time Control,0
+26,Vengeance,0
+27,Oracle Sight,0
+28,Stealth,0
+30,Safeguard,0
+31,Desecration,0
+32,Combat Tactics,0
+33,Shielding,0
+34,Haven,0
+35,Serenity,0
+36,Sacrifice,0
+37,Smiting,0
+38,Focus,0
+39,Petrify,0
+40,Hex,0
+41,Tempering,0
+42,Whipmaster,0
+43,Interrogation,0
+44,Illusion,0
+45,Archery,0
+46,Ironfist,0
+47,Necromancy,0
+48,Advanced Poisons,0
+49,Mind Control,0
+50,Quickstab,0
+51,Strangle,0
+52,Humility,0
+53,AWOL,0
+54,Volley,0
+55,Warding,0
+56,Demoralize,0
+58,Precision,0
+63,Mindflay,0
+64,Veil,0
+65,Create Totem,0
+66,Vigilance,0
+67,Prophecy,0
+69,Racial Skill,0
+{/recoveries}
+
+--- [CMD 23/31] help terminate ---
+help terminate
+----------------------------------------------------------------------------
+Help Keywords : Terminate.
+Help Category : Attack spell.
+Related Helps : None.
+Last Updated  : 2017-08-26 20:09:42.
+----------------------------------------------------------------------------
+
+Syntax: cast terminate
+Damage: holy
+Spell Number: 460
+
+A paladin can attempt to call upon their deity for assistance with finishing
+off a gravely injured opponent.  This can be used at any time to damage an
+opponent, but is of most use in the last 15% to 1% of an enemy's health
+(depending on the paladin's intelligence vs that of the victim)- a successful
+cast will do as many hits as necessary to finish off the victim, regardless
+of how many actual hit points they have.  If the spell is not successful, it
+will do a moderate amount of damage, based on INT and LUCK.
+
+Spell available only to the Primary Class Paladin.
+
+Primary Stat: Intelligence
+Affected by : Luck
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 24/31] help apocalypse ---
+help apocalypse
+----------------------------------------------------------------------------
+Help Keywords : Apocalypse.
+Help Category : Attack Spell.
+Related Helps : Holy Fury, Repentance.
+Last Updated  : 2017-08-18 20:51:15.
+----------------------------------------------------------------------------
+
+Syntax: cast apocalypse <target>
+Damage: shadow
+Spell Number: 406
+
+Among the most powerful of all the spells a Paladin can call upon, this
+spell unleashes the sheer, unbridled, malevolent wrath of their deity upon
+the enemy in a blistering storm of divine retribution. Caught up in the
+blaze of this Light, the soul of the condemned must stand alone against the
+Apocalypse.  This spell targets a single victim.
+
+Spell available only to the Primary Class Paladin.
+
+Primary stat: Intelligence.
+Affected by : Luck.
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 25/31] slist psionicist ---
+slist psionicist
+{spellheaders psionicist}
+3,acid blast,1,0,0,-1,1
+317,absorb,2,0,0,-1,1
+404,abomination,1,0,0,-1,1
+258,accelerate,3,0,0,-1,1
+320,acid stream,1,0,0,-1,1
+83,acid wave,1,0,0,-1,1
+200,acidic touch,1,0,0,-1,1
+249,acidproof,2,0,0,-1,1
+97,adrenaline control,3,0,0,-1,1
+496,aggrandize,0,0,0,-1,2
+98,agitation,1,0,0,-1,1
+155,aid,2,0,0,-1,1
+338,aim,1,0,0,-1,2
+465,air dart,1,0,0,-1,1
+592,air skewer,1,0,0,-1,1
+547,ambush,0,0,0,5,2
+600,amnesia,5,0,0,49,1
+190,angel breath,1,0,0,-1,1
+373,angelfire,1,0,0,-1,1
+138,animal friendship,1,0,0,-1,1
+293,animate object,4,0,0,-1,1
+488,anoint,0,0,0,-1,2
+167,antimagic shell,3,0,0,-1,1
+608,apathy,0,0,0,-1,2
+406,apocalypse,1,0,0,-1,1
+583,archery,0,0,0,45,2
+4,armor,2,2071,0,-1,1
+285,assassinate,0,0,0,10,2
+272,assault,0,0,0,-1,2
+532,augmented healing,2,0,0,0,1
+99,aura sight,2,0,0,-1,1
+168,avoidance,3,0,0,-1,1
+426,awakening,3,0,0,-1,1
+501,awareness,3,0,0,-1,2
+100,awe,0,0,0,-1,1
+607,awol,3,0,0,53,2
+201,axe,0,0,92,-1,2
+5,bless,2,0,0,-1,1
+209,backstab,0,0,0,12,2
+231,balefire,1,0,0,-1,1
+101,ballistic attack,1,0,0,-1,1
+289,balor spittle,0,0,0,11,2
+169,banishment,1,0,0,-1,1
+170,banshee wail,1,0,0,-1,1
+139,barkskin,2,0,0,-1,1
+210,bash,0,0,0,-1,2
+256,bashdoor,0,0,0,-1,2
+616,battle training,0,0,0,-1,2
+463,battlefaith,0,0,0,-1,2
+534,beacon of homecoming,0,0,0,23,1
+536,beacon of light,0,0,0,23,1
+211,berserk,3,0,0,-1,2
+102,biofeedback,3,0,0,-1,1
+90,black lotus,2,0,0,-1,1
+280,black root,0,0,0,-1,2
+476,blackrose,0,0,0,-1,2
+328,blades of light,1,0,0,-1,1
+549,blast undead,1,0,0,-1,1
+473,blazing fury,1,0,0,-1,1
+188,bless weapon,4,0,0,-1,1
+6,blindness,1,0,0,-1,1
+368,blight,1,0,0,-1,1
+597,blindfighting,3,0,0,-1,2
+260,blink,0,0,0,-1,2
+257,blockexit,0,0,0,-1,2
+171,blur,2,0,0,-1,1
+451,bodycheck,1,0,0,-1,2
+582,bow,0,0,85,-1,2
+302,brew,0,0,0,-1,2
+7,burning hands,1,0,0,-1,1
+279,burnt marbu,0,0,0,-1,2
+239,butcher,0,0,0,-1,2
+603,bypass,0,0,0,-1,2
+8,call lightning,0,0,0,-1,1
+435,calculation,3,0,0,-1,1
+156,call upon faith,3,0,0,-1,1
+459,camouflage,0,0,0,-1,2
+246,camp,0,0,0,-1,2
+10,cancellation,2,0,0,-1,1
+266,cannibalize,3,0,0,-1,2
+11,cause critical,1,0,0,-1,1
+294,cause decay,1,0,0,-1,1
+12,cause light,1,0,0,-1,1
+13,cause serious,1,0,0,-1,1
+376,caustic rain,1,0,0,-1,1
+103,cell adjustment,3,0,0,-1,1
+556,cell potential,3,0,0,-1,2
+104,chameleon power,3,0,0,-1,2
+157,champions strength,2,0,0,-1,1
+14,change sex,2,0,0,-1,1
+437,channel energy,3,0,0,-1,1
+334,chaos portal,4,0,0,-1,1
+267,charge,0,0,0,-1,2
+182,chariot of sustarre,0,0,0,-1,1
+15,charm person,1,0,0,-1,1
+16,chill touch,1,0,0,-1,1
+505,choreography,0,0,0,-1,2
+291,circle,0,0,0,-1,2
+494,clandestine,0,0,0,-1,2
+158,cleansing,2,0,0,-1,1
+325,cleave,0,0,0,-1,2
+284,cobra bane,0,0,0,-1,2
+17,colour spray,1,0,0,-1,1
+520,combat empathy,3,0,0,7,1
+105,combat mind,2,0,0,-1,1
+183,command,0,0,0,-1,1
+474,comprehension,0,0,0,-1,2
+439,compression,3,0,0,-1,1
+413,conceal,4,0,0,-1,1
+396,condemn,1,0,0,-1,1
+172,cone of cold,1,0,0,-1,1
+149,conjure elemental,0,0,0,-1,1
+510,conspire,0,0,0,-1,2
+18,continual light,0,0,0,-1,1
+107,control flames,1,0,0,-1,1
+621,conviction,0,0,0,-1,2
+327,counter strike,0,0,0,-1,2
+20,create food,3,0,0,-1,1
+159,create holy symbol,0,0,0,-1,1
+417,create poultice,2,0,0,-1,1
+108,create sound,0,0,0,-1,1
+22,create water,0,0,0,-1,1
+507,creators wisdom,2,0,0,-1,1
+23,cure blindness,2,0,0,-1,1
+24,cure critical,2,0,0,-1,1
+25,cure disease,2,0,0,-1,1
+340,cure epidemic,0,0,0,-1,1
+26,cure light,2,0,0,-1,1
+27,cure poison,2,0,0,-1,1
+28,cure serious,2,0,0,-1,1
+467,cure weakness,2,0,0,-1,1
+29,curse,1,0,0,-1,1
+189,curse item,4,0,0,-1,1
+578,curse of sloth,1,0,0,1,1
+386,cyclone,1,0,0,-1,1
+466,daes,0,0,0,-1,2
+202,dagger,0,0,0,-1,2
+402,damnation,1,0,0,-1,1
+194,dampening field,1,0,0,-1,1
+140,darkness,2,0,0,-1,1
+290,death blow,0,0,0,-1,2
+109,death field,0,0,0,-1,1
+571,deceive,0,0,0,-1,2
+30,demonfire,1,0,0,-1,1
+617,demonform,0,0,0,-1,2
+613,demoralize,1,0,0,56,1
+567,desecration,3,0,0,31,1
+362,desolation,1,0,0,-1,1
+31,detect evil,3,0,0,-1,1
+32,detect good,3,0,0,-1,1
+33,detect hidden,3,0,0,-1,1
+34,detect invis,3,0,0,-1,1
+35,detect magic,3,0,0,-1,1
+36,detect poison,4,0,0,-1,1
+540,detect undead,3,0,0,-1,1
+110,detonate,1,0,0,-1,1
+212,dirt kicking,0,0,0,-1,2
+213,disarm,0,0,0,-1,2
+65,disease,1,0,0,-1,1
+111,disintegrate,1,0,0,-1,1
+37,dispel evil,1,0,0,-1,1
+184,dispel good,1,0,0,-1,1
+38,dispel magic,1,0,0,-1,1
+112,displacement,3,0,0,-1,1
+412,disrupt,0,0,0,-1,1
+238,dissolve,2,0,0,-1,1
+630,divination,0,0,0,-1,2
+160,divine faith,2,0,0,-1,1
+430,divine swiftness,2,0,0,-1,1
+332,divining,0,0,0,-1,2
+214,dodge,0,0,85,-1,2
+113,domination,1,0,0,-1,1
+295,doorway,0,0,0,-1,1
+224,dual wield,0,0,0,-1,2
+141,dust devil,0,0,0,-1,1
+39,earthquake,0,0,0,-1,1
+527,earth focus,3,0,0,3,1
+380,earth maw,1,0,0,-1,1
+387,earth shroud,1,0,0,-1,1
+591,earthen hammer,1,0,0,-1,1
+114,ectoplasmic form,3,0,0,-1,1
+115,ego whip,1,0,0,-1,1
+322,ego boost,2,0,0,-1,1
+526,elemental focus,3,0,0,3,1
+530,elemental ward,3,0,0,55,1
+40,enchant armor,4,0,0,-1,1
+41,enchant weapon,4,0,0,-1,1
+575,enchanters focus,3,0,0,0,1
+440,energy ball,3,0,0,-1,1
+116,energy containment,3,0,0,-1,1
+252,energy shield,2,0,0,-1,1
+375,engulf,1,0,0,-1,1
+287,enhanced backstab,0,0,0,-1,2
+215,enhanced damage,0,0,0,-1,2
+118,enhanced strength,3,0,0,-1,1
+424,enlightenment,2,0,0,-1,1
+523,enrage,3,0,0,4,2
+521,entrap,0,0,0,5,2
+216,envenom,0,0,0,-1,2
+500,equilibrium,0,0,0,-1,2
+392,eruption,1,0,0,-1,1
+509,espresso,0,0,0,-1,2
+492,exaltation,0,0,0,-1,2
+369,exorcise,1,0,0,-1,1
+419,exotic,0,0,85,-1,2
+374,extinguish,1,0,0,-1,1
+543,eye of discovery,2,0,0,24,1
+542,eye of passage,0,0,0,-1,1
+628,eye of vigilance,0,0,0,66,1
+557,eye of warning,2,0,0,27,1
+304,fast healing,0,0,0,-1,2
+471,fate,0,0,0,-1,2
+562,fence,0,0,0,-1,2
+243,fifth attack,0,0,0,-1,2
+95,finger of death,1,0,0,-1,1
+1,fire,0,0,0,-1,2
+379,fire blast,1,0,0,-1,1
+84,fire breath,0,0,0,-1,1
+528,fire focus,3,0,0,3,1
+453,fire rain,0,0,0,-1,1
+148,fire storm,1,0,0,-1,1
+45,fireball,1,0,0,-1,1
+46,fireproof,4,0,0,-1,1
+203,flail,0,0,0,-1,2
+173,flame arrow,1,0,0,-1,1
+142,flame blade,0,0,0,-1,1
+47,flamestrike,1,0,0,-1,1
+346,flaming sphere,1,0,0,-1,1
+570,flank,0,0,0,32,2
+586,flay,0,0,0,42,2
+119,flesh armor,3,0,0,-1,1
+48,fly,2,0,0,-1,1
+576,focused vision,3,0,0,38,1
+225,forage,0,0,0,-1,2
+348,force bolt,1,0,0,-1,1
+627,foresight,0,0,0,-1,2
+390,forestfire,1,0,0,-1,1
+262,forging,0,0,0,-1,2
+276,fortitude,0,0,0,-1,2
+275,fourth attack,0,0,0,-1,2
+49,frenzy,2,0,0,-1,1
+518,gaias revenge,3,0,0,-1,1
+552,gaias focus,3,0,0,-1,1
+626,gaias fury,1,0,0,-1,1
+624,gaias totem,3,0,0,65,1
+50,gate,0,0,0,-1,1
+51,giant strength,2,0,0,-1,1
+394,glare,1,0,0,-1,1
+174,globe of invulnerability,3,0,0,-1,1
+485,gloom,0,0,0,-1,2
+425,godly embrace,3,0,0,-1,1
+143,goodberry,0,0,0,-1,1
+533,gos,4,0,0,-1,1
+450,gouge,1,0,0,-1,2
+271,grab,0,0,0,-1,2
+288,green death,0,0,0,-1,2
+335,grey aura,2,0,0,-1,1
+382,ground strike,1,0,0,-1,1
+305,haggle,0,0,0,-1,2
+162,hallowed light,0,0,0,-1,1
+589,hammer,0,0,0,-1,2
+590,hammerforge,0,0,0,-1,2
+449,hammering blow,1,0,0,-1,2
+614,hammerswing,0,0,0,-1,2
+163,hand of justice,0,0,0,-1,1
+217,hand to hand,0,0,0,-1,2
+422,harden body,2,0,0,-1,1
+52,harm,1,0,0,-1,1
+53,haste,2,0,0,-1,1
+568,haven,0,0,0,34,1
+448,headbutt,1,0,0,-1,2
+54,heal,2,0,0,-1,1
+502,healing touch,2,0,0,-1,1
+152,heat shield,2,0,0,-1,1
+161,heavenly balance,1,0,0,-1,1
+574,heavenly smiting,0,0,0,37,1
+120,heighten senses,3,0,0,-1,2
+330,herbal remedy,0,0,0,-1,2
+579,hex of entropy,1,0,0,40,1
+580,hex of misfortune,1,0,0,40,1
+306,hide,3,0,0,-1,2
+164,holy aura,3,0,0,-1,1
+454,holy arrow,1,0,0,-1,1
+393,holy fury,1,0,0,-1,1
+516,holy intervention,0,0,0,-1,2
+255,holy mirror,2,0,0,-1,1
+619,holy preference,3,0,0,-1,2
+364,holy rain,1,0,0,-1,1
+618,holy reprisal,0,0,0,-1,2
+261,holy rift,0,0,0,-1,2
+569,holy shield,0,0,0,33,1
+472,holy strike,1,0,0,-1,1
+165,holy word,1,0,0,-1,1
+535,homecoming,0,0,0,-1,1
+481,houyou,0,0,0,-1,2
+602,humility,3,0,0,52,1
+301,hunt,0,0,0,-1,2
+513,huntmaster,3,0,0,15,1
+281,hydra blood,0,0,0,-1,2
+385,hydroblast,1,0,0,-1,1
+389,ice bolt,1,0,0,-1,1
+85,ice cloud,0,0,0,-1,1
+593,ice daggers,1,0,0,-1,1
+150,ice storm,0,0,0,-1,1
+56,identify,4,0,0,-1,1
+336,illuminate,4,0,0,-1,1
+464,imbue,0,0,0,-1,2
+361,immolate,1,0,0,-1,1
+106,incomplete healing,2,0,0,-1,1
+91,indestructible aura,2,0,0,-1,1
+121,inertial barrier,0,0,0,-1,1
+397,infernal voice,1,0,0,-1,1
+122,inflict pain,1,0,0,-1,1
+524,insanity,3,0,0,-1,2
+489,insight,0,0,0,-1,2
+462,inspiration,0,0,0,-1,2
+123,intellect fortress,3,0,0,-1,1
+594,intent,0,0,0,-1,2
+587,interrogate,0,0,0,43,2
+483,intervention,0,0,0,-1,2
+274,intimidate,0,0,0,-1,2
+58,invis,2,0,0,-1,1
+596,ironfist,3,0,0,46,2
+218,kick,1,0,100,69,2
+595,knife fighting,0,0,0,-1,2
+411,knock,0,0,0,-1,1
+59,know alignment,0,0,0,-1,1
+457,kobold spray,0,0,0,-1,2
+278,kobold stench,0,0,0,-1,2
+585,lash,1,0,0,-1,2
+228,lay hands,0,0,0,-1,2
+124,lend health,2,0,0,-1,1
+125,levitation,2,0,0,-1,1
+331,light arrow,1,0,0,-1,1
+60,lightning bolt,1,0,0,-1,1
+232,lightning strike,1,0,0,-1,1
+259,lightspeed,2,0,0,-1,1
+185,line of protection,3,0,0,-1,1
+610,link,0,0,0,-1,2
+61,locate object,0,0,0,-1,1
+151,locate animal,0,0,0,-1,1
+240,locate corpse,0,0,0,-1,1
+307,lore,0,0,0,-1,2
+204,mace,0,0,0,-1,2
+62,magic missile,1,0,0,-1,1
+423,magic circle,2,0,0,-1,1
+428,magical rush,3,0,0,-1,1
+175,major creation,0,0,0,-1,1
+192,major swarm,1,0,0,-1,1
+475,mandrake,0,0,0,-1,2
+458,marbu jet,0,0,0,-1,2
+308,meditation,0,0,0,-1,2
+233,megablast,1,0,0,-1,1
+611,mental balance,3,0,0,-1,1
+126,mental barrier,3,0,0,-1,1
+351,miasma,1,0,0,-1,1
+353,mind freeze,1,0,0,-1,1
+197,mind over body,3,0,0,-1,1
+127,mind thrust,1,0,0,-1,1
+622,mindflay,0,0,0,63,2
+176,minor creation,0,0,0,-1,1
+191,minor swarm,1,0,0,-1,1
+408,miracle,2,0,0,-1,1
+515,misdirection,0,0,0,-1,2
+324,mist form,0,0,0,-1,2
+456,mobshield,2,0,0,-1,1
+144,moonbeam,1,0,0,-1,1
+421,mystic might,3,0,0,-1,1
+545,merge chaos,0,0,0,-1,1
+606,napalm,0,0,0,-1,2
+445,natures touch,2,0,0,-1,1
+537,navigate,0,0,0,23,2
+539,necrocide,1,0,0,-1,1
+195,negation,2,0,0,-1,1
+355,nerve shock,1,0,0,-1,1
+354,neural burn,1,0,0,-1,1
+360,neural overload,1,0,0,-1,1
+96,nexus,0,0,0,-1,1
+57,night vision,2,0,0,-1,1
+359,nightmare touch,1,0,0,-1,1
+554,nimble cunning,3,0,0,-1,2
+495,nirvana,0,0,0,-1,2
+349,nova,1,0,0,-1,1
+598,necrotic touch,0,0,0,48,2
+479,oath,0,0,0,-1,2
+296,object read,4,0,0,-1,1
+64,pass door,3,0,0,-1,1
+9,pacify,0,0,0,-1,1
+323,panic,0,0,0,-1,1
+219,parry,0,0,0,-1,2
+443,party harmony,2,0,0,-1,1
+446,party heal,0,0,0,-1,1
+414,party sanctuary,0,0,0,-1,1
+444,party shield,2,0,0,-1,1
+226,pass without trace,3,0,0,-1,2
+538,pathfinding,0,0,0,-1,2
+309,peek,0,0,0,-1,2
+427,perception,3,0,0,-1,1
+577,petrify,1,0,0,39,1
+310,pick lock,0,0,0,-1,2
+555,pilferage,0,0,0,-1,2
+399,pillar of fire,1,0,0,-1,1
+66,poison,1,0,0,-1,1
+205,polearm,0,0,0,-1,2
+92,portal,0,0,0,-1,1
+292,poultice,0,0,0,-1,2
+277,power grip,0,0,0,-1,2
+434,power of faith,3,0,0,-1,1
+525,power projection,3,0,0,2,1
+564,pray for absolution,3,0,0,-1,1
+565,pray for damnation,3,0,0,-1,1
+429,prayer of fortune,2,0,0,-1,1
+615,precision,3,0,0,58,2
+631,premonition,0,0,0,-1,2
+491,preserve,0,0,0,-1,2
+490,pride,0,0,0,-1,2
+177,prismatic spray,1,0,0,-1,1
+67,protection evil,3,0,0,-1,1
+68,protection good,3,0,0,-1,1
+297,probability travel,3,0,0,-1,1
+128,project force,1,0,0,-1,1
+477,prophecy,3,0,0,67,1
+420,protection neutral,0,0,0,-1,2
+129,psionic blast,1,0,0,-1,1
+130,psychic crush,1,0,0,-1,1
+131,psychic drain,1,0,0,-1,1
+132,psychic healing,3,0,0,-1,1
+356,psychosis,1,0,0,-1,1
+433,pure faith,3,0,0,-1,1
+405,purgatory,1,0,0,-1,1
+370,purge,0,0,0,-1,1
+337,purify,4,0,0,-1,1
+270,push,0,0,0,-1,2
+234,pyromania,1,0,0,-1,1
+499,qi,0,0,0,-1,2
+601,quickstab,3,0,0,50,2
+486,rage,0,0,0,-1,2
+145,rainbow,1,0,0,-1,1
+432,rally,2,0,0,-1,1
+286,raven scourge,0,0,0,-1,2
+137,raw flesh,1,0,0,-1,1
+522,reborn,0,0,0,-1,2
+316,recall,0,0,78,-1,2
+193,recharge,4,0,0,-1,1
+407,recon,0,0,0,-1,2
+497,redemption,0,0,0,-1,2
+69,refresh,2,0,0,-1,1
+146,regeneration,2,0,0,-1,1
+553,rehallow,4,0,0,-1,1
+263,reinforce,0,0,0,-1,2
+416,rejuvenate,2,0,0,-1,1
+70,remove curse,2,0,0,-1,1
+503,renew,2,0,0,-1,1
+400,repentance,1,0,0,-1,1
+220,rescue,0,0,0,-1,2
+0,reserved,0,0,0,-1,2
+546,reskin,0,0,0,-1,2
+415,resonate,4,0,0,-1,1
+504,restore life,2,0,0,-1,1
+181,resurrection,0,0,0,-1,1
+241,retreat,0,0,0,-1,2
+247,reverse align,1,0,0,-1,1
+44,reveal,0,0,0,-1,1
+431,revelation,2,0,0,-1,1
+551,righteous anger,3,0,0,26,1
+43,rune of ix,1,0,0,-1,1
+573,sacrifice life,0,0,0,36,1
+566,safeguard,0,0,0,30,2
+71,sanctuary,2,0,0,-1,1
+273,sap,0,0,0,-1,2
+300,scalp,0,0,0,-1,2
+350,scorch,1,0,0,-1,1
+283,scorpion strike,0,0,0,-1,2
+398,scourge,1,0,0,-1,1
+343,scout,0,0,0,-1,2
+303,scribe,0,0,0,-1,2
+313,scrolls,0,0,0,-1,2
+236,scry,0,0,0,-1,1
+222,second attack,0,0,0,-1,2
+244,second attack dual,0,0,0,-1,2
+442,self harmony,3,0,0,-1,1
+612,sense age,3,0,0,38,1
+235,sense anger,3,0,0,-1,1
+548,sense danger,3,0,0,-1,1
+455,sense life,3,0,0,-1,1
+572,serenity,3,0,0,35,1
+72,shield,2,601,0,-1,1
+133,shadow form,3,0,0,-1,2
+352,shard of ice,1,0,0,-1,1
+438,share intellect,2,0,0,-1,1
+134,share strength,2,0,0,-1,1
+436,share wisdom,2,0,0,-1,1
+264,sharpen,0,0,0,-1,2
+206,shield block,0,0,0,-1,2
+508,shiftys sleight of hand,2,0,0,-1,1
+87,shock aura,1,0,0,-1,1
+73,shocking grasp,1,0,0,-1,1
+250,shockproof,2,0,0,-1,1
+599,shoplifting,0,0,0,-1,2
+604,shroud,0,0,0,-1,2
+517,sixth attack,0,0,0,-1,2
+227,skin,0,0,0,-1,2
+74,sleep,1,0,0,-1,1
+282,slit,0,0,0,-1,2
+75,slow,1,0,0,6,1
+469,sluagh,0,0,0,-1,2
+311,sneak,3,0,0,-1,2
+298,soften,1,0,0,-1,1
+339,solidify,4,0,0,-1,1
+384,solar flare,1,0,0,-1,1
+395,soul rip,1,0,0,-1,1
+363,soulburn,1,0,0,-1,1
+358,spasm,1,0,0,-1,1
+207,spear,0,0,0,-1,2
+541,spear of odin,1,0,0,-1,1
+318,spiral,0,0,0,-1,2
+484,spirit shield,3,0,0,-1,1
+365,spirit bolt,1,0,0,-1,1
+418,spirit form,0,0,0,-1,2
+401,spirit strike,1,0,0,-1,1
+94,spiritual armor,2,0,0,-1,1
+377,spiritual disruption,1,0,0,-1,1
+186,spook,1,0,0,-1,1
+265,spunch,0,0,0,-1,2
+341,spy,0,0,0,-1,2
+558,stalk,3,0,0,28,2
+372,starburst,1,0,0,-1,1
+314,staves,0,0,0,-1,2
+312,steal,0,0,0,-1,2
+559,stealth,3,0,0,28,2
+452,stomp,1,0,0,-1,2
+76,stone skin,3,0,0,-1,1
+329,strangle,0,0,0,51,2
+550,strike undead,1,0,0,-1,1
+268,stun,0,0,0,-1,2
+470,stupor,0,0,0,-1,2
+487,sumadji,0,0,0,-1,2
+77,summon,0,0,0,-1,1
+584,summon death,0,0,0,13,1
+514,summon life,0,0,0,13,1
+147,sunray,1,0,0,-1,1
+531,suppressed healing,1,0,0,1,1
+342,survey,0,0,0,-1,2
+321,sustenance,2,0,0,-1,1
+326,sweep,0,0,0,-1,2
+2,sword,0,0,50,-1,2
+93,sword of righteousness,0,0,0,-1,1
+347,talon,1,0,0,-1,1
+319,tame,0,0,0,-1,2
+493,taunt,0,0,0,-1,2
+196,telekinesis,1,0,0,-1,1
+78,teleport,3,0,0,-1,1
+79,teleport behind,1,0,0,-1,1
+581,tempering,0,0,0,41,2
+391,tempest,1,0,0,-1,1
+460,terminate,1,0,0,-1,1
+461,terminate2,1,0,0,-1,2
+519,test of faith,3,0,0,-1,1
+223,third attack,0,0,0,-1,2
+245,third attack dual,0,0,0,-1,2
+135,thought shield,3,0,0,-1,1
+198,time shift,0,0,0,-1,2
+544,timeshifting,3,0,0,-1,1
+367,torment,1,0,0,-1,1
+388,tornado,1,0,0,-1,1
+588,tortured vision,1,0,0,44,1
+512,totem force,3,0,0,-1,1
+511,totem guidance,3,0,0,-1,1
+86,toxic cloud,0,0,0,-1,1
+254,toxic resistance,2,0,0,-1,1
+468,transcend,0,0,0,-1,2
+409,translocate,3,0,0,-1,1
+153,transport via plants,0,0,0,-1,1
+357,trauma,1,0,0,-1,1
+269,treat wounds,0,0,0,-1,2
+482,trickery,0,0,0,-1,2
+221,trip,0,0,0,-1,2
+345,trophy,0,0,0,-1,2
+178,true seeing,3,0,0,-1,1
+136,ultrablast,0,0,0,-1,1
+333,underwater breathing,2,0,0,-1,1
+620,unholy preference,3,0,0,-1,2
+605,unify,0,0,0,-1,2
+242,unlawful entry,0,0,0,-1,1
+447,uppercut,1,0,0,-1,2
+248,vaccinate,2,0,0,-1,1
+506,valgards might,2,0,0,-1,1
+179,vampiric touch,1,0,0,-1,1
+623,veil,3,0,0,64,2
+478,velvet,0,0,0,-1,2
+480,vendetta,0,0,0,-1,2
+371,vengeance,1,0,0,-1,1
+80,ventriloquate,0,0,0,-1,1
+410,vitality,0,0,0,-1,2
+378,voice of god,1,0,0,-1,1
+625,void sermon,1,0,0,-1,1
+609,volley,3,0,0,54,2
+315,wands,0,0,0,-1,2
+229,warcry,0,0,0,-1,2
+230,warhorse,0,0,0,-1,2
+253,warmth,2,0,0,-1,1
+529,water focus,3,0,0,3,1
+344,wayfind,0,0,0,-1,2
+81,weaken,1,0,0,-1,1
+237,web,1,0,0,-1,1
+208,whip,0,0,0,-1,2
+383,whirlwind,1,0,0,-1,1
+366,white flame,1,0,0,-1,1
+251,willpower,2,0,0,-1,1
+381,wind blast,1,0,0,-1,1
+403,winds of reckoning,1,0,0,-1,1
+187,wither,1,0,0,-1,1
+154,wolf spirits,3,0,0,-1,1
+82,word of recall,3,0,0,-1,1
+180,wraith form,3,0,0,-1,1
+166,wrath of god,0,0,0,-1,1
+299,wrench,0,0,0,-1,1
+498,xochimiqui,0,0,0,-1,2
+563,zombify,1,0,0,47,1
+{/spellheaders}
+{recoveries psionicist}
+0,Augmentation,0
+1,Suppression,0
+2,Projection,0
+3,Elemental,0
+4,Rage,0
+5,Trapping,0
+6,Slow,0
+7,Empathy,0
+8,Faith,0
+9,Gaia,0
+10,Assassinate,0
+11,Balor,0
+12,Backstab,0
+13,Summoning,0
+15,Huntmaster,0
+16,Totem Aid,0
+18,Shielding Timeout,0
+23,Beacons,0
+24,Discovery,0
+25,Time Control,0
+26,Vengeance,0
+27,Oracle Sight,0
+28,Stealth,0
+30,Safeguard,0
+31,Desecration,0
+32,Combat Tactics,0
+33,Shielding,0
+34,Haven,0
+35,Serenity,0
+36,Sacrifice,0
+37,Smiting,0
+38,Focus,0
+39,Petrify,0
+40,Hex,0
+41,Tempering,0
+42,Whipmaster,0
+43,Interrogation,0
+44,Illusion,0
+45,Archery,0
+46,Ironfist,0
+47,Necromancy,0
+48,Advanced Poisons,0
+49,Mind Control,0
+50,Quickstab,0
+51,Strangle,0
+52,Humility,0
+53,AWOL,0
+54,Volley,0
+55,Warding,0
+56,Demoralize,0
+58,Precision,0
+63,Mindflay,0
+64,Veil,0
+65,Create Totem,0
+66,Vigilance,0
+67,Prophecy,0
+69,Racial Skill,0
+{/recoveries}
+
+
+--- [CMD 26/31] help beacon ---
+help beacon
+Help 'beacon' was not found - possible alternatives are:
+Beacon of Homecoming: Mark or return to a previously visited place.
+Beacon of Light     : Set a point and find a return path.
+Beacons             : Allows Navigators to see locations/times of beacons.
+
+
+--- [CMD 27/31] help navigate ---
+help navigate
+----------------------------------------------------------------------------
+Help Keywords : Navigate.
+Help Category : Transport.
+Related Helps : Beacon of Light, Find, Runto.
+Last Updated  : 2017-09-01 09:16:22.
+----------------------------------------------------------------------------
+
+Syntax:  navigate <target> (nodoors)
+
+The 'navigate' command is used by Navigators to find a path within an area.
+Like the 'find' command ('help find'), a path will be displayed back to the
+target.  It will not work through custom exits or portals, or when not in
+the same area as the target.  Append 'nodoors' to report the path without
+including opening doors in the directions.
+
+Currently, 'beacon' is the only valid target, and will guide a Navigator
+to their beacon of light (see 'help beacon of light').
+
+Skill available only to the Navigator Psionicist Subclass.
+
+
+----------------------------------------------------------------------------
+
+--- [CMD 28/31] id 1.worn ---
+id 1.worn
+You do not have that item.
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >
+
+--- [CMD 29/31] eq ---
+eq
+
+You are using:
+[ Used as light       ]: (Glow) a torch (1)
+[ Worn on head        ]: < empty >
+[ Worn on eyes        ]: < empty >
+[ Worn on left ear    ]: < empty >
+[ Worn on right ear   ]: < empty >
+[ Worn around neck    ]: < empty >
+[ Worn around neck    ]: < empty >
+[ Worn on back        ]: < empty >
+[ Worn on torso       ]: Gueldar's crafted leather jerkin (1)
+[ Worn around body    ]: < empty >
+[ Worn about waist    ]: < empty >
+[ Worn on arms        ]: < empty >
+[ Worn on left wrist  ]: < empty >
+[ Worn on right wrist ]: < empty >
+[ Worn on hands       ]: < empty >
+[ Worn on left finger ]: < empty >
+[ Worn on right finger]: < empty >
+[ Worn on legs        ]: Gueldar's crafted leather pants (1)
+[ Worn on hooves      ]: < empty >
+[ Worn as shield      ]: an Aylorian Shield (1)
+[ Primary Weapon      ]: an Aylorian Axe (1)
+[ Held                ]: < empty >
+[ Floating nearby     ]: < empty >
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >
+
+--- [CMD 30/31] tags ---
+tags
+Tag Name      Description                                             Status
+------------  ------------------------------------------------------- ------
+BIGMAP        Display tags/keyword around bigmap: {BIGMAP}            NO
+CHANNELS      Display tags around channels - {chan ch=name}           NO
+COORDS        Display coordinates while on continents: {coords}       NO
+EDITORS       Display tags when entering / leaving editors: {edit/}   NO
+EQUIP         Display tags when viewing own equipment: {equip/}       NO
+EXITS         Display tags around autoexits: {exits}                  NO
+HELPS         Display tags around help and help headers.              NO
+INV           Display tags when viewing own inventory: {inventory/}   NO
+MAP           Display tags around map: <MAPSTART> <MAPEND>            YES
+MAPEXITS      Adds room exits within maptags                          NO
+MAPNAMES      Adds room name within maptags                           NO
+QUIET         Temporarily turns all other tags on/off:                NO
+ROOMDESCS     Display tags around descs {rdesc}                       NO
+ROOMNAMES     Display tags around roomnames when moving: {rname}      NO
+SAYS          Display tags around says: {say}                         NO
+SCORE         Display tags around score: {score}                      NO
+SKILLGAINS    Display tags when you gain/increase a skill/spell       NO
+SPELLUPS      Display tags on spellups - multiple tags                NO
+TELLS         Display tags around tells - {tell}                      NO
+TELOPTS       See output when client auto sets flags.                 NO
+MAPDATA       Experimental - does nothing yet.                        NO
+ROOMCHARS     Display tags around characters in a room.               NO
+ROOMOBJS      Display tags around items in a room.                    NO
+SCAN          See tags around scan output.                            NO
+REPOP         See tags around repop messages.                         NO
+COMMANDS      See tags around game commands (TEST only).              NO
+WHERE         See tags around where commands.                         NO
+Global tags option (tags on/off) is On.
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >
+
+--- [CMD 31/31] affect ---
+affect
+
+You are affected by the following skills/spells:
+  Shield                   : resistance to all magic +19 (09:49)
+  Armor                    : resistance to all physical +17 (34:19)
+
+You have the following skill/spell modifiers:
+  Axe                      : +2
+
+You are affected by 0 skills and 2 spells.
+
+Use 'saffects' to see a short version of your affects.
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >

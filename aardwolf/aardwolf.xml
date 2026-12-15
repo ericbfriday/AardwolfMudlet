@@ -4056,7 +4056,11 @@ end</script>
 					<script>local dir = matches[2]:lower()
 aard.snd.huntDir = dir
 aard.snd.huntStatus = "hunting"
-cecho(string.format("\n&lt;green&gt;[SnD]&lt;reset&gt; Hunt direction: &lt;white&gt;%s&lt;reset&gt;. Type 'ah' to follow.\n", dir))</script>
+cecho(string.format("\n&lt;green&gt;[SnD]&lt;reset&gt; Hunt direction: &lt;white&gt;%s&lt;reset&gt;. Type 'ah' to follow.\n", dir))
+-- T9: Auto-hunt loop continuation
+if aard.snd.autoHuntActive then
+    tempTimer(0.3, function() aard.snd:autoHuntLoop() end)
+end</script>
 					<triggerType>0</triggerType>
 					<conditonLineDelta>0</conditonLineDelta>
 					<mStayOpen>0</mStayOpen>
@@ -4265,6 +4269,28 @@ end</script>
 					</regexCodePropertyList>
 				</Trigger>
 				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_gquest_kill</name>
+					<script>-- T7: GQuest mob kill notification
+cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Global Quest mob killed!\n")
+if aard.audioAlert then aard.audioAlert("Gquest") end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^Congratulations, that was one of the GLOBAL QUEST mobs!$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
 					<name>snd_cp_start</name>
 					<script>aard.snd:parseCampaignStart()
 cecho("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Parsing campaign mobs...\n")</script>
@@ -4349,6 +4375,739 @@ end</script>
 					<colorTriggerBgColor>#000000</colorTriggerBgColor>
 					<regexCodeList>
 						<string>^(.*)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_dxp_on</name>
+					<script>aard.dxp = true
+local mins = matches[2] or "?"
+local donor = matches[3] or "someone"
+cecho(string.format("\n&lt;green&gt;*** DOUBLE XP for %s min (courtesy %s) ***&lt;reset&gt;\n", mins, donor))
+if aard.audioAlert then aard.audioAlert("Alert") end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^Double experience for (\d+) minutes? courtesy of (.+?)(?:'s .+)?\.$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_dxp_off</name>
+					<script>-- T25: Double XP ended -- UNVERIFIED pattern
+aard.dxp = false
+cecho("\n&lt;yellow&gt;*** Double XP ended ***&lt;reset&gt;\n")</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^.*double experience has ended.*$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>snd_tick</name>
+					<script>-- T5: Tick timer sync
+aard.gui = aard.gui or {}
+aard.gui.tickTimer = aard.gui.tickTimer or {}
+aard.gui.tickTimer.lastTick = os.time()
+aard.gui.tickTimer.interval = 30  -- Aardwolf tick interval ~30s (verified)
+if aard.config and aard.config.debug == "on" then
+    cecho("\n&lt;dim_grey&gt;[Tick]&lt;reset&gt; Tick detected, timer reset.\n")
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^--&gt; TICK &lt;--$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+			</TriggerGroup>
+			<TriggerGroup isActive="yes" isFolder="yes" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+				<name>spellup</name>
+				<script></script>
+				<triggerType>0</triggerType>
+				<conditonLineDelta>0</conditonLineDelta>
+				<mStayOpen>0</mStayOpen>
+				<mCommand></mCommand>
+				<packageName></packageName>
+				<mFgColor>#ff0000</mFgColor>
+				<mBgColor>#ffff00</mBgColor>
+				<mSoundFile></mSoundFile>
+				<colorTriggerFgColor>#000000</colorTriggerFgColor>
+				<colorTriggerBgColor>#000000</colorTriggerBgColor>
+				<regexCodeList />
+				<regexCodePropertyList />
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_affon</name>
+					<script>local sn = tonumber(matches[2])
+local duration = tonumber(matches[3])
+if sn and duration and aard.spellup then
+    aard.spellup:onAffectOn(sn, duration)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^\{affon\}(\d+),(\d+)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_affoff</name>
+					<script>local sn = tonumber(matches[2])
+if sn and aard.spellup then
+    aard.spellup:onAffectOff(sn)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^\{affoff\}(\d+)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_recoff</name>
+					<script>local sn = tonumber(matches[2])
+if sn and aard.spellup then
+    aard.spellup:onRecoveryEnd(sn)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^\{recoff\}(\d+)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_feel_less</name>
+					<script>if aard.spellup then
+    aard.spellup:onBuffWearOff(matches[2])
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^You feel less (.+)\.$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>su_spell_worn_off</name>
+					<script>if aard.spellup then
+    aard.spellup:onBuffWearOff(matches[2])
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^The (.+) spell has worn off\.$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+			</TriggerGroup>
+			<TriggerGroup isActive="yes" isFolder="yes" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+							<name>combat</name>
+							<script></script>
+							<triggerType>0</triggerType>
+							<conditonLineDelta>0</conditonLineDelta>
+							<mStayOpen>0</mStayOpen>
+							<mCommand></mCommand>
+							<packageName></packageName>
+							<mFgColor>#ff0000</mFgColor>
+							<mBgColor>#ffff00</mBgColor>
+							<mSoundFile></mSoundFile>
+							<colorTriggerFgColor>#000000</colorTriggerFgColor>
+							<colorTriggerBgColor>#000000</colorTriggerBgColor>
+							<regexCodeList />
+							<regexCodePropertyList />
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_warrior_deathblow</name>
+								<script>if aard.combat.current == "warrior" then
+			    cecho("\n&lt;green&gt;[Warrior]&lt;reset&gt; DEATH BLOW!\n")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^Your death blow CLEAVES .+ in two!$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_warrior_shieldblock</name>
+								<script>if aard.combat.current == "warrior" then
+			    cecho("\n&lt;cyan&gt;[Warrior]&lt;reset&gt; Shield Block!\n")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^You block .+'s attack with your shield$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_flesh</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("flesh armor")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>flesh armor wears off</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>0</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_inertial</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("inertial barrier")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>inertial barrier fades</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>0</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_energyshield</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("energy shield")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^energy shield (?:flickers and dies|fades)$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_thoughtshield</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("thought shield")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>thought shield fades</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>0</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_fortress</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("intellect fortress")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>intellect fortress fades</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>0</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_displacement</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("displacement")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^(?:displacement fades|no longer displaced)$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_combatmind</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("combat mind")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>combat mind fades</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>0</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_accelerate</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("accelerate")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^(?:no longer feel accelerated|accelerate wears off)$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_heighten</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("heighten senses")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^(?:heightened senses fade|heighten senses fades)$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_globe</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("globe of invulnerability")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^(?:globe of invulnerability fades|globe fades)$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_mirror</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("holy mirror")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^(?:holy mirror shatters|holy mirror fades)$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_ecto</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("ectoplasmic form")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^(?:ectoplasmic form fades|no longer ectoplasmic)$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_psi_wearoff_lightspeed</name>
+								<script>if aard.combat.current == "psionicist" and aard.combat.psionicist then
+			    aard.combat.psionicist.markBuffLost("lightspeed")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^(?:lightspeed fades|no longer moving at lightspeed)$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_paladin_terminate_range</name>
+								<script>-- Paladin terminate range indicator (GMCP-driven via onStatus enemy HP check)
+			-- This trigger fires on the visible HP bar line as a fallback
+			if aard.combat.current == "paladin" and aard.epct &gt; 0 and aard.epct &lt;= 15 then
+			    cecho("\n&lt;green&gt;[Paladin]&lt;reset&gt; TERMINATE RANGE! Type 'fin'\n")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^\[ *\d+%\]$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+							<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+								<name>combat_ranger_skin_prompt</name>
+								<script>-- Ranger skin prompt after mob kill
+			if aard.combat.current == "ranger" then
+			    local mob = matches[2] or "corpse"
+			    cecho(string.format("\n&lt;green&gt;[Ranger]&lt;reset&gt; %s is DEAD! ", mob))
+			    cechoLink("&lt;yellow&gt;[Skin]&lt;reset&gt;", function() send("skin") end, "Skin the corpse", true)
+			    cecho("\n")
+			end</script>
+								<triggerType>0</triggerType>
+								<conditonLineDelta>0</conditonLineDelta>
+								<mStayOpen>0</mStayOpen>
+								<mCommand></mCommand>
+								<packageName></packageName>
+								<mFgColor>#ff0000</mFgColor>
+								<mBgColor>#ffff00</mBgColor>
+								<mSoundFile></mSoundFile>
+								<colorTriggerFgColor>#000000</colorTriggerFgColor>
+								<colorTriggerBgColor>#000000</colorTriggerBgColor>
+								<regexCodeList>
+									<string>^(.+) is DEAD!!$</string>
+								</regexCodeList>
+								<regexCodePropertyList>
+									<integer>1</integer>
+								</regexCodePropertyList>
+							</Trigger>
+						</TriggerGroup>
+			<TriggerGroup isActive="yes" isFolder="yes" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+				<name>itemDB_captures</name>
+				<script></script>
+				<triggerType>0</triggerType>
+				<conditonLineDelta>0</conditonLineDelta>
+				<mStayOpen>0</mStayOpen>
+				<mCommand></mCommand>
+				<packageName></packageName>
+				<mFgColor>#ff0000</mFgColor>
+				<mBgColor>#ffff00</mBgColor>
+				<mSoundFile></mSoundFile>
+				<colorTriggerFgColor>#000000</colorTriggerFgColor>
+				<colorTriggerBgColor>#000000</colorTriggerBgColor>
+				<regexCodeList />
+				<regexCodePropertyList />
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>itemDB_id_start</name>
+					<script>-- Start identify capture -- UNVERIFIED pattern
+if aard.itemDB then
+    aard.itemDB:startParse()
+    aard.itemDB:addParseLine(line)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^\| Keywords\s+: (.+)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>itemDB_id_line</name>
+					<script>if aard.itemDB and aard.itemDB.parsing then
+    aard.itemDB:addParseLine(line)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^(?:\| .+|\w[\w ]*:.+)$</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>itemDB_id_end</name>
+					<script>if aard.itemDB and aard.itemDB.parsing then
+    aard.itemDB:endParse()
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^ A full appraisal</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>1</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="no" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>itemDB_loot</name>
+					<script>-- Loot detection
+if aard.itemDB and aard.config and aard.config["inv_autoid"] == "on" then
+    local item = matches[2]
+    cecho(string.format("&lt;dim_grey&gt;[itemDB]&lt;reset&gt; Looted: %s — auto-identifying...", item))
+    tempTimer(0.5, function() send("id " .. item) end)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>You get (.+) from the corpse of (.+)\.</string>
+					</regexCodeList>
+					<regexCodePropertyList>
+						<integer>0</integer>
+					</regexCodePropertyList>
+				</Trigger>
+				<Trigger isActive="yes" isFolder="no" isTempTrigger="no" isMultiline="no" isPerlSlashGOption="yes" isColorizerTrigger="no" isFilterTrigger="no" isSoundTrigger="no" isColorTrigger="no" isColorTriggerFg="no" isColorTriggerBg="no">
+					<name>itemDB_auction</name>
+					<script>-- Auction watcher -- UNVERIFIED pattern
+local item = matches[2] or ""
+local price = matches[3] or ""
+if aard.itemDB then
+    aard.itemDB:checkAuction(item, price)
+end</script>
+					<triggerType>0</triggerType>
+					<conditonLineDelta>0</conditonLineDelta>
+					<mStayOpen>0</mStayOpen>
+					<mCommand></mCommand>
+					<packageName></packageName>
+					<mFgColor>#ff0000</mFgColor>
+					<mBgColor>#ffff00</mBgColor>
+					<mSoundFile></mSoundFile>
+					<colorTriggerFgColor>#000000</colorTriggerFgColor>
+					<colorTriggerBgColor>#000000</colorTriggerBgColor>
+					<regexCodeList>
+						<string>^\[Auction\]: (.+) has been put up for sale for (\d+) gold\.$</string>
 					</regexCodeList>
 					<regexCodePropertyList>
 						<integer>1</integer>
@@ -4782,6 +5541,523 @@ end</script>
 					<packageName></packageName>
 					<regex>^roomnote(?: (.+))?$</regex>
 				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>xrt</name>
+					<script>-- T8: Portal-aware runto
+aard.snd:portalRunto(matches[2])</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^xrt(?: (.+))?$</regex>
+				</Alias>
+			</AliasGroup>
+			<AliasGroup isActive="yes" isFolder="yes">
+				<name>spellup</name>
+				<script></script>
+				<command></command>
+				<packageName></packageName>
+				<regex></regex>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_add</name>
+					<script>local spell = matches[2]
+local minMana = matches[3]
+if spell and aard.spellup then
+    aard.spellup:add(spell, minMana)
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su add (.+?)(?:\s+(\d+))?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_remove</name>
+					<script>local spell = matches[2]
+if spell and aard.spellup then
+    aard.spellup:remove(spell)
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su remove (.+)$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_list</name>
+					<script>if aard.spellup then
+    aard.spellup:show()
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su list$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_clear</name>
+					<script>if aard.spellup then
+    aard.spellup:clear()
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su clear$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>su_now</name>
+					<script>if aard.spellup then
+    aard.spellup:run(true)
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^su now$</regex>
+				</Alias>
+			</AliasGroup>
+			<AliasGroup isActive="yes" isFolder="yes">
+							<name>combat</name>
+							<script></script>
+							<command></command>
+							<packageName></packageName>
+							<regex></regex>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_set_target</name>
+								<script>local t = matches[2]
+			aard.combat.target = t or ""
+			if t and t ~= "" then
+			    cecho(string.format("\n&lt;green&gt;[Combat]&lt;reset&gt; Target set: &lt;white&gt;%s&lt;reset&gt;\n", t))
+			else
+			    cecho("\n&lt;yellow&gt;[Combat]&lt;reset&gt; Target cleared.\n")
+			end</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^pt (.+)$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_clear_target</name>
+								<script>aard.combat.target = ""
+			cecho("\n&lt;yellow&gt;[Combat]&lt;reset&gt; Target cleared.\n")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^pt$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_rotation</name>
+								<script>aard.combat.dispatch("cr")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^cr$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_finisher</name>
+								<script>aard.combat.dispatch("fin")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^fin$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_burst</name>
+								<script>aard.combat.dispatch("burst")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^burst$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_nuke</name>
+								<script>aard.combat.dispatch("nuke")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^nuke$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_aoe</name>
+								<script>aard.combat.dispatch("aoe")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^aoe$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_gheal</name>
+								<script>aard.combat.dispatch("gheal")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^gheal$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_lock</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Lock is a Psionicist ability.", "yellow")
+			    return
+			end
+			local t = aard.combat.requireTarget("lock")
+			if not t then return end
+			send("cast mind freeze " .. t)
+			send("cast psychosis " .. t)
+			send("cast panic " .. t)
+			send("cast spasm " .. t)</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^lock$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_psi</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Psi is a Psionicist ability.", "yellow")
+			    return
+			end
+			local t = aard.combat.requireTarget("psi")
+			if not t then return end
+			send("cast neural overload " .. t)
+			send("cast megablast " .. t)
+			send("cast psionic blast " .. t)
+			send("cast ultrablast " .. t)</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^psi$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_heal</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Heal rotation is a Psionicist ability.", "yellow")
+			    return
+			end
+			send("cast psychic healing")
+			send("cast cell adjustment")
+			send("cast biofeedback")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^heal$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_mana</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Mana rotation is a Psionicist ability.", "yellow")
+			    return
+			end
+			send("meditate")
+			send("cannibalize")
+			send("cast channel energy")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^mana$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_panic</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Panic escape is a Psionicist ability.", "yellow")
+			    return
+			end
+			local t = aard.combat.getTarget()
+			send("cast ectoplasmic form")
+			if t and t ~= "" then send("cast panic " .. t) end
+			send("recall")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^panic$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_prep</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Prep is a Psionicist ability.", "yellow")
+			    return
+			end
+			send("cast flesh armor")
+			send("cast inertial barrier")
+			send("cast energy shield")
+			send("cast intellect fortress")
+			send("cast thought shield")
+			send("cast displacement")
+			send("cast combat mind")
+			send("cast accelerate")
+			send("cast heighten senses")
+			aard.combat.psionicist.resetBuffs(false)</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^prep$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_prepbig</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Prepbig is a Psionicist ability.", "yellow")
+			    return
+			end
+			send("cast globe of invulnerability")
+			send("cast holy mirror")
+			send("cast ectoplasmic form")
+			send("cast lightspeed")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^prepbig$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_mode</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Psimode is a Psionicist feature.", "yellow")
+			    return
+			end
+			aard.combat.psionicist.setMode(matches[2])</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^psimode (conserve|standard|aggressive)$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_state</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Psistate is a Psionicist feature.", "yellow")
+			    return
+			end
+			aard.combat.psionicist.showStatus()</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^psistate$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_autobuff</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Autobuff is a Psionicist feature.", "yellow")
+			    return
+			end
+			aard.combat.psionicist.toggle("autobuff")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^autobuff$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_automana</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Automana is a Psionicist feature.", "yellow")
+			    return
+			end
+			aard.combat.psionicist.toggle("automana")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^automana$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_bigbuffs</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Bigbuffs is a Psionicist feature.", "yellow")
+			    return
+			end
+			aard.combat.psionicist.toggle("bigbuffs")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^bigbuffs$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_rebuff</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Psirebuff is a Psionicist feature.", "yellow")
+			    return
+			end
+			aard.combat.psionicist.rebuffCore(true)
+			aard.combat.psionicist.rebuffBig(true)</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^psirebuff$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_buffs_on</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Psibuffs is a Psionicist feature.", "yellow")
+			    return
+			end
+			aard.combat.psionicist.resetBuffs(true)
+			aard.combat.echo("Marked all tracked buffs as ON.", "green")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^psibuffs on$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_buffs_off</name>
+								<script>if aard.combat.current ~= "psionicist" then
+			    aard.combat.echo("Psibuffs is a Psionicist feature.", "yellow")
+			    return
+			end
+			aard.combat.psionicist.resetBuffs(false)
+			aard.combat.echo("Marked all tracked buffs as OFF.", "orange")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^psibuffs off$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_psi_fin</name>
+								<script>-- Psionicist-specific finisher (disintegrate + desolation)
+			if aard.combat.current ~= "psionicist" then
+			    -- Fall through to generic dispatch
+			    aard.combat.dispatch("fin")
+			    return
+			end
+			local t = aard.combat.requireTarget("fin")
+			if not t then return end
+			send("cast disintegrate " .. t)
+			send("cast desolation")</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^pfin$</regex>
+							</Alias>
+							<Alias isActive="yes" isFolder="no">
+								<name>combat_help</name>
+								<script>cecho("\n&lt;cyan&gt;[Combat] Commands:&lt;reset&gt;\n")
+			cecho("  &lt;white&gt;pt &lt;target&gt;&lt;reset&gt; — Set persistent target\n")
+			cecho("  &lt;white&gt;pt&lt;reset&gt;           — Clear target\n")
+			cecho("  &lt;white&gt;cr&lt;reset&gt;           — Combat rotation (class-specific)\n")
+			cecho("  &lt;white&gt;fin&lt;reset&gt;          — Finisher (class-specific)\n")
+			cecho("  &lt;white&gt;burst&lt;reset&gt;        — Burst damage (class-specific)\n")
+			cecho("  &lt;white&gt;nuke&lt;reset&gt;         — Nuke rotation (mage)\n")
+			cecho("  &lt;white&gt;aoe&lt;reset&gt;          — Area of effect (class-specific)\n")
+			cecho("  &lt;white&gt;gheal&lt;reset&gt;        — Group heal (cleric)\n")
+			local cls = aard.combat.current or "none"
+			cecho(string.format("  Current class: &lt;yellow&gt;%s&lt;reset&gt;\n", cls))
+			if cls == "psionicist" then
+			    cecho("  &lt;DeepSkyBlue&gt;Psionicist:&lt;reset&gt; lock psi heal mana panic prep prepbig\n")
+			    cecho("  &lt;DeepSkyBlue&gt;Psi config:&lt;reset&gt; psimode psistate autobuff automana bigbuffs psirebuff psibuffs\n")
+			end</script>
+								<command></command>
+								<packageName></packageName>
+								<regex>^chelp$</regex>
+							</Alias>
+						</AliasGroup>
+			<AliasGroup isActive="yes" isFolder="yes">
+				<name>leveling</name>
+				<packageName></packageName>
+				<script></script>
+				<Alias isActive="yes" isFolder="no">
+					<name>areaindex_add</name>
+					<script>-- T24: Area index maintenance
+local fullname = matches[2]
+local shortname = matches[3]
+local minlvl = tonumber(matches[4]) or 1
+local maxlvl = tonumber(matches[5]) or 201
+aard.areaInfo = aard.areaInfo or {}
+aard.areaInfo[fullname] = {zone = shortname, min = minlvl, max = maxlvl}
+-- Rebuild areaIndex
+if aard.buildAreaIndex then pcall(aard.buildAreaIndex) end
+cecho(string.format("\n&lt;green&gt;[AreaIndex]&lt;reset&gt; Added: %s (%s) lvl %d-%d\n", fullname, shortname, minlvl, maxlvl))
+-- Save custom entries
+local path = getMudletHomeDir().."/aardwolf/areaindex-custom.lua"
+aard.customAreaInfo = aard.customAreaInfo or {}
+aard.customAreaInfo[fullname] = {zone = shortname, min = minlvl, max = maxlvl}
+table.save(path, aard.customAreaInfo)</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^areaindex add (.+) (\w+) (\d+) (\d+)$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>areaindex_list</name>
+					<script>-- T24: List area index entries
+local filter = matches[2] and matches[2]:lower() or nil
+cecho("\n&lt;cyan&gt;[AreaIndex]&lt;reset&gt; Area List:\n")
+local count = 0
+if aard.areaInfo then
+    for name, info in pairs(aard.areaInfo) do
+        if not filter or name:lower():find(filter) or info.zone:lower():find(filter) then
+            cecho(string.format("  &lt;white&gt;%s&lt;reset&gt; (%s) lvl %d-%d\n", name, info.zone, info.min or 0, info.max or 0))
+            count = count + 1
+        end
+    end
+end
+cecho(string.format("&lt;dim_grey&gt;  %d entries%s&lt;reset&gt;\n", count, filter and " (filtered)" or ""))</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^areaindex list(?: (.+))?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>areaindex_lookup</name>
+					<script>-- T24: Lookup area by name or shortname
+local query = matches[2]:lower()
+cecho("\n&lt;cyan&gt;[AreaIndex]&lt;reset&gt; Lookup: "..matches[2].."\n")
+local found = false
+if aard.areaInfo then
+    for name, info in pairs(aard.areaInfo) do
+        if name:lower():find(query) or info.zone:lower():find(query) then
+            cecho(string.format("  &lt;white&gt;%s&lt;reset&gt; (zone: %s, lvl: %d-%d)\n", name, info.zone, info.min or 0, info.max or 0))
+            found = true
+        end
+    end
+end
+if not found then cecho("  &lt;yellow&gt;No matches found.&lt;reset&gt;\n") end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^areaindex lookup (.+)$</regex>
+				</Alias>
+			</AliasGroup>
+			<AliasGroup isActive="yes" isFolder="yes">
+				<name>itemDB</name>
+				<script></script>
+				<command></command>
+				<packageName></packageName>
+				<regex></regex>
+				<Alias isActive="yes" isFolder="no">
+					<name>inv_list</name>
+					<script>local slot = matches[2]
+if aard.itemDB then
+    aard.itemDB:listBySlot(slot)
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^inv list(?: (.+))?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>inv_compare</name>
+					<script>local keyword = matches[2]
+if keyword and aard.itemDB then
+    aard.itemDB:compare(keyword)
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^inv compare (.+)$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>inv_best</name>
+					<script>local slot = matches[2]
+if slot and aard.itemDB then
+    aard.itemDB:best(slot)
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^inv best (.+)$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>inv_covet</name>
+					<script>if aard.itemDB then
+    aard.itemDB:showWishlist()
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^inv covet$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>inv_covet_add</name>
+					<script>local keyword = matches[2]
+local priority = tonumber(matches[3]) or 5
+if keyword and aard.itemDB then
+    if not aard.itemDB.db then aard.itemDB:init() end
+    if aard.itemDB.db and aard.name then
+        db:add(aard.itemDB.db.wishlist, {
+            char_name = aard.name,
+            keyword = keyword,
+            priority = priority,
+            notes = "",
+            item_vnum = 0,
+        })
+        cecho(string.format("&lt;green&gt;[itemDB]&lt;reset&gt; Added to wishlist: %s (P%d)", keyword, priority))
+    end
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^inv covet add (.+?)(?:\s+(\d+))?$</regex>
+				</Alias>
+				<Alias isActive="yes" isFolder="no">
+					<name>inv_watch</name>
+					<script>local keyword = matches[2]
+if keyword and aard.itemDB then
+    if not aard.itemDB.db then aard.itemDB:init() end
+    if aard.itemDB.db and aard.name then
+        db:add(aard.itemDB.db.auction_watch, {
+            char_name = aard.name,
+            keyword = keyword,
+            max_bid = 0,
+            notify_only = 1,
+        })
+        cecho(string.format("&lt;green&gt;[itemDB]&lt;reset&gt; Auction watch added: %s", keyword))
+    end
+end</script>
+					<command></command>
+					<packageName></packageName>
+					<regex>^inv watch (.+)$</regex>
+				</Alias>
 			</AliasGroup>
 		</AliasGroup>
 	</AliasPackage>
@@ -4856,6 +6132,30 @@ end
 
 function round(n)
   return math.floor(n + 0.5)
+end
+
+-- T4: Stat Panel Widget
+function aard.updateStatPanel()
+    if not aard.gui.statPanel then
+        -- Lazy init: create stat panel on first call
+        aard.gui.statPanel = Geyser.Label:new({
+            name = "statPanel",
+            message = "",
+            fontSize = 9,
+            color = "#31363b",
+            fgColor = "white",
+        })
+        if GUIframe and GUIframe.addWindow then
+            GUIframe.addWindow(aard.gui.statPanel, "Stats", "topright")
+        end
+    end
+    if not gmcp.char.stats then return end
+    local s = gmcp.char.stats
+    aard.gui.statPanel:echo(string.format(
+        "&lt;b&gt;STR:%s INT:%s WIS:%s DEX:%s CON:%s LCK:%s | HR:%s DR:%s&lt;/b&gt;",
+        s.str or "?", s.int or "?", s.wis or "?", s.dex or "?",
+        s.con or "?", s.luck or "?", s.hr or "?", s.dr or "?"
+    ), "nocolor")
 end</script>
 			<eventHandlerList />
 				<Script isActive="yes" isFolder="no">
@@ -5007,6 +6307,13 @@ aard.configDefault = {
 ["snd_cpnoexp"]="on", -- Auto-noexp on last campaign mob
 ["snd_speed"]="run", -- walk|run movement mode
 ["snd_huntmode"]="single", -- single|auto hunt step mode
+["debug"]="off", -- on|off — gates verbose debug output
+["pup_report"]="on", -- on|off — master toggle for pup stat reporter
+["pup_maxgroup"]=5, -- max group size for pup reporter to fire
+["su_delay"]="0.4", -- seconds between spellup casts
+["su_enabled"]="on", -- master spellup toggle
+["inv_autoid"]="off", -- auto-send "id" on picked up items
+["inv_auction_notify"]="on", -- notify on auction_watch matches
 }
 
 --Automatically toggle noexp once your TNL is less than this amount on CP level +1
@@ -8557,6 +9864,102 @@ function aard.snd:createGUI()
     GUIframe.addWindow(self.gui.cpWindow, "Campaign", "bottomleft")
 end
 
+-- -------------------------------------------------------
+-- T8: Portal-Aware Runto
+-- -------------------------------------------------------
+
+aard.snd.portals = aard.snd.portals or {}
+
+function aard.snd:portalRunto(area)
+    if not area then
+        cecho("\n&lt;yellow&gt;[SnD]&lt;reset&gt; Usage: xrt &lt;area&gt;\n")
+        return
+    end
+    area = area:lower():match("^%s*(.-)%s*$")
+    -- Check snd_marks for a start room
+    if aard.config and aard.config.snd_marks then
+        local mark = aard.config.snd_marks[area]
+        if mark then
+            cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Using marked start room for %s\n", area))
+            gotoRoom(mark)
+            return
+        end
+    end
+    -- Check portal table
+    if self.portals[area] then
+        cecho(string.format("\n&lt;cyan&gt;[SnD]&lt;reset&gt; Using portal shortcut for %s\n", area))
+        send(self.portals[area])
+        return
+    end
+    -- Fallback to normal runto
+    send("runto " .. area)
+end
+
+-- -------------------------------------------------------
+-- T9: Auto-Hunt Loop (snd_huntmode = "auto")
+-- -------------------------------------------------------
+
+function aard.snd:autoHuntLoop()
+    if not aard.config or aard.config.snd_huntmode ~= "auto" then return end
+    if aard.state == 8 then
+        cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; Combat detected — auto-hunt stopped.\n")
+        self.autoHuntActive = false
+        return
+    end
+    if self.huntStatus == "found" then
+        cecho("\n&lt;green&gt;[SnD]&lt;reset&gt; Mob found! Auto-hunt complete.\n")
+        self.autoHuntActive = false
+        if aard.audioAlert then aard.audioAlert("Alert") end
+        return
+    end
+    if self.huntStatus == "lost" then
+        cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; Mob lost — auto-hunt stopped.\n")
+        self.autoHuntActive = false
+        return
+    end
+    -- Safety ceiling: max 50 steps
+    self.autoHuntSteps = (self.autoHuntSteps or 0) + 1
+    if self.autoHuntSteps &gt; 50 then
+        cecho("\n&lt;red&gt;[SnD]&lt;reset&gt; Auto-hunt safety limit (50 steps) reached. Stopping.\n")
+        self.autoHuntActive = false
+        self.autoHuntSteps = 0
+        return
+    end
+    if self.huntDir then
+        send(self.huntDir)
+        self.huntDir = nil
+        local cmd = string.format("hunt %d.%s", self.huntCount, self.lastMob)
+        tempTimer(0.5, function()
+            send(cmd)
+            tempTimer(1.0, function() aard.snd:autoHuntLoop() end)
+        end)
+    end
+end
+
+-- -------------------------------------------------------
+-- T10: Enhanced Where Response Processing
+-- -------------------------------------------------------
+
+function aard.snd:processWhereResult(line)
+    if not self.lastMob then return end
+    -- Parse: "mob_name is in Room Name (Area Name)."
+    local roomName, areaName = line:match("is in (.+) %((.+)%)%.")
+    if roomName and areaName then
+        local rooms = aard.searchRoomExact and aard.searchRoomExact(roomName) or {}
+        if rooms then
+            for vnum, _ in pairs(rooms) do
+                table.insert(self.results, {
+                    vnum = vnum,
+                    roomName = roomName,
+                    areaName = areaName,
+                    areaId = getRoomArea(vnum)
+                })
+                break
+            end
+        end
+    end
+end
+
 function aard.snd:updateGUI()
     if not self.gui then
         -- Lazy init: only create GUI when first needed
@@ -8612,6 +10015,1163 @@ end</script>
 			</Script>
 		</ScriptGroup>
 		<ScriptGroup isActive="yes" isFolder="yes">
+			<name>spellup</name>
+			<packageName></packageName>
+			<script></script>
+			<eventHandlerList />
+			<Script isActive="yes" isFolder="no">
+				<name>spellup_core</name>
+				<packageName></packageName>
+				<script>-- =============================================================
+-- Spellup Manager (Module 5)
+-- Self-buff list management, iteration engine, buff tracking
+-- =============================================================
+
+aard.spellup = aard.spellup or {}
+aard.spellup.list = {}
+aard.spellup.active = {}
+aard.spellup.activeByNumber = {}
+aard.spellup.running = false
+aard.spellup.paused = false
+
+-- SN-to-name mapping (verified from in-game slist output)
+aard.spellup.snToName = {
+    [71]  = "sanctuary",
+    [72]  = "shield",
+    [4]   = "armor",
+    [5]   = "bless",
+    [48]  = "fly",
+    [34]  = "detect invis",
+    [53]  = "haste",
+    [49]  = "frenzy",
+    [139] = "barkskin",
+    [105] = "combat mind",
+    [518] = "gaias revenge",
+    [432] = "rally",
+    [433] = "pure faith",
+    [414] = "party sanctuary",
+    [160] = "divine faith",
+    [119] = "flesh armor",
+    [121] = "inertial barrier",
+    [252] = "energy shield",
+    [135] = "thought shield",
+    [123] = "intellect fortress",
+    [112] = "displacement",
+    [258] = "accelerate",
+    [120] = "heighten senses",
+}
+
+aard.spellup.nameToSn = {}
+for sn, name in pairs(aard.spellup.snToName) do
+    aard.spellup.nameToSn[name] = sn
+end
+
+function aard.spellup:add(spell, minMana)
+    spell = spell:lower():match("^%s*(.-)%s*$")
+    minMana = tonumber(minMana) or 100
+    for _, entry in ipairs(self.list) do
+        if entry.spell == spell then
+            cecho(string.format("\n&lt;yellow&gt;[SU]&lt;reset&gt; %s already in spellup list.\n", spell))
+            return
+        end
+    end
+    table.insert(self.list, {spell = spell, selfOnly = true, minMana = minMana})
+    self:save()
+    cecho(string.format("\n&lt;green&gt;[SU]&lt;reset&gt; Added: %s (min mana: %d)\n", spell, minMana))
+end
+
+function aard.spellup:remove(spell)
+    spell = spell:lower():match("^%s*(.-)%s*$")
+    for i, entry in ipairs(self.list) do
+        if entry.spell == spell then
+            table.remove(self.list, i)
+            self:save()
+            cecho(string.format("\n&lt;green&gt;[SU]&lt;reset&gt; Removed: %s\n", spell))
+            return
+        end
+    end
+    cecho(string.format("\n&lt;yellow&gt;[SU]&lt;reset&gt; %s not found in spellup list.\n", spell))
+end
+
+function aard.spellup:show()
+    if #self.list == 0 then
+        cecho("\n&lt;yellow&gt;[SU]&lt;reset&gt; Spellup list empty. Use: su add &lt;spell&gt;\n")
+        return
+    end
+    cecho("\n&lt;cyan&gt;[SU] Spellup List:&lt;reset&gt;\n")
+    for i, entry in ipairs(self.list) do
+        local status = self.active[entry.spell] and "&lt;green&gt;ON " or "&lt;red&gt;OFF "
+        cecho(string.format("  [%d] %s%s&lt;reset&gt; (min mana: %d)\n", i, status, entry.spell, entry.minMana))
+    end
+end
+
+function aard.spellup:clear()
+    self.list = {}
+    self:save()
+    cecho("\n&lt;green&gt;[SU]&lt;reset&gt; Spellup list cleared.\n")
+end
+
+function aard.spellup:onAffectOn(sn, duration)
+    local name = self.snToName[sn]
+    if name then
+        self.active[name] = true
+        self.activeByNumber[sn] = {expires = os.clock() + (duration * 2), name = name}
+    end
+end
+
+function aard.spellup:onAffectOff(sn)
+    local name = self.snToName[sn]
+    if name then
+        self.active[name] = false
+        self.activeByNumber[sn] = nil
+        if aard.config and aard.config["su_enabled"] == "on" and aard.state ~= 8 and not self.running then
+            tempTimer(1.0, function() aard.spellup:run(false) end)
+        end
+    end
+end
+
+function aard.spellup:onRecoveryEnd(sn)
+    local name = self.snToName[sn]
+    if name then
+        cecho(string.format("\n&lt;cyan&gt;[SU]&lt;reset&gt; %s recovery ended — ready to recast.\n", name))
+    end
+end
+
+function aard.spellup:onBuffWearOff(buffName)
+    buffName = buffName:lower():match("^%s*(.-)%s*$")
+    if self.active[buffName] then
+        self.active[buffName] = false
+    end
+end
+
+function aard.spellup:run(force)
+    if aard.config and aard.config["su_enabled"] ~= "on" then
+        cecho("\n&lt;yellow&gt;[SU]&lt;reset&gt; Spellup disabled. Use: vconfig su_enabled on\n")
+        return
+    end
+    if self.running then return end
+    if aard.state == 8 then
+        cecho("\n&lt;red&gt;[SU]&lt;reset&gt; In combat — spellup deferred.\n")
+        self.paused = true
+        return
+    end
+    self.running = true
+    self:iterate(1, force)
+end
+
+function aard.spellup:iterate(index, force)
+    if index &gt; #self.list then
+        self.running = false
+        cecho("\n&lt;green&gt;[SU]&lt;reset&gt; Spellup complete.\n")
+        return
+    end
+    if aard.state == 8 then
+        self.running = false
+        self.paused = true
+        cecho("\n&lt;red&gt;[SU]&lt;reset&gt; Combat detected — spellup paused.\n")
+        return
+    end
+    local entry = self.list[index]
+    if not force and self.active[entry.spell] then
+        self:iterate(index + 1, force)
+        return
+    end
+    if aard.mp &lt; entry.minMana then
+        cecho(string.format("\n&lt;yellow&gt;[SU]&lt;reset&gt; Low mana for %s (need %d, have %d). Stopping.\n",
+            entry.spell, entry.minMana, aard.mp))
+        self.running = false
+        return
+    end
+    send("cast " .. entry.spell)
+    self.active[entry.spell] = true
+    local delay = tonumber(aard.config and aard.config["su_delay"] or "0.4") or 0.4
+    tempTimer(delay, function()
+        aard.spellup:iterate(index + 1, force)
+    end)
+end
+
+function aard.spellup:save()
+    if not aard.name or aard.name == "" then return end
+    local path = getMudletHomeDir() .. "/aardwolf/spellup-" .. aard.name .. ".lua"
+    table.save(path, self.list)
+end
+
+function aard.spellup:load()
+    if not aard.name or aard.name == "" then return end
+    local path = getMudletHomeDir() .. "/aardwolf/spellup-" .. aard.name .. ".lua"
+    if io.exists(path) then
+        table.load(path, self.list)
+        cecho(string.format("\n&lt;cyan&gt;[SU]&lt;reset&gt; Loaded %d spellup entries for %s.\n", #self.list, aard.name))
+    else
+        self:loadDefaults()
+    end
+end
+
+aard.spellup.classDefaults = {
+    [0] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy"},
+    [1] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy", "bless"},
+    [2] = {"armor", "shield", "fly", "sanctuary", "haste"},
+    [3] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy"},
+    [4] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy", "barkskin"},
+    [5] = {"armor", "shield", "fly", "sanctuary", "haste", "frenzy", "bless"},
+    [6] = {"flesh armor", "inertial barrier", "energy shield", "thought shield",
+           "intellect fortress", "displacement", "combat mind", "accelerate",
+           "heighten senses"},
+}
+
+function aard.spellup:loadDefaults(classId)
+    classId = classId or (aard.char and aard.char.class) or nil
+    if classId == nil then
+        cecho("\n&lt;yellow&gt;[SU]&lt;reset&gt; No class detected. Add spells manually: su add &lt;spell&gt;\n")
+        return
+    end
+    classId = tonumber(classId)
+    local defaults = self.classDefaults[classId]
+    if not defaults then return end
+    self.list = {}
+    for _, spell in ipairs(defaults) do
+        table.insert(self.list, {spell = spell, selfOnly = true, minMana = 100})
+    end
+    self:save()
+    cecho(string.format("\n&lt;green&gt;[SU]&lt;reset&gt; Loaded %d default spells for class %s.\n", #defaults, tostring(classId)))
+end</script>
+				<eventHandlerList />
+			</Script>
+			<Script isActive="yes" isFolder="no">
+				<name>spellup_events</name>
+				<packageName></packageName>
+				<script>function aard_spellup_onConnect()
+    send("tags spellups on", false)
+    tempTimer(3.0, function()
+        if aard.spellup then aard.spellup:load() end
+    end)
+end
+
+function aard_spellup_onStatus()
+    if aard.state == 3 and aard.spellup and aard.spellup.paused then
+        aard.spellup.paused = false
+        tempTimer(1.0, function() aard.spellup:run(false) end)
+    end
+end</script>
+				<eventHandlerList>
+					<string>inGame</string>
+					<string>gmcp.char.status</string>
+				</eventHandlerList>
+			</Script>
+		</ScriptGroup>
+		<ScriptGroup isActive="yes" isFolder="yes">
+						<name>combat</name>
+						<packageName></packageName>
+						<script>-- MODULE 6: Combat Helpers — Dispatch Architecture
+		-- Class IDs: Mage=0, Cleric=1, Thief=2, Warrior=3, Ranger=4, Paladin=5, Psionicist=6
+		aard.combat = aard.combat or {}
+		aard.combat.target = aard.combat.target or ""
+		aard.combat.current = aard.combat.current or nil
+
+		function aard.combat.load()
+		    local classMap = {
+		        [0] = "mage", [1] = "cleric", [2] = "thief",
+		        [3] = "warrior", [4] = "ranger", [5] = "paladin", [6] = "psionicist"
+		    }
+		    if not aard.char or not aard.char.class then return end
+		    local mod = classMap[aard.char.class]
+		    if mod then
+		        aard.combat.current = mod
+		        cecho(string.format("\n&lt;cyan&gt;[Combat]&lt;reset&gt; Class helper: %s\n", mod))
+		    end
+		end
+
+		function aard.combat.getTarget()
+		    local t = aard.combat.target
+		    if t and t ~= "" then return t end
+		    t = aard.snd and aard.snd.lastMob or nil
+		    if t and t ~= "" then return t end
+		    return nil
+		end
+
+		function aard.combat.requireTarget(label)
+		    local t = aard.combat.getTarget()
+		    if not t then
+		        cecho(string.format("\n&lt;yellow&gt;[Combat]&lt;reset&gt; No target set. Use: pt &lt;target&gt; (or hunt a mob)\n"))
+		        return nil
+		    end
+		    return t
+		end
+
+		function aard.combat.requireCombat()
+		    return aard.state == 8
+		end
+
+		function aard.combat.echo(msg, color)
+		    color = color or "cyan"
+		    cecho(string.format("\n&lt;%s&gt;[Combat]&lt;reset&gt; %s\n", color, msg))
+		end</script>
+						<eventHandlerList />
+						<Script isActive="yes" isFolder="no">
+							<name>combat_psionicist</name>
+							<packageName></packageName>
+							<script>-- T17: Psionicist Combat Helper — migrated from AardPsi
+		-- Full buff management, 3 modes, combat rotations, healing, mana recovery, panic escape
+		aard.combat.psionicist = aard.combat.psionicist or {}
+
+		local psi = aard.combat.psionicist
+
+		psi.state = psi.state or {
+		    autoBuff = true,
+		    autoMana = true,
+		    useBigBuffs = false,
+		    mode = "standard",
+		    lastActionAt = 0,
+		    lastAction = "",
+		}
+
+		psi.modes = {
+		    conserve = {
+		        manaMeditate = 45,
+		        manaCannibalize = 60,
+		        manaChannel = 75,
+		        reserveFloor = 500,
+		        bigBuffMin = 85,
+		    },
+		    standard = {
+		        manaMeditate = 35,
+		        manaCannibalize = 55,
+		        manaChannel = 70,
+		        reserveFloor = 350,
+		        bigBuffMin = 80,
+		    },
+		    aggressive = {
+		        manaMeditate = 25,
+		        manaCannibalize = 45,
+		        manaChannel = 65,
+		        reserveFloor = 250,
+		        bigBuffMin = 75,
+		    },
+		}
+
+		psi.buffState = psi.buffState or {
+		    ["flesh armor"] = false,
+		    ["inertial barrier"] = false,
+		    ["energy shield"] = false,
+		    ["thought shield"] = false,
+		    ["intellect fortress"] = false,
+		    ["displacement"] = false,
+		    ["combat mind"] = false,
+		    ["accelerate"] = false,
+		    ["heighten senses"] = false,
+		    ["globe of invulnerability"] = false,
+		    ["holy mirror"] = false,
+		    ["ectoplasmic form"] = false,
+		    ["lightspeed"] = false,
+		}
+
+		psi.buffCosts = {
+		    ["flesh armor"] = 50,
+		    ["inertial barrier"] = 20,
+		    ["energy shield"] = 120,
+		    ["thought shield"] = 25,
+		    ["intellect fortress"] = 45,
+		    ["displacement"] = 35,
+		    ["combat mind"] = 50,
+		    ["accelerate"] = 30,
+		    ["heighten senses"] = 10,
+		    ["globe of invulnerability"] = 200,
+		    ["holy mirror"] = 120,
+		    ["ectoplasmic form"] = 40,
+		    ["lightspeed"] = 50,
+		    ["channel energy"] = 80,
+		    ["psychic healing"] = 15,
+		    ["cell adjustment"] = 15,
+		}
+
+		psi.coreBuffs = {
+		    "flesh armor", "inertial barrier", "energy shield",
+		    "thought shield", "intellect fortress", "displacement",
+		    "combat mind", "accelerate", "heighten senses",
+		}
+
+		psi.bigBuffs = {
+		    "globe of invulnerability", "holy mirror",
+		    "ectoplasmic form", "lightspeed",
+		}
+
+		psi.buffWearoffPatterns = {
+		    ["flesh armor"] = {"flesh armor wears off"},
+		    ["inertial barrier"] = {"inertial barrier fades"},
+		    ["energy shield"] = {"energy shield flickers and dies", "energy shield fades"},
+		    ["thought shield"] = {"thought shield fades"},
+		    ["intellect fortress"] = {"intellect fortress fades"},
+		    ["displacement"] = {"displacement fades", "no longer displaced"},
+		    ["combat mind"] = {"combat mind fades"},
+		    ["accelerate"] = {"no longer feel accelerated", "accelerate wears off"},
+		    ["heighten senses"] = {"heightened senses fade", "heighten senses fades"},
+		    ["globe of invulnerability"] = {"globe of invulnerability fades", "globe fades"},
+		    ["holy mirror"] = {"holy mirror shatters", "holy mirror fades"},
+		    ["ectoplasmic form"] = {"ectoplasmic form fades", "no longer ectoplasmic"},
+		    ["lightspeed"] = {"lightspeed fades", "no longer moving at lightspeed"},
+		}
+
+		function psi.currentMode()
+		    return psi.modes[psi.state.mode] or psi.modes.standard
+		end
+
+		function psi.hpPct()
+		    return math.floor((aard.hp / math.max(1, aard.maxhp)) * 100)
+		end
+
+		function psi.manaPct()
+		    return math.floor((aard.mp / math.max(1, aard.maxmp)) * 100)
+		end
+
+		function psi.isActiveState()
+		    local s = tonumber(aard.state or 0) or 0
+		    return s == 3 or s == 8 or s == 11 or s == 12
+		end
+
+		function psi.readyToAct(minDelay)
+		    minDelay = minDelay or 1.2
+		    return (os.clock() - (psi.state.lastActionAt or 0)) &gt;= minDelay
+		end
+
+		function psi.recordAction(label)
+		    psi.state.lastActionAt = os.clock()
+		    psi.state.lastAction = label or ""
+		end
+
+		function psi.safeSend(cmd, label)
+		    if not psi.isActiveState() then return false end
+		    if not psi.readyToAct() then return false end
+		    send(cmd)
+		    psi.recordAction(label or cmd)
+		    return true
+		end
+
+		function psi.canAfford(spell, reserve)
+		    local cost = psi.buffCosts[spell] or 0
+		    reserve = reserve or 0
+		    return aard.mp &gt;= (cost + reserve)
+		end
+
+		function psi.cast(spell, target)
+		    local cmd = "cast " .. spell
+		    if target and target ~= "" then
+		        cmd = cmd .. " " .. target
+		    end
+		    return psi.safeSend(cmd, "cast:" .. spell)
+		end
+
+		function psi.markBuff(spell, active)
+		    if psi.buffState[spell] ~= nil then
+		        psi.buffState[spell] = active and true or false
+		    end
+		end
+
+		function psi.markBuffLost(spell)
+		    psi.markBuff(spell, false)
+		    aard.combat.echo("Lost buff: " .. spell, "orange")
+		end
+
+		function psi.resetBuffs(value)
+		    for spell, _ in pairs(psi.buffState) do
+		        psi.buffState[spell] = value and true or false
+		    end
+		end
+
+		function psi.nextMissing(buffList)
+		    for _, spell in ipairs(buffList) do
+		        if psi.buffState[spell] == false then
+		            return spell
+		        end
+		    end
+		    return nil
+		end
+
+		function psi.rebuffCore(force)
+		    if not force and not psi.state.autoBuff then return false end
+		    if aard.state == 8 then return false end
+		    local reserve = psi.currentMode().reserveFloor
+		    local spell = psi.nextMissing(psi.coreBuffs)
+		    if not spell then return false end
+		    if not psi.canAfford(spell, reserve) then return false end
+		    local ok = psi.cast(spell)
+		    if ok then
+		        psi.markBuff(spell, true)
+		        aard.combat.echo("Rebuffing: " .. spell)
+		    end
+		    return ok
+		end
+
+		function psi.rebuffBig(force)
+		    if not psi.state.useBigBuffs then return false end
+		    if not force and not psi.state.autoBuff then return false end
+		    if aard.state == 8 then return false end
+		    local mode = psi.currentMode()
+		    if psi.manaPct() &lt; mode.bigBuffMin then return false end
+		    local spell = psi.nextMissing(psi.bigBuffs)
+		    if not spell then return false end
+		    if not psi.canAfford(spell, mode.reserveFloor) then return false end
+		    local ok = psi.cast(spell)
+		    if ok then
+		        psi.markBuff(spell, true)
+		        aard.combat.echo("Rebuffing big buff: " .. spell)
+		    end
+		    return ok
+		end
+
+		function psi.emergencyHeal()
+		    local hpPct = psi.hpPct()
+		    local manaPct = psi.manaPct()
+		    if hpPct &lt;= 35 and psi.canAfford("psychic healing", 0) then
+		        return psi.safeSend("cast psychic healing", "psychic healing")
+		    end
+		    if hpPct &lt;= 55 and psi.canAfford("cell adjustment", 0) then
+		        return psi.safeSend("cast cell adjustment", "cell adjustment")
+		    end
+		    if manaPct &lt;= 20 and hpPct &gt;= 65 then
+		        return psi.safeSend("cannibalize", "cannibalize")
+		    end
+		    return false
+		end
+
+		function psi.manaRecover()
+		    if not psi.state.autoMana then return false end
+		    if aard.state == 8 then return false end
+		    local mode = psi.currentMode()
+		    local hpPct = psi.hpPct()
+		    local manaPct = psi.manaPct()
+		    if manaPct &lt;= mode.manaMeditate then
+		        return psi.safeSend("meditate", "meditate")
+		    end
+		    if manaPct &lt;= mode.manaCannibalize and hpPct &gt;= 70 then
+		        return psi.safeSend("cannibalize", "cannibalize")
+		    end
+		    if manaPct &lt;= mode.manaChannel and psi.canAfford("channel energy", 0) then
+		        return psi.safeSend("cast channel energy", "channel energy")
+		    end
+		    return false
+		end
+
+		function psi.combatSafety()
+		    if aard.state ~= 8 then return false end
+		    if psi.emergencyHeal() then return true end
+		    local reserve = psi.currentMode().reserveFloor
+		    if psi.buffState["energy shield"] == false and psi.canAfford("energy shield", reserve) then
+		        if psi.cast("energy shield") then
+		            psi.markBuff("energy shield", true)
+		            return true
+		        end
+		    end
+		    if psi.buffState["displacement"] == false and psi.canAfford("displacement", reserve) then
+		        if psi.cast("displacement") then
+		            psi.markBuff("displacement", true)
+		            return true
+		        end
+		    end
+		    return false
+		end
+
+		function psi.tick()
+		    if aard.combat.current ~= "psionicist" then return end
+		    if not psi.isActiveState() then return end
+		    if psi.combatSafety() then return end
+		    if psi.manaRecover() then return end
+		    if psi.rebuffCore(false) then return end
+		    if psi.rebuffBig(false) then return end
+		end
+
+		function psi.setMode(mode)
+		    mode = tostring(mode or ""):lower()
+		    if not psi.modes[mode] then
+		        aard.combat.echo("Unknown mode. Use conserve, standard, or aggressive.", "red")
+		        return
+		    end
+		    psi.state.mode = mode
+		    aard.combat.echo("Mode set to " .. mode .. ".", "green")
+		end
+
+		function psi.toggle(flag)
+		    if flag == "autobuff" then
+		        psi.state.autoBuff = not psi.state.autoBuff
+		        aard.combat.echo("AutoBuff = " .. tostring(psi.state.autoBuff), "green")
+		    elseif flag == "automana" then
+		        psi.state.autoMana = not psi.state.autoMana
+		        aard.combat.echo("AutoMana = " .. tostring(psi.state.autoMana), "green")
+		    elseif flag == "bigbuffs" then
+		        psi.state.useBigBuffs = not psi.state.useBigBuffs
+		        aard.combat.echo("Big buffs = " .. tostring(psi.state.useBigBuffs), "green")
+		    end
+		end
+
+		function psi.showStatus()
+		    aard.combat.echo(string.format(
+		        "Mode=%s | AutoBuff=%s | AutoMana=%s | BigBuffs=%s | HP=%d%% | Mana=%d%% | State=%s | Target=%s",
+		        psi.state.mode,
+		        tostring(psi.state.autoBuff),
+		        tostring(psi.state.autoMana),
+		        tostring(psi.state.useBigBuffs),
+		        psi.hpPct(), psi.manaPct(),
+		        tostring(aard.state),
+		        aard.combat.getTarget() or "-"
+		    ), "LightSkyBlue")
+		end
+
+		-- Start tick timer for auto-management (2.5s cycle)
+		if psi._tickTimerId then killTimer(psi._tickTimerId) end
+		psi._tickTimerId = tempTimer(2.5, function() psi.tick() end, true)</script>
+							<eventHandlerList />
+						</Script>
+						<Script isActive="yes" isFolder="no">
+							<name>combat_warrior</name>
+							<packageName></packageName>
+							<script>-- T18: Warrior Combat Helper (Class 3)
+		aard.combat.warrior = aard.combat.warrior or {}
+
+		local war = aard.combat.warrior
+
+		-- Key Abilities (verified from in-game help output)
+		war.abilities = {
+		    hammerswing = { level = 0, cmd = "hammerswing", type = "skill", note = "Blacksmith subclass only, area attack" },
+		    deathblow   = { level = 0, cmd = nil,           type = "passive", note = "Primary warrior only, auto-triggers" },
+		    berserk     = { level = 0, cmd = "berserk",     type = "enhancement" },
+		    bash        = { level = 0, cmd = "bash",        type = "skill" },
+		}
+
+		function war.rotation(target)
+		    if not aard.combat.requireCombat() then
+		        aard.combat.echo("Not in combat.", "yellow")
+		        return
+		    end
+		    local t = target or aard.combat.requireTarget("cr")
+		    if not t then return end
+		    send(aard.config["attack1"] .. " " .. t)
+		    tempTimer(0.3, function() send("bash " .. t) end)
+		end
+
+		function war.finisher(target)
+		    local t = target or aard.combat.requireTarget("fin")
+		    if not t then return end
+		    send("berserk")
+		    tempTimer(0.3, function() send(aard.config["attack1"] .. " " .. t) end)
+		end</script>
+							<eventHandlerList />
+						</Script>
+						<Script isActive="yes" isFolder="no">
+							<name>combat_mage</name>
+							<packageName></packageName>
+							<script>-- T19: Mage Combat Helper (Class 0)
+		aard.combat.mage = aard.combat.mage or {}
+
+		local mag = aard.combat.mage
+
+		-- Key Abilities (verified from AardWiki)
+		mag.abilities = {
+		    dispel    = { level = 30, cmd = "cast 'dispel magic'",   type = "spell" },
+		    fireball  = { level = 38, cmd = "cast 'fireball'",       type = "spell" },
+		    lightning = { level = 52, cmd = "cast 'lightning bolt'",  type = "spell" },
+		    acid      = { level = 62, cmd = "cast 'acid blast'",     type = "spell" },
+		}
+
+		function mag.rotation(target)
+		    if not aard.combat.requireCombat() then
+		        aard.combat.echo("Not in combat.", "yellow")
+		        return
+		    end
+		    local t = target or aard.combat.requireTarget("cr")
+		    if not t then return end
+		    send("cast 'fireball' " .. t)
+		    tempTimer(0.3, function() send("cast 'acid blast' " .. t) end)
+		end
+
+		function mag.nuke(target)
+		    local t = target or aard.combat.requireTarget("nuke")
+		    if not t then return end
+		    send("cast 'dispel magic' " .. t)
+		    tempTimer(0.3, function() send("cast 'lightning bolt' " .. t) end)
+		    tempTimer(0.6, function() send("cast 'acid blast' " .. t) end)
+		end</script>
+							<eventHandlerList />
+						</Script>
+						<Script isActive="yes" isFolder="no">
+							<name>combat_cleric</name>
+							<packageName></packageName>
+							<script>-- T20: Cleric Combat Helper (Class 1)
+		aard.combat.cleric = aard.combat.cleric or {}
+
+		local clr = aard.combat.cleric
+
+		-- Key Abilities (verified from AardWiki)
+		clr.abilities = {
+		    holyword  = { level = 160, cmd = "cast 'holy word'",        type = "spell" },
+		    finger    = { level = 182, cmd = "cast 'finger of death'",  type = "spell" },
+		    voice     = { level = 189, cmd = "cast 'voice of god'",     type = "spell" }, -- UNVERIFIED command
+		    heal      = { level = 136, cmd = "cast 'healing touch'",    type = "spell" },
+		    sanctuary = { level = 45,  cmd = "cast 'sanctuary'",        type = "spell" },
+		    rally     = { level = 77,  cmd = "cast 'rally'",            type = "spell" },
+		    purefaith = { level = 90,  cmd = "cast 'pure faith'",       type = "spell" },
+		    partysanc = { level = 121, cmd = "cast 'party sanctuary'",  type = "spell" },
+		}
+
+		function clr.rotation(target)
+		    if not aard.combat.requireCombat() then
+		        aard.combat.echo("Not in combat.", "yellow")
+		        return
+		    end
+		    local t = target or aard.combat.requireTarget("cr")
+		    if not t then return end
+		    send("cast 'holy word' " .. t)
+		    tempTimer(0.3, function() send("cast 'finger of death' " .. t) end)
+		end
+
+		function clr.gheal(target)
+		    local t = target or "self" -- UNVERIFIED default
+		    send("cast 'healing touch' " .. t)
+		    tempTimer(0.3, function() send("cast 'group heal'") end) -- UNVERIFIED command
+		end</script>
+							<eventHandlerList />
+						</Script>
+						<Script isActive="yes" isFolder="no">
+							<name>combat_thief</name>
+							<packageName></packageName>
+							<script>-- T21: Thief Combat Helper (Class 2)
+		aard.combat.thief = aard.combat.thief or {}
+
+		local thf = aard.combat.thief
+
+		-- Key Abilities (verified from AardWiki)
+		thf.abilities = {
+		    backstab = { level = 70,  cmd = "backstab",  type = "skill" }, -- enhanced backstab
+		    spiral   = { level = 181, cmd = "spiral",     type = "skill" }, -- no-fail, max 7 hits
+		    circle   = { level = 1,   cmd = "circle",     type = "skill" }, -- UNVERIFIED level
+		    envenom  = { level = 36,  cmd = "envenom",    type = "skill" },
+		}
+
+		-- Spiral hit table (verified from AardWiki):
+		-- DEX 0-49=1hit, 50-149=2, 150-299=3, 300+=5
+		-- LUCK 0-149=+0, 150-299=+1, 300+=+2
+		-- Max 7 hits at DEX&gt;=300 + LUCK&gt;=300
+
+		function thf.rotation(target)
+		    if not aard.combat.requireCombat() then
+		        aard.combat.echo("Not in combat.", "yellow")
+		        return
+		    end
+		    local t = target or aard.combat.requireTarget("cr")
+		    if not t then return end
+		    send("backstab " .. t)
+		    tempTimer(0.3, function() send("circle " .. t) end)
+		end
+
+		function thf.burst(target)
+		    local t = target or aard.combat.requireTarget("burst")
+		    if not t then return end
+		    send("backstab " .. t)
+		    tempTimer(0.3, function() send("spiral " .. t) end)
+		end</script>
+							<eventHandlerList />
+						</Script>
+						<Script isActive="yes" isFolder="no">
+							<name>combat_ranger</name>
+							<packageName></packageName>
+							<script>-- T22: Ranger Combat Helper (Class 4)
+		aard.combat.ranger = aard.combat.ranger or {}
+
+		local rng = aard.combat.ranger
+
+		-- Key Abilities (verified from AardWiki)
+		rng.abilities = {
+		    lightning = { level = 99, cmd = "cast 'call lightning'", type = "spell" },
+		    firestorm = { level = 44, cmd = "cast 'fire storm'",    type = "spell" },
+		    icestorm  = { level = 59, cmd = "cast 'ice storm'",     type = "spell" },
+		    gaias     = { level = 10, cmd = "cast 'gaias revenge'",  type = "spell" }, -- spellup
+		    skin      = { level = 35, cmd = "skin",                  type = "skill" }, -- corpse skinning
+		}
+
+		function rng.rotation(target)
+		    if not aard.combat.requireCombat() then
+		        aard.combat.echo("Not in combat.", "yellow")
+		        return
+		    end
+		    local t = target or aard.combat.requireTarget("cr")
+		    if not t then return end
+		    send("cast 'call lightning' " .. t)
+		    tempTimer(0.3, function() send("cast 'fire storm' " .. t) end)
+		end
+
+		function rng.aoe()
+		    send("cast 'fire storm'")
+		    tempTimer(0.3, function() send("cast 'ice storm'") end)
+		end</script>
+							<eventHandlerList />
+						</Script>
+						<Script isActive="yes" isFolder="no">
+							<name>combat_paladin</name>
+							<packageName></packageName>
+							<script>-- T23: Paladin Combat Helper (Class 5)
+		aard.combat.paladin = aard.combat.paladin or {}
+
+		local pal = aard.combat.paladin
+
+		-- Key Abilities (verified from AardWiki)
+		pal.abilities = {
+		    holyfury    = { level = 9,   cmd = "cast 'holy fury'",    type = "spell" },
+		    divinefaith = { level = 34,  cmd = "cast 'divine faith'", type = "spell" }, -- spellup
+		    sanctuary   = { level = 55,  cmd = "cast 'sanctuary'",    type = "spell" },
+		    terminate   = { level = 0,   cmd = "cast terminate",       type = "spell" }, -- instakill at 15%-1% HP (verified), no target needed
+		    holyword    = { level = 151, cmd = "cast 'holy word'",     type = "spell" },
+		    apocalypse  = { level = 182, cmd = "cast 'apocalypse'",    type = "spell" }, -- massive AoE
+		}
+
+		function pal.rotation(target)
+		    if not aard.combat.requireCombat() then
+		        aard.combat.echo("Not in combat.", "yellow")
+		        return
+		    end
+		    local t = target or aard.combat.requireTarget("cr")
+		    if not t then return end
+		    send("cast 'holy fury' " .. t)
+		    tempTimer(0.3, function() send("cast 'holy word' " .. t) end)
+		end
+
+		function pal.finisher(target)
+		    local t = target or aard.combat.requireTarget("fin")
+		    if not t then return end
+		    if aard.epct &gt; 0 and aard.epct &gt; 15 then
+		        aard.combat.echo(string.format("Enemy at %d%% — terminate works best at &lt;=15%%", aard.epct), "yellow")
+		    end
+		    send("cast terminate")
+		end</script>
+							<eventHandlerList />
+						</Script>
+						<Script isActive="yes" isFolder="no">
+							<name>combat_dispatch</name>
+							<packageName></packageName>
+							<script>-- Combat Dispatch: routes cr/fin/burst/aoe to the current class module
+		function aard.combat.dispatch(action, target)
+		    local cls = aard.combat.current
+		    if not cls then
+		        aard.combat.echo("No class loaded. Ensure GMCP char.base is received.", "yellow")
+		        return
+		    end
+		    local mod = aard.combat[cls]
+		    if not mod then
+		        aard.combat.echo("No combat module for class: " .. cls, "yellow")
+		        return
+		    end
+
+		    if action == "cr" then
+		        if mod.rotation then mod.rotation(target)
+		        else aard.combat.echo(cls .. " has no rotation defined.", "yellow") end
+		    elseif action == "fin" then
+		        if mod.finisher then mod.finisher(target)
+		        else aard.combat.echo(cls .. " has no finisher defined.", "yellow") end
+		    elseif action == "burst" then
+		        if mod.burst then mod.burst(target)
+		        else aard.combat.echo(cls .. " has no burst defined.", "yellow") end
+		    elseif action == "nuke" then
+		        if mod.nuke then mod.nuke(target)
+		        else aard.combat.echo(cls .. " has no nuke defined.", "yellow") end
+		    elseif action == "aoe" then
+		        if mod.aoe then mod.aoe(target)
+		        else aard.combat.echo(cls .. " has no AoE defined.", "yellow") end
+		    elseif action == "gheal" then
+		        if mod.gheal then mod.gheal(target)
+		        else aard.combat.echo(cls .. " has no group heal defined.", "yellow") end
+		    else
+		        aard.combat.echo("Unknown action: " .. tostring(action), "yellow")
+		    end
+		end</script>
+							<eventHandlerList />
+						</Script>
+					</ScriptGroup>
+		<ScriptGroup isActive="yes" isFolder="yes">
+			<name>itemDB</name>
+			<packageName></packageName>
+			<script></script>
+			<eventHandlerList />
+			<Script isActive="yes" isFolder="no">
+				<name>itemDB_core</name>
+				<packageName></packageName>
+				<script>-- =============================================================
+-- Inventory Management (Module 8)
+-- SQLite item database, identify parser, equipment tracking
+-- =============================================================
+
+aard.itemDB = aard.itemDB or {}
+aard.itemDB.parsing = false
+aard.itemDB.parseLines = {}
+aard.itemDB.eqParsing = false
+aard.itemDB.eqLines = {}
+
+-- ===================== Database Init =====================
+
+function aard.itemDB:init()
+    if self.db then return end
+    self.db = db:create("aardwolf_items", {
+        items = {
+            vnum = 0,
+            name = "",
+            type = "",
+            wearslot = "",
+            level = 0,
+            weight = 0,
+            stats = "",
+            flags = "",
+            enchant_stats = "",
+            last_seen = "",
+            source = "",
+            _unique = {"vnum"},
+        },
+        equipment = {
+            char_name = "",
+            slot = "",
+            item_vnum = 0,
+            _unique = {"char_name", "slot"},
+        },
+        wishlist = {
+            char_name = "",
+            item_vnum = 0,
+            keyword = "",
+            priority = 0,
+            notes = "",
+        },
+        auction_watch = {
+            char_name = "",
+            keyword = "",
+            max_bid = 0,
+            notify_only = 1,
+        },
+    })
+    if self.db then
+        aard.log:info("itemDB initialized.")
+    end
+end
+
+-- ===================== Identify Parser =====================
+
+function aard.itemDB:startParse()
+    self.parsing = true
+    self.parseLines = {}
+end
+
+function aard.itemDB:addParseLine(line)
+    if not self.parsing then return end
+    table.insert(self.parseLines, line)
+end
+
+function aard.itemDB:endParse()
+    if not self.parsing then return end
+    self.parsing = false
+    local item = self:parseIdentifyBlock(self.parseLines)
+    if item and item.name and item.name ~= "" then
+        self:saveItem(item)
+        cecho(string.format("&amp;lt;green&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Saved: %s (vnum: %s)", item.name, tostring(item.vnum or "?")))
+    end
+    self.parseLines = {}
+end
+
+function aard.itemDB:parseIdentifyBlock(lines)
+    local item = {}
+    item.stat_mods = {}
+    for _, line in ipairs(lines) do
+        -- Parse tag-format lines (Key:value) — verified from game output
+        local tkey, tval = line:match("^(%w[%w ]-)%s*:%s*(.+)$")
+        if tkey and tval and not line:match("^|") then
+            tval = tval:match("^%s*(.-)%s*$")
+            local tk = tkey:lower()
+            if tk == "name" then item.name = tval
+            elseif tk == "id" then item.vnum = tonumber(tval) or 0
+            elseif tk == "type" then item.type = tval
+            elseif tk == "worn" then item.wearslot = tval
+            elseif tk == "wearable" then item.wearslot = item.wearslot or tval
+            elseif tk == "level" then item.level = tonumber(tval) or 0
+            elseif tk == "weight" then item.weight = tonumber(tval) or 0
+            elseif tk == "worth" then item.worth = tonumber(tval) or 0
+            elseif tk == "material" then item.material = tval
+            elseif tk == "flags" then item.flags = tval
+            elseif tk == "weapon type" then item.weapon_type = tval
+            elseif tk == "average dam" then item.avg_dam = tonumber(tval) or 0
+            else
+                local statval = tonumber(tval)
+                if statval then
+                    item.stat_mods[tk] = statval
+                end
+            end
+        end
+        -- Fallback: parse boxed Keywords line (no tag equivalent)
+        local kw = line:match("^| Keywords%s+:%s*(.-)%s*|?$")
+        if kw then item.keywords = kw:match("^%s*(.-)%s*$") end
+        -- Fallback: parse boxed Score line (no tag equivalent)
+        local sc = line:match("^| Score%s+:%s*(.-)%s*|?$")
+        if sc then item.score = tonumber(sc:match("^%s*(.-)%s*$")) or 0 end
+    end
+    -- Serialize stat_mods to stats string
+    if next(item.stat_mods) then
+        local parts = {}
+        for k, v in pairs(item.stat_mods) do
+            table.insert(parts, k .. ":" .. tostring(v))
+        end
+        item.stats = table.concat(parts, ", ")
+    end
+    return item
+end
+
+function aard.itemDB:saveItem(item)
+    if not self.db then self:init() end
+    if not self.db then return end
+    db:add(self.db.items, {
+        vnum = item.vnum or 0,
+        name = item.name or "",
+        type = item.type or "",
+        wearslot = item.wearslot or "",
+        level = item.level or 0,
+        weight = item.weight or 0,
+        stats = item.stats or "",
+        flags = item.flags or "",
+        enchant_stats = item.enchant_stats or "",
+        last_seen = os.date("%Y-%m-%d %H:%M:%S"),
+        source = item.source or "identify",
+    })
+end
+
+-- ===================== Equipment Parser =====================
+
+function aard.itemDB:startEqParse()
+    self.eqParsing = true
+    self.eqLines = {}
+end
+
+function aard.itemDB:addEqLine(line)
+    if not self.eqParsing then return end
+    table.insert(self.eqLines, line)
+end
+
+function aard.itemDB:endEqParse()
+    if not self.eqParsing then return end
+    self.eqParsing = false
+    if not self.db then self:init() end
+    if not self.db or not aard.name then return end
+    for _, line in ipairs(self.eqLines) do
+        local slot, itemName = line:match("^%[ (.+?)%s+%]: (.+)$")
+        if slot and itemName and not itemName:match("^&amp;lt; empty &amp;gt;") then
+            slot = slot:match("^%s*(.-)%s*$")
+            itemName = itemName:match("^%s*(.-)%s*$")
+            db:add(self.db.equipment, {
+                char_name = aard.name,
+                slot = slot,
+                item_vnum = 0,
+            })
+        end
+    end
+    self.eqLines = {}
+end
+
+-- ===================== Inventory Commands =====================
+
+function aard.itemDB:listBySlot(slot)
+    if not self.db then self:init() end
+    if not self.db then
+        cecho("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Database not available.")
+        return
+    end
+    local results
+    if slot and slot ~= "" then
+        results = db:fetch(self.db.items, db:eq(self.db.items.wearslot, slot))
+    else
+        results = db:fetch(self.db.items)
+    end
+    if not results or #results == 0 then
+        cecho(string.format("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; No items%s.", slot and (" for slot: " .. slot) or ""))
+        return
+    end
+    cecho(string.format("&amp;lt;cyan&amp;gt;[itemDB] Items%s:&amp;lt;reset&amp;gt;", slot and (" [" .. slot .. "]") or ""))
+    for _, item in ipairs(results) do
+        cecho(string.format("  &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; (L%d) [%s] %s",
+            item.name, item.level, item.wearslot, item.stats or ""))
+    end
+end
+
+function aard.itemDB:compare(keyword)
+    if not self.db then self:init() end
+    if not self.db then return end
+    local results = db:fetch(self.db.items, db:like(self.db.items.name, "%" .. keyword .. "%"))
+    if not results or #results == 0 then
+        cecho(string.format("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; No items matching: %s", keyword))
+        return
+    end
+    cecho(string.format("&amp;lt;cyan&amp;gt;[itemDB] Compare: %s&amp;lt;reset&amp;gt;", keyword))
+    for _, item in ipairs(results) do
+        cecho(string.format("  &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; L%d [%s] Stats: %s",
+            item.name, item.level, item.wearslot, item.stats or "none"))
+    end
+end
+
+function aard.itemDB:best(slot)
+    if not self.db then self:init() end
+    if not self.db then return end
+    if not slot or slot == "" then
+        cecho("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Usage: inv best &amp;lt;slot&amp;gt;")
+        return
+    end
+    local results = db:fetch(self.db.items, db:eq(self.db.items.wearslot, slot))
+    if not results or #results == 0 then
+        cecho(string.format("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; No items for slot: %s", slot))
+        return
+    end
+    -- Sort by level descending as a proxy for quality
+    table.sort(results, function(a, b) return a.level &amp;gt; b.level end)
+    cecho(string.format("&amp;lt;cyan&amp;gt;[itemDB] Best for %s:&amp;lt;reset&amp;gt;", slot))
+    for i = 1, math.min(5, #results) do
+        local item = results[i]
+        cecho(string.format("  %d. &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; L%d Stats: %s",
+            i, item.name, item.level, item.stats or "none"))
+    end
+end
+
+function aard.itemDB:showWishlist()
+    if not self.db then self:init() end
+    if not self.db or not aard.name then return end
+    local results = db:fetch(self.db.wishlist, db:eq(self.db.wishlist.char_name, aard.name))
+    if not results or #results == 0 then
+        cecho("&amp;lt;yellow&amp;gt;[itemDB]&amp;lt;reset&amp;gt; Wishlist empty.")
+        return
+    end
+    cecho("&amp;lt;cyan&amp;gt;[itemDB] Wishlist:&amp;lt;reset&amp;gt;")
+    for _, entry in ipairs(results) do
+        cecho(string.format("  &amp;lt;white&amp;gt;%s&amp;lt;reset&amp;gt; (P%d) %s",
+            entry.keyword, entry.priority, entry.notes or ""))
+    end
+end
+
+function aard.itemDB:checkAuction(keyword, price)
+    if not self.db or not aard.name then return end
+    if aard.config and aard.config["inv_auction_notify"] ~= "on" then return end
+    local watches = db:fetch(self.db.auction_watch, db:eq(self.db.auction_watch.char_name, aard.name))
+    if not watches then return end
+    keyword = keyword:lower()
+    for _, watch in ipairs(watches) do
+        if keyword:find(watch.keyword:lower()) then
+            cecho(string.format("&amp;lt;green&amp;gt;[itemDB]&amp;lt;reset&amp;gt; AUCTION MATCH: %s (watching: %s), keyword, watch.keyword))
+            if aard.audioAlert then aard.audioAlert("Alert") end
+        end
+    end
+end</script>
+				<eventHandlerList />
+			</Script>
+			<Script isActive="yes" isFolder="no">
+				<name>itemDB_events</name>
+				<packageName></packageName>
+				<script>-- itemDB connection handler
+function aard_itemDB_onConnect()
+    tempTimer(5.0, function()
+        if aard.itemDB then aard.itemDB:init() end
+    end)
+end</script>
+				<eventHandlerList>
+					<string>inGame</string>
+				</eventHandlerList>
+			</Script>
+		</ScriptGroup>
+		<ScriptGroup isActive="yes" isFolder="yes">
 			<name>gmcp</name>
 				<packageName></packageName>
 				<script></script>
@@ -8654,12 +11214,12 @@ end
 
 function chanpEcho(chan,msg)
 	decho(chan,msg.."\n")
-	decho("Private",msg .. "\n")--send a copy to "Private" tab
-	decho("All",msg .. "\n")--send a copy to "All" tab
+	decho("Private",msg .. "\n") --send a copy to "Private" tab
+	decho("All",msg .. "\n") --send a copy to "All" tab
 	local atab = GUIframe.configs.activeLast
 	if atab ~= chan and atab ~= "Private" and atab ~= "All" then
-		GUIframe.configs.tabsToBlink[chan] = true--set the tab to be blinked
-		GUIframe.configs.tabsToBlink["Private"] = true--set the tab to be blinked
+		GUIframe.configs.tabsToBlink[chan] = true --set the tab to be blinked
+		GUIframe.configs.tabsToBlink["Private"] = true --set the tab to be blinked
 	end
 	if not string.find(msg,gmcp.char.base.name..": ") then
     aard.audioAlert(chan)
@@ -8686,7 +11246,7 @@ function onChannel()
 	elseif chan == "spouse" then
 		chanpEcho("Spouse",replaced)
 	else
-		decho("All",replaced .. "\n")--send a copy to "All" tab
+		decho("All",replaced .. "\n") --send a copy to "All" tab
 	end
 end</script>
 					<eventHandlerList>
@@ -9074,6 +11634,20 @@ end</script>
 	if aard.hp &gt; aard.maxhp then
 		aard.hp = aard.maxhp
 	end
+	-- T3: HP gauge color thresholds
+	local hp_pct_num = tonumber(hp_pct) or 100
+	if HealthFrontCSS then
+		if hp_pct_num &lt; 25 then
+			HealthFrontCSS:set("background-color", "QLinearGradient(x1:0,y1:0,x2:0,y2:1,stop:0 #cc0000,stop:1 #660000)")
+		elseif hp_pct_num &lt; 50 then
+			HealthFrontCSS:set("background-color", "QLinearGradient(x1:0,y1:0,x2:0,y2:1,stop:0 #cc6600,stop:1 #663300)")
+		elseif hp_pct_num &lt; 75 then
+			HealthFrontCSS:set("background-color", "QLinearGradient(x1:0,y1:0,x2:0,y2:1,stop:0 #b0b000,stop:1 #555500)")
+		else
+			HealthFrontCSS:set("background-color", "QLinearGradient(x1:0,y1:0,x2:0,y2:1,stop:0 "..aard.hpc1..",stop:1 "..aard.hpc2..")")
+		end
+		Health.front:setStyleSheet(HealthFrontCSS:getCSS())
+	end
 	Health:setValue(aard.hp, aard.maxhp,"&lt;b&gt; &amp;nbsp; "..aard.hp.."hp | "..string.format("%i", hp_pct).."% &amp;nbsp; ("..aard.hpot..")&lt;/b&gt;")
 	Mana:setValue(aard.mp, aard.maxmp,"&lt;b&gt; &amp;nbsp; "..aard.mp.."mp | "..string.format("%i", mp_pct).."% &amp;nbsp; ("..aard.spot..")&lt;/b&gt;")
 	Moves:setValue(aard.mv, aard.maxmv,"&lt;b&gt; &amp;nbsp; "..aard.mv.."mv | "..string.format("%i", mv_pct).."% &amp;nbsp; ("..aard.mpot..")&lt;/b&gt;")
@@ -9129,6 +11703,14 @@ end</script>
   	end
 	end
   aard.map:parseGmcpRoom()
+
+  -- T6: Display room notes on entry
+  if aard.map.current_room then
+    local note = getRoomUserData(aard.map.current_room, "snd_note")
+    if note and note ~= "" then
+      cecho(string.format("\n&lt;yellow&gt;[Note]&lt;reset&gt; %s\n", note))
+    end
+  end
 	
 end
 -- Parse gmcp.room data from the mud
@@ -9261,6 +11843,19 @@ end
 					<script>function onName()
 	aard.name = gmcp.char.base.name
 	aard.tnlmax = gmcp.char.base.perlevel
+	-- Populate aard.char for class dispatch and display (T1)
+	aard.char = aard.char or {}
+	aard.char.name = gmcp.char.base.name
+	aard.char.class = tonumber(gmcp.char.base.class) or 0
+	aard.char.subclass = gmcp.char.base.subclass or ""
+	aard.char.tier = tonumber(gmcp.char.base.tier) or 0
+	aard.char.remorts = tonumber(gmcp.char.base.remorts) or 0
+	aard.char.level = tonumber(gmcp.char.base.level) or 1
+	aard.char.pups = tonumber(gmcp.char.base.pups) or 0
+	-- Trigger class module load
+	if aard.combat and aard.combat.load then
+		pcall(aard.combat.load)
+	end
 	aard.config = aard.config or aard.configDefault or {}
   if io.exists(getMudletHomeDir().."/aardwolf/config-"..gmcp.char.base.name..".lua") then
     table.load(getMudletHomeDir().."/aardwolf/config-"..gmcp.char.base.name..".lua", aard.config)
@@ -9277,6 +11872,29 @@ end
 end</script>
 					<eventHandlerList>
 						<string>gmcp.char.base</string>
+					</eventHandlerList>
+				</Script>
+				<Script isActive="yes" isFolder="no">
+					<name>onStats</name>
+					<packageName></packageName>
+					<script>function onStats()
+	if not gmcp.char.stats then return end
+	aard.stats = aard.stats or {}
+	aard.stats.str = tonumber(gmcp.char.stats.str) or 0
+	aard.stats.int = tonumber(gmcp.char.stats.int) or 0
+	aard.stats.wis = tonumber(gmcp.char.stats.wis) or 0
+	aard.stats.dex = tonumber(gmcp.char.stats.dex) or 0
+	aard.stats.con = tonumber(gmcp.char.stats.con) or 0
+	aard.stats.luck = tonumber(gmcp.char.stats.luck) or 0
+	aard.stats.hr = tonumber(gmcp.char.stats.hr) or 0
+	aard.stats.dr = tonumber(gmcp.char.stats.dr) or 0
+	-- Update stat panel if it exists
+	if aard.updateStatPanel then
+		pcall(aard.updateStatPanel)
+	end
+end</script>
+					<eventHandlerList>
+						<string>gmcp.char.stats</string>
 					</eventHandlerList>
 				</Script>
 			</ScriptGroup>

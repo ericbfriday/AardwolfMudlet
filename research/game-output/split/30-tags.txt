@@ -1,0 +1,33 @@
+tags
+Tag Name      Description                                             Status
+------------  ------------------------------------------------------- ------
+BIGMAP        Display tags/keyword around bigmap: {BIGMAP}            NO
+CHANNELS      Display tags around channels - {chan ch=name}           NO
+COORDS        Display coordinates while on continents: {coords}       NO
+EDITORS       Display tags when entering / leaving editors: {edit/}   NO
+EQUIP         Display tags when viewing own equipment: {equip/}       NO
+EXITS         Display tags around autoexits: {exits}                  NO
+HELPS         Display tags around help and help headers.              NO
+INV           Display tags when viewing own inventory: {inventory/}   NO
+MAP           Display tags around map: <MAPSTART> <MAPEND>            YES
+MAPEXITS      Adds room exits within maptags                          NO
+MAPNAMES      Adds room name within maptags                           NO
+QUIET         Temporarily turns all other tags on/off:                NO
+ROOMDESCS     Display tags around descs {rdesc}                       NO
+ROOMNAMES     Display tags around roomnames when moving: {rname}      NO
+SAYS          Display tags around says: {say}                         NO
+SCORE         Display tags around score: {score}                      NO
+SKILLGAINS    Display tags when you gain/increase a skill/spell       NO
+SPELLUPS      Display tags on spellups - multiple tags                NO
+TELLS         Display tags around tells - {tell}                      NO
+TELOPTS       See output when client auto sets flags.                 NO
+MAPDATA       Experimental - does nothing yet.                        NO
+ROOMCHARS     Display tags around characters in a room.               NO
+ROOMOBJS      Display tags around items in a room.                    NO
+SCAN          See tags around scan output.                            NO
+REPOP         See tags around repop messages.                         NO
+COMMANDS      See tags around game commands (TEST only).              NO
+WHERE         See tags around where commands.                         NO
+Global tags option (tags on/off) is On.
+
+[*Daily Blessing*] [210/210hp 198/198mn 603/603mv 0qt 322tnl] >

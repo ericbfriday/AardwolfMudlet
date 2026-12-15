@@ -1,0 +1,23 @@
+help navigate
+----------------------------------------------------------------------------
+Help Keywords : Navigate.
+Help Category : Transport.
+Related Helps : Beacon of Light, Find, Runto.
+Last Updated  : 2017-09-01 09:16:22.
+----------------------------------------------------------------------------
+
+Syntax:  navigate <target> (nodoors)
+
+The 'navigate' command is used by Navigators to find a path within an area.
+Like the 'find' command ('help find'), a path will be displayed back to the
+target.  It will not work through custom exits or portals, or when not in
+the same area as the target.  Append 'nodoors' to report the path without
+including opening doors in the directions.
+
+Currently, 'beacon' is the only valid target, and will guide a Navigator
+to their beacon of light (see 'help beacon of light').
+
+Skill available only to the Navigator Psionicist Subclass.
+
+
+----------------------------------------------------------------------------
